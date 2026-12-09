@@ -1,0 +1,167 @@
+{
+  "DUNE": {
+    "Name": "Nom",
+    "Type": "Type",
+    "Hatred": "Haine",
+    "Reason": "Raison",
+    "Notes": "Notes",
+    "Sheet": "Feuille de personnage",
+    "HouseSheet": "Feuille de Maison",
+    "Biography": "Biographie",
+    "HouseDetails": "Histoire et détails de la Maison",
+    "Skill": "Compétence",
+    "Focuses": "Spécialité",
+    "Determination": "Points de détermination",
+    "XP": "Points de progression",
+    "Background": "Historique",
+    "Drive": "Principe",
+    "Statement": "Maxime",
+    "House": "Maison",
+    "Role": "Rôle",
+    "Faction": "Faction",
+    "Ambition": "Ambition",
+    "Traits": "Traits de personnalité",
+    "Talents": "Talents",
+    "Assets": "Atouts",
+    "no_statement": " ",
+    "lock": "Verrouiller",
+    "unlock": "Déverrouiller",
+    "drag_talents": "Vous pouvez glisser ici des talents depuis le Compendium des talents",
+    "drag_assets": "Vous pouvez glisser ici des atouts depuis le Compendium des atouts",
+    "edit_drive": "double-cliquez sur le nom du principe pour le changer",
+    "edit_drives_hint": "Autorise les joueurs à éditer leur liste de principe (uniquement depuis la liste des acteurs ou les tokens liés)",
+    "battle": "Combat",
+    "communicate": "Rhétorique",
+    "discipline": "Discipline",
+    "move": "Mobilité",
+    "understand": "Analyse",
+    "duty": "Devoir",
+    "faith": "Foi",
+    "justice": "Justice",
+    "power": "Domination",
+    "truth": "Vérité",
+    "Homeworld": "Monde d'origine",
+    "Housetype": "Type de maison",
+    "HouseTraits": "Traits",
+    "domains": "Domaines",
+    "enemies": "Ennemis",
+    "motto": "Devise",
+    "crest": "Armoiries",
+    "primary": "Domaine principal",
+    "secondary": "Domaine secondaire",
+    "quality": "Qualité",
+    "notes": "Notes",
+    "temporary": "Temporaire",
+    "permanent": "Permanent",
+    "tracker": {
+      "momentum": "Impulsion",
+      "threat": "Menace",
+      "title": "Réserves"
+    },
+    "chat": {
+      "threat-increase": "{{player}} a ajouté un point dans la réserve de Menace",
+      "momentum-decrease": "{{player}} a dépensé un point d'Impulsion"
+    },
+    "roll": {
+      "description": "Jet de dés Dune",
+      "roller": "Lanceur de dés (Dune)",
+      "success": "Succès",
+      "successPlural": "Succès",
+      "complication": "Il y a eu une complication !",
+      "complicationPlural": "Il y a eu |#| complications !",
+      "complicationrange": "Seuil de complication : ",
+      "target": "Seuil",
+      "focus": "spécialité",
+      "complicationFrom": "seuil de complication",
+      "usingDetermination": "utilisant un point de Détermination",
+      "noDeterminationToSpend": "Vous n'avez plus de Détermination",
+      "doroll": "Effectuer un jet de {type}"
+    },
+    "counting": {
+      "one": "1",
+      "two": "2",
+      "three": "3",
+      "four": "4",
+      "five": "5"
+    },
+    "apps": {
+      "target": "Seuil de réussite (Compétence + Principe)",
+      "dicepoolwindow": "Réserve de dés",
+      "focus": "Utiliser une spécialité ?",
+      "determination": "Utiliser un point de Détermination ?",
+      "complicationrange": "Seuil de complication (20 par défaut) ?",
+      "pool": "Nombre de dés",
+      "rolldice": "Lancer"
+    },
+    "roles": {
+      "title": "Rôles de la Maison",
+      "Ruler": "Seigneur",
+      "Consort": "Consort",
+      "Heir": "Héritier",
+      "Advisor": "Conseiller",
+      "Chief Physician": "Premier Médecin",
+      "Councillor": "Chambellan",
+      "Envoy": "Émissaire",
+      "envoy": "Émissaire",
+      "Marshall": "Connétable",
+      "Scholar": "Érudit",
+      "Spymaster": "Maître-Espion",
+      "Swordmaster": "Maître d'armes",
+      "Treasurer": "Argentier",
+      "Warmaster": "Maître de Guerre"
+    },
+    "items": {
+      "faction": "Réservé à la Faction",
+      "skill": "Lié à la compétence",
+      "drive": "Lié au principe",
+      "choose": "Choisir un élément",
+      "note": "Note",
+      "quality": "Qualité",
+      "none": "Aucune"
+    },
+    "domain": {
+      "area": "Domaine d'expertise",
+      "field": "Champ du domaine",
+      "details": "Détails"
+    },
+    "skills": {
+      "Battle": "Combat",
+      "Communicate": "Rhétorique",
+      "Discipline": "Discipline",
+      "Move": "Mobilité",
+      "Understand": "Analyse"
+    },
+    "drives": {
+      "Duty": "Devoir",
+      "Faith": "Foi",
+      "Justice": "Justice",
+      "Power": "Domination",
+      "Truth": "Vérité"
+    },
+    "errors": {
+      "minMomentumValue": "Votre réserve d'Impulsion ne peut pas être inférieure à 0",
+      "maxMomentumValue": "Votre réserve d'Impulsion ne peut pas être supérieure à 6",
+      "minThreatValue": "Votre réserve de Menace ne peut pas être inférieure à 0"
+    },
+    "ui": {
+      "areYouSureDelete": "Êtes-vous sûr de vouloir supprimer {what}?",
+      "confirmDelete": "Supprimer {what}"
+    }
+  },
+  "TYPES": {
+    "Actor": {
+      "Player Character": "Personnage Principal",
+      "Supporting Character": "Personnage Secondaire",
+      "Non-Player Character": "Personnage Non-Joueur",
+      "Asset": "Atout",
+      "House": "Maison"
+    },
+    "Item": {
+      "talent": "Talent",
+      "domain": "Domaine",
+      "enemy": "Ennemi",
+      "trait": "Trait de Personnalité",
+      "asset": "Atout"
+    }
+  }
+}

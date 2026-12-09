@@ -1,0 +1,36 @@
+{
+  "name": "Guildsman",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "12gLtD2vJIYrfgWx",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You have connections to the Spacing Guild, granting you more access to their resources than most. You are not a Navigator, but you may be an agent, representative, banker, diplomat, or similar associate of the Guild.",
+    "rule": "Once per adventure, you may call upon your Spacing Guild connection to use Guild facilities or resources, or to organize a meeting with important persons within the Guild. You do not have the authority to make demands of the Guild itself. If you need to use Guild resources more than once during the course of an adventure, the second time adds 2 to Threat, the third time adds 4, and so forth, adding +2 to the cost each time, as your increased use risks drawing undue attention to you.",
+    "faction": "Spacing Guild",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!12gLtD2vJIYrfgWx"
+}

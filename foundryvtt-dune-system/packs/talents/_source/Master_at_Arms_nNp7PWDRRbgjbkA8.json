@@ -1,0 +1,36 @@
+{
+  "name": "Master-at-Arms",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "nNp7PWDRRbgjbkA8",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "Your expertise in battle is considerable, and few can match your effectiveness in combat.",
+    "rule": "At the start of a duel, skirmish, or battle scene, select a single asset that represents a melee weapon or a unit of troops. Due to your prowess, you may spend 1 Momentum to improve that asset’s Quality by 1 for the next conflict in this scene.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!nNp7PWDRRbgjbkA8"
+}

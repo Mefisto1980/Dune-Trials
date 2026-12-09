@@ -1,0 +1,131 @@
+{
+    "DUNE": {
+	"Sheet": "角色表",
+	"HouseSheet": "氏族紀錄表",
+	"Biography": "傳記",
+	"HouseDetails": "氏族歷史&詳情",
+	
+	"Skill": "技能",
+	"Focuses": "焦點",
+	"Determination": "決心點",
+	"XP": "升級點",
+	"Background": "背景",
+	"Drive": "驅動力",
+	"Statement": "聲明",
+	"House": "氏族",
+	"Role": "角色",
+	"Faction": "派系",
+	"Ambition": "野心",
+	"Traits": "個人特徵",
+	"Talents": "天賦",
+	"Assets": "資產",
+	"no_statement": " ",
+	"lock": "鎖定",
+	"unlock": "解鎖",
+	"drag_talents": "你能從合集包中將天賦直接拖到此處",
+
+        "battle": "戰鬥",
+        "communicate": "溝通",
+        "discipline": "紀律",
+        "move": "移動",
+        "understand": "理解",
+        "duty": "職責",
+        "faith": "信仰",
+        "justice": "正義",
+        "power": "權力",
+        "truth": "真理",
+
+	"Homeworld": "家園世界",
+	"Housetype": "氏族類型",
+	"HouseTraits": "特徵",
+	"domains": "領域",
+	"enemies": "敵人",
+	"motto": "Motto",
+	"crest": "Crest",
+	"primary": "主要領域",
+	"secondary": "次要領域",
+	"quality": "品質",
+	"notes": "筆記",
+	"temporary": "臨時",
+	"permanent": "永久",
+
+	"tracker": {
+            "momentum": "動力",
+            "threat": "威脅",
+            "title": "池子"
+        },
+        "chat": {
+            "threat-increase": "{{player}} 增加了威脅池",
+            "momentum-decrease": "{{player}} 花費了動力"
+        },
+        "roll": {
+            "roller": "沙丘擲骰器",
+            "success": "成功",
+            "successPlural": "成功",
+            "complication": "突發狀況發生!",
+            "complicationPlural": "發生了 |#| 個突發狀況!",
+            "complicationrange": "突發狀況的範圍是 "
+        },
+        "counting": {
+            "one": "1",
+            "two": "2",
+            "three": "3",
+            "four": "4",
+            "five": "5"
+        },
+        "apps": {
+            "target": "目標值 (技能 + 驅動力)",
+            "dicepoolwindow": "骰池",
+            "focus": "使用焦點?",
+            "determination": "使用決心點?",
+            "complicationrange": "調整突發範圍 (預設 20)?",
+            "pool": "骰池數量",
+            "rolldice": "擲骰"
+        },
+	"roles": {
+	    "title": "氏族角色",
+	    "Ruler": "統治者",
+	    "Consort": "配偶",
+	    "Heir": "繼承人",
+	    "Advisor": "顧問",
+	    "Chief Physician": "首席醫生",
+	    "Councillor": "議員",
+	    "Envoy": "使者",
+	    "envoy": "使者",
+	    "Marshall": "元帥",
+	    "Scholar": "學者",
+	    "Spymaster": "間諜大師",
+	    "Swordmaster": "劍術大師",
+	    "Treasurer": "財務秘書",
+	    "Warmaster": "戰帥"
+	},
+	"items": {
+	    "faction": "僅限派系",
+	    "skill": "綁定到技能",
+	    "drive": "綁定到驅動力",
+	    "choose": "選擇一項",
+	    "note": "玩家筆記",
+	    "quality": "品質",
+	    "none": "無"
+	},
+	"domain": {
+	    "area": "專業領域",
+	    "field": "領域劃分",
+	    "details": "詳情"
+	},
+	"skills": {
+        "Battle": "戰鬥",
+        "Communicate": "溝通",
+        "Discipline": "紀律",
+        "Move": "移動",
+        "Understand": "理解"
+	},
+	"drives": {
+        "Duty": "職責",
+        "Faith": "信仰",
+        "Justice": "正義",
+        "Power": "權力",
+        "Truth": "真理"
+	}
+    }
+}

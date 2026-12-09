@@ -1,0 +1,36 @@
+{
+  "name": "Priority Boarding",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "v3poL2UIwEhJIHzt",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You can call in a few favors to ensure the Guild inspectors don’t take too long looking at your luggage.",
+    "rule": "You don’t need to offer bribes to ensure Guild inspectors simply take your word for it that all your cargo and possessions are as they should be. This allows you to smuggle anything aboard a Guild ship. However, if something you have brought aboard creates problems for the Guild, you will lose this talent.",
+    "faction": "Spacing Guild",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!v3poL2UIwEhJIHzt"
+}

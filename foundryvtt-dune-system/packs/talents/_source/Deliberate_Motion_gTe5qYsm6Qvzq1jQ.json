@@ -1,0 +1,36 @@
+{
+  "name": "Deliberate Motion",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "gTe5qYsm6Qvzq1jQ",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "Every step you take is considered, and you are exceptionally sure-footed.",
+    "rule": "When you attempt a Move test and suffer one or more complications, you may spend Momentum to ignore some or all of those complications; this costs 1 point of Momentum per complication ignored.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!gTe5qYsm6Qvzq1jQ"
+}

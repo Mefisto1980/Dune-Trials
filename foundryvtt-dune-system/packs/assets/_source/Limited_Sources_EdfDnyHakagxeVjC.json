@@ -1,0 +1,29 @@
+{
+  "_id": "EdfDnyHakagxeVjC",
+  "name": "Limited Sources",
+  "type": "trait",
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 2,
+    "UZCr0JURJiaIINUF": 3
+  },
+  "system": {
+    "temporary": false,
+    "note": "Bomb"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "_key": "!items!EdfDnyHakagxeVjC"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Imperial Conditioning",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "9D0bU8SSLjRUIqSV",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "Through intense psychological conditioning, you cannot take a human life, or cause a human to come to harm. This is a necessary step, for those with power and status must be free of the fear that their physicians might be assassins.",
+    "rule": "You cannot willingly inflict harm upon or kill a human being. Any attempt to coerce you into such an action automatically fails, and you automatically succeed on any skill test to persuade another that you intend them no harm.",
+    "faction": "Suk",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!9D0bU8SSLjRUIqSV"
+}

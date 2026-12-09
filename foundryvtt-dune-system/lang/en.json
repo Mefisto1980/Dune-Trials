@@ -1,0 +1,198 @@
+{
+	"DUNE": {
+		"Name": "Name",
+		"Type": "Type",
+		"Hatred": "Hatred",
+		"Reason": "Reason",
+		"Notes": "Notes",
+		"Sheet": "Character Sheet",
+		"HouseSheet": "House Record Sheet",
+		"Biography": "Biography",
+		"HouseDetails": "House History & Details",
+		"Skill": "Skill",
+		"Focuses": "Focuses",
+		"Determination": "Determination Points",
+		"XP": "Advancement Points",
+		"Background": "Background",
+		"Drive": "Drive",
+		"Statement": "Statement",
+		"House": "House",
+		"Role": "Role",
+		"Faction": "Faction",
+		"Ambition": "Ambition",
+		"Traits": "Personality Traits",
+		"Talents": "Talents",
+		"Assets": "Assets",
+		"no_statement": " ",
+		"lock": "Lock",
+		"unlock": "Unlock",
+		"drag_talents": "You can drag talents here from the Talents Compendium",
+		"drag_assets":  "You can drag assets here from the Assets Compendium",
+		"edit_drive": "Double-click on Drive label to change it",
+		"edit_drives_hint": "Allow players to edit their Drives list (on actors and linked tokens only)",
+		"battle": "Battle",
+		"communicate": "Communicate",
+		"discipline": "Discipline",
+		"move": "Move",
+		"understand": "Understand",
+		"duty": "Duty",
+		"faith": "Faith",
+		"justice": "Justice",
+		"power": "Power",
+		"truth": "Truth",
+		"Homeworld": "Homeworld",
+		"Housetype": "House Type",
+		"HouseTraits": "Traits",
+		"domains": "Domains",
+		"enemies": "Enemies",
+		"motto": "Motto",
+		"crest": "Crest",
+		"primary": "Primary Domain",
+		"secondary": "Secondary Domain",
+		"quality": "Quality",
+		"notes": "Notes",
+		"temporary": "Temporary",
+		"permanent": "Permanent",
+		"tracker": {
+			"momentum": "Momentum",
+			"threat": "Threat",
+			"title": "Pools"
+		},
+		"chat": {
+			"threat-increase": "{{player}} increased Threat pool",
+			"momentum-decrease": "{{player}} spent Momentum"
+		},
+		"roll": {
+			"description": "Roll Dune check",
+			"roller": "Dune Dice Roller",
+			"doroll": "Roll {type}",
+			"success": "Success",
+			"successPlural": "Successes",
+			"complication": "There was a complication!",
+			"complicationPlural": "There were |#| complications!",
+			"complicationrange": "Complication range is ",
+			"target": "Target",
+			"complicationFrom": "complication from",
+			"usingDetermination": "using Determination",
+			"noDeterminationToSpend": "No determination to spend"
+		},
+		"counting": {
+			"one": "1",
+			"two": "2",
+			"three": "3",
+			"four": "4",
+			"five": "5"
+		},
+		"apps": {
+			"target": "Target Number (Skill + Drive)",
+			"dicepoolwindow": "Dice Pool",
+			"focus": "Use focus?",
+			"determination": "Use Determination?",
+			"complicationrange": "Complication Range (default to 20)?",
+			"pool": "Pool Size",
+			"rolldice": "Roll"
+		},
+		"roles": {
+			"title": "House Roles",
+			"Ruler": "Ruler",
+			"Consort": "Consort",
+			"Heir": "Heir",
+			"Advisor": "Advisor",
+			"Chief Physician": "Chief Physician",
+			"Councillor": "Councillor",
+			"Envoy": "Envoy",
+			"envoy": "Envoy",
+			"Marshall": "Marshall",
+			"Scholar": "Scholar",
+			"Spymaster": "Spymaster",
+			"Swordmaster": "Swordmaster",
+			"Treasurer": "Treasurer",
+			"Warmaster": "Warmaster"
+		},
+		"items": {
+			"faction": "Restricted to Faction",
+			"skill": "Bound to Skill",
+			"drive": "Bound to Drive",
+			"choose": "Choose One",
+			"usage": "As an Asset",
+			"keywords": "Keywords",
+			"note": "Player Note",
+			"quality": "Quality",
+			"none": "None"
+		},
+		"domain": {
+			"area": "Area of Expertise",
+			"field": "Field of Area",
+			"details": "Details"
+		},
+		"skills": {
+			"Battle": "Battle",
+			"Communicate": "Communicate",
+			"Discipline": "Discipline",
+			"Move": "Move",
+			"Understand": "Understand"
+		},
+		"drives": {
+			"Duty": "Duty",
+			"Faith": "Faith",
+			"Justice": "Justice",
+			"Power": "Power",
+			"Truth": "Truth",
+			"Challenge": "Challenge",
+			"Glory": "Glory",
+			"Indulgence": "Indulgence",
+			"Hate": "Hate",
+			"Honor": "Honor",
+			"Love": "Love"
+		},
+		"errors": {
+			"minMomentumValue": "Cannot have less than 0 Momentum",
+			"maxMomentumValue": "Cannot have more than 6 Momentum",
+			"minThreatValue": "Cannot have less than 0 Threat"
+		},
+		"ui": {
+			"areYouSureDelete": "Are you sure you want to delete {what}?",
+			"confirmDelete": "Delete {what}"
+		},
+		"complication": {
+			"edit": "Edit Complication",
+			"add": "Add Complication",
+			"list": "Complications List",
+			"none": "No complications for this NPC",
+			"severity": {
+				"label": "Severity",
+				"minor": "Minor",
+				"moderate": "Moderate",
+				"major": "Major"
+			},
+			"triggers": "Triggers",
+			"resolution": "Resolution",
+			"addTrigger": "Add Trigger"
+		},
+		"roll": {
+			"successRoll": "Success Roll",
+			"requiredSuccesses": "Required Successes",
+			"dicePool": "Dice Pool",
+			"passed": "SUCCESS",
+			"failed": "FAILURE",
+			"sendToChat": "Send to Chat"
+		}
+	},
+	"TYPES": {
+		"Actor": {
+		  "Player Character": "Player Character",
+		  "Supporting Character": "Supporting Character",
+		  "Non-Player Character": "Non-Player Character",
+		  "Asset": "Asset",
+		  "House": "House"
+		},
+		"Item": {
+		  "talent": "Talent",
+		  "domain": "Domain",
+		  "enemy": "Enemy",
+		  "trait": "Personality Trait",
+		  "asset": "Asset",
+		  "complication": "Complication"
+		}
+	}
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Driven",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "krlQ6VJMbkdB08CJ",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "Your determination does not waver.",
+    "rule": "After you spend a point of Determination, roll 1d20. If you roll equal to or under your Discipline rating (by itself), you immediately regain that point of Determination.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!krlQ6VJMbkdB08CJ"
+}

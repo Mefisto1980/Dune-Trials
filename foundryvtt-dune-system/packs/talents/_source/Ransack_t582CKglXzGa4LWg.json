@@ -1,0 +1,36 @@
+{
+  "name": "Ransack",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "t582CKglXzGa4LWg",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "When time is of the essence, you prioritize getting the work done over covering your tracks.",
+    "rule": "When you attempt an Understand test to search an area, you may add 2 to Threat to reduce the difficulty of the test by 1, and to halve the amount of time the test takes to attempt.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!t582CKglXzGa4LWg"
+}

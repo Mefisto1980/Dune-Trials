@@ -1,0 +1,36 @@
+{
+  "name": "Nimble",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "8OUV8pBfFuttZMJa",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You’re quick on your feet, and few obstacles can impede you.",
+    "rule": "When attempting a Move test to move over, around, or through difficult terrain or similar physical obstacles (such as during a duel or skirmish), you may reduce the Difficulty of the test by 2. If this reduces the Difficulty to 0, you may move over or around that obstacle freely as if it wasn’t there.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!8OUV8pBfFuttZMJa"
+}

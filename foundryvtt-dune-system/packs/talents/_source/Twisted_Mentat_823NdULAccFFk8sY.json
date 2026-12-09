@@ -1,0 +1,36 @@
+{
+  "name": "Twisted Mentat",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "823NdULAccFFk8sY",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "Your Mentat abilities were shaped and engineered by the Bene Tleilax to leave you unencumbered by such petty things as morality, taboo, or decency.",
+    "rule": "Whenever you attempt an Understand test, you generate one bonus Momentum point for each die you bought by adding to Threat. This bonus Momentum may only be used to Obtain Information about the most effective ways to harm or inflict pain upon a person within the scene, or to create a trait which represents a weakness you have discovered which you can exploit.\nThis Talent may only be chosen in character creation.",
+    "faction": "Mentat",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!823NdULAccFFk8sY"
+}

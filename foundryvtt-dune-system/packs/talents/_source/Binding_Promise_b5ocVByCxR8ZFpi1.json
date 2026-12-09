@@ -1,0 +1,36 @@
+{
+  "name": "Binding Promise",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "b5ocVByCxR8ZFpi1",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "Whether through your demeanor, your reputation, or the method of your persuasion, you have a way of making people reluctant to break faith with you.",
+    "rule": "When you succeed at a Communicate test to persuade someone to agree to a promise or agreement, you may spend one, two, or three points of Momentum to make that agreement binding. If that person wishes to break the promise, they must spend Threat equal to twice the Momentum you spent.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!b5ocVByCxR8ZFpi1"
+}

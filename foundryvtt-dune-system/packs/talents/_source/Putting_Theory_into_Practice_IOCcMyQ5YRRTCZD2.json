@@ -1,0 +1,36 @@
+{
+  "name": "Putting Theory into Practice",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "IOCcMyQ5YRRTCZD2",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You’ve learned how to quickly turn newfound knowledge into a practical advantage.",
+    "rule": "Once per scene, when you Obtain Information, you may create a trait for free, which must represent an advantage, opportunity, or weakness you’ve identified with the information you received.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!IOCcMyQ5YRRTCZD2"
+}

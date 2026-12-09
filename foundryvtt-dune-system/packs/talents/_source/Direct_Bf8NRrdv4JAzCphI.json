@@ -1,0 +1,36 @@
+{
+  "name": "Direct",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "Bf8NRrdv4JAzCphI",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "Your will and presence can drive others to act swiftly and efficiently.",
+    "rule": "Once per scene, you may command an ally or subordinate to act. This requires no test from you, but the commanded ally may immediately attempt an action of their own, and you may assist any test they attempt. If done during a conflict, the ally acts on your turn regardless of if they have already acted, and this does not prevent them acting later during the round.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!Bf8NRrdv4JAzCphI"
+}

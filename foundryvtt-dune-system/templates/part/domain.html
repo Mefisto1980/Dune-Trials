@@ -1,0 +1,8 @@
+<div class="domain flexrow" data-item-id="{{id}}" data-action="editDomain">
+  <span>
+    <b>{{#if system.primary}}{{localize 'DUNE.primary'}}{{else}}{{localize 'DUNE.secondary'}}{{/if}}: </b>
+    {{system.area}} ({{system.field}})
+    {{#if system.details}} &mdash; {{system.details}}{{/if}}
+  </span>
+  <button class="del" type="button" data-item-id="{{id}}" data-action="removeDomain"><span class="fas fa-trash"></span></button>
+</div>

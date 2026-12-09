@@ -1,0 +1,36 @@
+{
+  "name": "Combat Medic",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "fxucwd2fnlP3LJyY",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You are skilled at offering rapid medical attention, even during a battle.",
+    "rule": "You may spend 1 point of Momentum to reduce the extended test track of an ally in physical combat by 2 as an action.",
+    "faction": "Suk",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!fxucwd2fnlP3LJyY"
+}

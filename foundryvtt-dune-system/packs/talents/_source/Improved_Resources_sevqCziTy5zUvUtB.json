@@ -1,0 +1,36 @@
+{
+  "name": "Improved Resources",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "sevqCziTy5zUvUtB",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You are entrusted with greater access to the tools and resources you need to achieve your goals.",
+    "rule": "You may increase the number of assets you possess by +1. This talent may be purchased multiple times.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!sevqCziTy5zUvUtB"
+}

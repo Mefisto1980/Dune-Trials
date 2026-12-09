@@ -1,0 +1,36 @@
+{
+  "name": "Other Memory",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "jf092Xu2TlIPgxhp",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You have undergone the Agony attended by another Reverent Mother, and now you can draw upon the memories and wisdom of all your ancestors. In doing so, you have become a Reverend Mother of the Bene Gesserit.",
+    "rule": "You must be a Reverend Mother of the Bene Gesserit (and have an appropriate trait reflecting this) to select this talent. If this talent is selected in play, another Reverend Mother must be on hand and in physical contact to pass this genetic memory on to you.\nWhenever you attempt a test where knowledge of past events—even those which may have occurred many generations ago—would be beneficial, you score three automatic successes. You may also share your genetic memory with other Reverend Mothers at will.",
+    "faction": "Bene Gesserit",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!jf092Xu2TlIPgxhp"
+}

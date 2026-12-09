@@ -1,0 +1,141 @@
+<div class="dune item sheet complication">
+  <header class="item-header">
+    <img class="item-image" src="{{item.img}}" data-edit="img" title="{{item.name}}" />
+    <div class="item-name">
+      <h1><input name="name" type="text" value="{{item.name}}" placeholder="Name" /></h1>
+    </div>
+  </header>
+
+  {{!-- Sheet Tab Navigation --}}
+  <nav class="sheet-tabs tabs" data-group="primary">
+    <a class="item-tab" data-tab="details">{{localize 'DUNE.Details'}}</a>
+    <a class="item-tab" data-tab="triggers">{{localize 'DUNE.complication.triggers'}}</a>
+  </nav>
+
+  {{!-- Sheet Body --}}
+  <section class="sheet-body">
+    
+    {{!-- Details Tab --}}
+    <div class="tab details" data-tab="details">
+      <div class="form-group">
+        <label>{{localize 'DUNE.complication.severity.label'}}</label>
+        <select name="system.severity">
+          <option value="minor" {{#if (eq system.severity 'minor')}}selected{{/if}}>{{localize 'DUNE.complication.severity.minor'}}</option>
+          <option value="moderate" {{#if (eq system.severity 'moderate')}}selected{{/if}}>{{localize 'DUNE.complication.severity.moderate'}}</option>
+          <option value="major" {{#if (eq system.severity 'major')}}selected{{/if}}>{{localize 'DUNE.complication.severity.major'}}</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>{{localize 'DUNE.Description'}}</label>
+        <textarea name="system.description" placeholder="Opisz komplikację...">{{system.description}}</textarea>
+      </div>
+
+      <div class="form-group">
+        <label>{{localize 'DUNE.complication.resolution'}}</label>
+        <textarea name="system.resolution" placeholder="Jak rozwiązać tę komplikację...">{{system.resolution}}</textarea>
+      </div>
+    </div>
+
+    {{!-- Triggers Tab --}}
+    <div class="tab triggers" data-tab="triggers">
+      <div class="triggers-container">
+        <h3>{{localize 'DUNE.complication.triggers'}}</h3>
+        
+        {{#each system.triggers}}
+          <div class="trigger-item">
+            <input type="text" value="{{this}}" data-index="{{@index}}" class="trigger-input" placeholder="Trigger {{math @index '+' 1}}" />
+            <button type="button" class="btn-remove-trigger" data-index="{{@index}}" title="Remove">
+              <i class="fas fa-trash"></i>
+            </button>
+          </div>
+        {{/each}}
+
+        <button type="button" class="btn-add-trigger">
+          <i class="fas fa-plus"></i> {{localize 'DUNE.complication.addTrigger'}}
+        </button>
+      </div>
+    </div>
+
+  </section>
+
+  {{!-- Action Buttons --}}
+  <div class="item-actions">
+    <button class="btn-send-to-chat" title="Send to Chat">
+      <i class="fas fa-comment"></i> {{localize 'DUNE.roll.sendToChat'}}
+    </button>
+  </div>
+</div>
+
+<style>
+  .complication-item {
+    border: 1px solid #999;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    border-radius: 4px;
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+
+  .complication-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+  }
+
+  .severity {
+    padding: 0.25rem 0.75rem;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.85rem;
+  }
+
+  .severity-minor {
+    background-color: #4CAF50;
+    color: white;
+  }
+
+  .severity-moderate {
+    background-color: #FF9800;
+    color: white;
+  }
+
+  .severity-major {
+    background-color: #f44336;
+    color: white;
+  }
+
+  .complication-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+
+  .complication-actions button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.85rem;
+  }
+
+  .triggers-container {
+    padding: 1rem;
+  }
+
+  .trigger-item {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    align-items: center;
+  }
+
+  .trigger-input {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid #999;
+    border-radius: 4px;
+  }
+
+  .btn-add-trigger {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+  }
+</style>

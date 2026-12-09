@@ -1,0 +1,97 @@
+{
+  "id": "dune",
+  "title": "Dune: Adventures in the Imperium",
+  "version": "14.0.2",
+  "authors": [
+    {
+      "name": "Bastien Durel",
+      "email": "irulan+dune-fvvt@geekwu.org",
+      "discord": "Irulan#7480"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14.367",
+    "maximum": "14"
+  },
+  "scripts": [
+    "scripts/dune.js"
+  ],
+  "esmodules": [
+    "modules/dune.mjs"
+  ],
+  "styles": [
+    "styles/dune.css",
+    "styles/complications.css"
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "_chatcommands",
+        "type": "module",
+        "manifest": "https://gitlab.com/woodentavern/foundryvtt-chat-command-lib/-/raw/master/src/module.json",
+        "compatibility": {
+          "verified": "2.0.4"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "talents",
+      "label": "Talents",
+      "system": "dune",
+      "module": "dune",
+      "path": "packs/talents",
+      "type": "Item"
+    },
+    {
+      "name": "assets",
+      "label": "Assets",
+      "system": "dune",
+      "module": "dune",
+      "path": "packs/assets",
+      "type": "Item"
+    }
+  ],
+  "socket": true,
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "fr",
+      "name": "français",
+      "path": "lang/fr.json"
+    },
+    {
+      "lang": "es",
+      "name": "español",
+      "path": "lang/es.json"
+    },
+    {
+      "lang": "de",
+      "name": "Deutsch",
+      "path": "lang/de.json"
+    },
+    {
+      "lang": "it",
+      "name": "Italiano",
+      "path": "lang/it.json"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl.json"
+    },
+    {
+      "lang": "zh-tw",
+      "name": "正體中文",
+      "path": "lang/zh-tw.json"
+    }
+  ],
+  "url": "https://gitlab.com/fvtt-modiphius/foundryvtt-dune-system",
+  "manifest": "https://gitlab.com/api/v4/projects/26058898/packages/generic/foundryvtt-dune-system/latest/system.json"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "OICYH2ppkTh8vbHA",
+  "name": "Stillsuit",
+  "type": "asset",
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "UZCr0JURJiaIINUF": 3
+  },
+  "system": {
+    "name": "",
+    "description": "These full-body suits are essential for survival on Arrakis outside the cities. Their primary function is to preserve the body's moisture by absorbing sweat, urine, and other body fluids. The stillsuit processes these fluids by filtering impurities, recycling captured fluids into drinkable water collected in catchpockets, which is drunk through a tube.\nThe key components of the stillsuit are filt-plug (collects moisture from exhaled air), faceflap (face mask that protects the wearer from fine dust), catchtube (connects the catchpockets), and stillsuit cap or hood.",
+    "usage": "An operable stillsuit allows the wearer to function for weeks in the desert by collecting water as it is lost by the body. Each stillsuit is finely-crafted, with multi- ple plated layers. The average stillsuit wearer loses 2.7 ml of water per day. Better Quality suits can reduce this.",
+    "keywords": "Arrakis, Fremen, Survival",
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "_key": "!items!OICYH2ppkTh8vbHA"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Adrenaline Shot",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "gJcYgOIRCvHhaUJP",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You are adept at getting people back on their feet, even if you only make them forget their pain for a moment.",
+    "rule": "By using an action, the character can remove the effects of any physical complication from a character who is in the same zone. This complication is not removed and returns at the end of the scene unless otherwise removed. This talent can only be used once on a given character during each scene, but can be used on each character.",
+    "faction": "Suk Doctor",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!gJcYgOIRCvHhaUJP"
+}

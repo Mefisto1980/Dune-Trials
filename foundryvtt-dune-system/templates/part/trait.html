@@ -1,0 +1,7 @@
+<li class="trait flexrow" data-item-id="{{id}}">
+  <input name="items.{{id}}.name" value="{{name}}" type="text">
+  <input type="checkbox" name="items.{{id}}.system.temporary" id="trait-{{id}}-cb" {{#if data.temporary}}checked{{/if}}
+	 title="{{#if data.temporary}}{{ localize 'DUNE.temporary' }}{{else}}{{ localize 'DUNE.permanent' }}{{/if}}">
+  <label for="trait-{{id}}-cb" class="flex0"></label>
+  <button type="button" data-item-id="{{id}}" data-action="removeTraitAsset" class="del"><span class="fas fa-trash"></span></button>
+</li>

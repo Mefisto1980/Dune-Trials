@@ -1,0 +1,131 @@
+{
+    "DUNE": {
+	"Sheet": "Hoja de personaje",
+	"HouseSheet": "Hoja de registro de la casa",
+	"Biography": "Biografía",
+	"HouseDetails": "Historia y detalles de la casa",
+	
+	"Skill": "Habilidad",
+	"Focuses": "Especialidades",
+	"Determination": "Puntos de determinación",
+	"XP": "Puntos de mejora",
+	"Background": "Trasfondo",
+	"Drive": "Motivación",
+	"Statement": "Lema",
+	"House": "Casa",
+	"Role": "Rol",
+	"Faction": "Facción",
+	"Ambition": "Ambición",
+	"Traits": "Rasgos de personalidad",
+	"Talents": "Talentos",
+	"Assets": "Recursos",
+	"no_statement": " ",
+	"lock": "Bloquear",
+	"unlock": "Desbloquear",
+	"drag_talents": "Puede arrastrar los talentos aquí desde el Compendio de Talentos",
+
+        "battle": "Batalla",
+        "communicate": "Comunicación",
+        "discipline": "Disciplina",
+        "understand": "Intelecto",  
+        "move": "Movimiento",
+        "duty": "Deber",
+        "faith": "Fe",
+        "justice": "Justicia",
+        "power": "Poder",
+        "truth": "Verdad",
+
+	"Homeworld": "Mundo natal",
+	"Housetype": "Tipo de casa",
+	"HouseTraits": "Rasgos",
+	"domains": "Dominios",
+	"enemies": "Enemigos",
+	"motto": "Lema",
+	"crest": "Escudo de armas",
+	"primary": "Dominio principal",
+	"secondary": "Dominio secundario",
+	"quality": "Calidad",
+	"notes": "Notas",
+	"temporary": "Temporal",
+	"permanent": "Permanente",
+
+	"tracker": {
+            "momentum": "Inercia",
+            "threat": "Amenaza",
+            "title": "Reserva"
+        },
+        "chat": {
+            "threat-increase": "{{player}} incrementa la reserva de Amenaza",
+            "momentum-decrease": "{{player}} gasta Inercia"
+        },
+        "roll": {
+            "roller": "Tiradados de Dune",
+            "success": "Éxito",
+            "successPlural": "Éxitos",
+            "complication": "¡Surgió una complicación!",
+            "complicationPlural": "¡Hubo |#| complicaciones!",
+            "complicationrange": "El rango de complicación es "
+        },
+        "counting": {
+            "one": "1",
+            "two": "2",
+            "three": "3",
+            "four": "4",
+            "five": "5"
+        },
+        "apps": {
+            "target": "Número Objetivo (Habilidad + Motivación)",
+            "dicepoolwindow": "Reserva de dados",
+            "focus": "¿Usar especialidad?",
+            "determination": "¿Usar determinación?",
+            "complicationrange": "¿Rango de Complicaión (por defecto 20)?",
+            "pool": "Tamaño de la reserva",
+            "rolldice": "Tirar"
+        },
+	"roles": {
+	    "title": "Roles de la casa",
+	    "Ruler": "Gobernante",
+	    "Consort": "Consorte",
+	    "Heir": "Heredero",
+	    "Advisor": "Consejero",
+	    "Chief Physician": "Médico jefe",
+	    "Councillor": "Senescal",
+	    "Envoy": "Emisario",
+	    "envoy": "Emisario",
+	    "Marshall": "Jefe de seguridad",
+	    "Scholar": "Erudito",
+	    "Spymaster": "Maestro de espías",
+	    "Swordmaster": "Maestro de armas",
+	    "Treasurer": "Tesorero",
+	    "Warmaster": "Maestro de guerra"
+	},
+	"items": {
+	    "faction": "Restringido a facción",
+	    "skill": "Vinculado a Habilidad",
+	    "drive": "Vinculado a Motivación",
+	    "choose": "Escoger uno",
+	    "note": "Nota del jugador",
+	    "quality": "Calidad",
+	    "none": "Ninguna"
+	},
+	"domain": {
+	    "area": "Área de especialización",
+	    "field": "Campo del área",
+	    "details": "Detalles"
+	},
+	"skills": {
+        "Battle": "Batalla",
+        "Communicate": "Comunicación",
+        "Discipline": "Disciplina",
+        "Move": "Movimiento",
+        "Understand": "Intelecto"
+	},
+	"drives": {
+        "Duty": "Deber",
+        "Faith": "Fe",
+        "Justice": "Justicia",
+        "Power": "Poder",
+        "Truth": "Verdad"
+	}
+    }
+}

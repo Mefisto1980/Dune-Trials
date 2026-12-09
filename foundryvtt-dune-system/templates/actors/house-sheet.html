@@ -1,0 +1,116 @@
+<div class="{{cssClass}} flexcol dune house" autocomplete="off">
+  {{!-- Sheet Header --}}
+  <header class="sheet-header flexrow">
+    <section>
+    <div class="flexrow">
+      <div class="background flex2">
+	<h1 class="section-title">{{ localize "DUNE.Background" }}</h1>
+	<div class="flexrow">
+	  <label for="Name" class="flex1">{{ localize "DUNE.House" }}</label>
+          <input name="name" class="flex3" type="text" value="{{actor.name}}" id="Home"/>
+	</div>
+	<div class="flexrow">
+	  <label for="homeworld" class="flex1">{{ localize "DUNE.Homeworld" }}</label>
+          <input name="system.homeworld" class="flex3" type="text" value="{{actor.system.homeworld}}" id="Homeworld"/>
+	</div>
+	<div class="flexrow">
+	  <label for="Housetype" class="flex1">{{ localize "DUNE.Housetype" }}</label>
+          <input name="system.house_type" class="flex3" type="text" value="{{actor.system.house_type}}" id="Housetype"/>
+	</div>
+	<div class="flexrow">
+	  <label for="Traits" class="flex1">{{ localize "DUNE.HouseTraits" }}</label>
+          <input name="system.traits" class="flex3" type="text" value="{{actor.system.traits}}" id="Traits"/>
+	</div>
+      </div>
+      <div class="emblems">
+	<img class="profile" src="{{actor.img}}" title="{{ localize 'DUNE.crest' }}" data-edit="img" data-action="editImage"/>
+	<input name="system.motto" type="text" value="{{actor.system.motto}}" placeholder="{{ localize 'DUNE.motto' }}"/>
+      </div>
+      {{#if editable}}
+      <span class="soft-lock" data-action="toggleSoftLock"
+	    title="{{#if actor.system.softLock}}{{ localize 'DUNE.unlock' }}{{else}}{{ localize 'DUNE.lock' }}{{/if}}"
+	    ><i class="fas fa-lock{{#unless actor.system.softLock}}-open{{/unless}}"></i></span>
+      {{/if}}
+    </div>
+    </section>
+  </header>
+
+  {{!-- NPC Sheet Navigation --}}
+  <nav class="sheet-tabs sheet-navigation tabs" data-group="primary">
+    <a class="item active" data-tab="main">{{ localize "DUNE.HouseSheet" }}</a>
+    <a class="item" data-tab="biography">{{ localize "DUNE.HouseDetails" }}</a>
+  </nav>
+
+  {{!-- Sheet Body --}}
+  <section class="sheet-body">
+    <div class="tab amin" data-group="primary" data-tab="main">
+      <div class="domains">
+	<h1 class="section-title">{{ localize "DUNE.domains" }}<span class="btn add-domain" data-action="addDomain"><i class="fas fa-plus"></i></span></h1>
+	{{#each domains}}
+	{{#if system.primary}}
+	{{> "systems/dune/templates/part/domain.html" id=id }}
+	{{/if}}
+	{{/each}}
+	{{#each domains}}
+	{{#unless system.primary}}
+	{{> "systems/dune/templates/part/domain.html" id=id }}
+	{{/unless}}
+	{{/each}}
+      </div>
+      <div class="roles grid">
+	<h1 class="section-title">{{ localize "DUNE.roles.title" }}</h1>
+	<ul>
+	  {{#each actor.system.Roles as |role id|}}
+	  <li>
+	    <div class="flexrow">
+	      <label class="flex1" for="house-role-{{id}}">{{ localize (concat "DUNE.roles." id ) }}</label>
+	      <input class="flex3" name="system.Roles.{{id}}.name" type="text" value="{{role.name}}" />
+	    </div>
+	  </li>
+	  {{/each}}
+	</ul>
+      </div>
+      <div class="enemies grid">
+	<h1 class="section-title">{{ localize "DUNE.enemies" }}<span class="btn add-enemy" data-action="addEnemy"><i class="fas fa-plus"></i></span></h1>
+	<ul>
+	  {{#each enemies}}
+	  <li class="enemy" data-item-id="{{id}}">
+	    <div class="flexrow">
+	      <label class="flex1">{{ localize "DUNE.Name" }}</label>
+	      <input class="flex2" name="items.{{id}}.name" type="text" value="{{name}}" {{#unless ../editable}}disabled{{/unless}}/>
+	      <label class="flex1 second">{{ localize "DUNE.Type" }}</label>
+	      <input class="flex2" name="items.{{id}}.system.type" type="text" value="{{system.type}}" {{#unless ../editable}}disabled{{/unless}}/>
+	    </div>
+	    <div class="flexrow">
+	      <label class="flex1">{{ localize "DUNE.Hatred" }}</label>
+	      <input class="flex2" name="items.{{id}}.system.hatred" type="number" value="{{system.hatred}}" min="0" max="20" {{#unless ../editable}}disabled{{/unless}}/>
+	      <label class="flex1 second">{{ localize "DUNE.Reason" }}</label>
+	      <input class="flex2" name="items.{{id}}.system.reason" type="text" value="{{system.reason}}" {{#unless ../editable}}disabled{{/unless}}/>
+	    </div>
+	    {{#if ../owner}}
+	    <div class="flexrow">
+	      <label class="flex1">{{ localize "DUNE.Notes" }}</label>
+	      <textarea style="flex: 5" name="items.{{id}}.system.notes" {{#unless ../editable}}disabled{{/unless}}>{{system.notes}}</textarea>
+	    </div>
+	    {{/if}}
+	    {{#if ../editable}}
+	    <div class="flexrow">
+	      <span></span>
+	      <button class="del" type="button" data-item-id="{{id}}" data-action="removeEnemy"><span class="fas fa-trash"></span></button>
+	    </div>
+	    {{/if}}
+	  </li>
+	  {{/each}}
+	</ul>
+      </div>
+    </div>
+    {{!-- Biography Tab --}}
+    <div class="tab flexcol biography" data-group="primary" data-tab="biography">
+      <h1 style="flex: 0">{{ localize "DUNE.Biography" }}</h1>
+      <prose-mirror name="system.details.biography.value" toggled
+        value="{{actor.system.details.biography.value}}"
+        data-document-uuid="{{actor.uuid}}"
+        {{#unless editable}}disabled{{/unless}}>{{{enrichedBiography}}}</prose-mirror>
+    </div>
+  </section>
+</div>

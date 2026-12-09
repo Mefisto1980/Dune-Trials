@@ -1,0 +1,36 @@
+{
+  "name": "Subtle Step",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "jZH6M46VND90C1Rw",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You’re well-versed in methods of avoiding notice, and you reveal little that you do not intend to.",
+    "rule": "When you attempt a Move test to sneak or otherwise pass unseen through an area, or when you attempt to move an asset subtly during a conflict, the first extra d20 you purchase for the test is free.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!jZH6M46VND90C1Rw"
+}

@@ -1,0 +1,72 @@
+<div class="{{cssClass}} dune talent flexcol" autocomplete="off">
+  <header class="sheet-header flexrow">
+    <h1 class="name">
+      <input name="name" type="text" value="{{item.name}}" placeholder="{{ localize 'DUNE.Name' }}" />
+    </h1>
+  </header>
+  <section class="sheet-body flexcol">
+    <div class="description">
+      <textarea rows="8" name="system.description">{{item.system.description}}</textarea>
+    </div>
+    <div class="rule">
+      <textarea rows="8" name="system.rule">{{item.system.rule}}</textarea>
+    </div>
+    <div class="details flexcol">
+      <div class="flexrow faction">
+        <label for="faction-only" class="flex1">{{ localize 'DUNE.items.faction' }}</label>
+        <input name="system.faction" class="flex3" type="text" value="{{item.system.faction}}" id="faction-only"
+          placeholder="{{ localize 'DUNE.items.none' }}" {{#if actor }}readonly{{/if}} />
+      </div>
+      {{#if (or (not actor) item.system.forSkill) }}
+      <div class="flexrow skill">
+        <span class="flexrow">
+          <label for="for-skill" class="flex1">{{ localize 'DUNE.items.skill' }}</label>
+          <input name="system.forSkill" class="flex0" id="for-skill" type="checkbox" {{#if item.system.forSkill}}checked{{/if}}
+            {{#if actor }}disabled{{/if}} />
+        </span>
+        <select name="system.skill" class="flex3" {{#if item.system.forSkill}}required{{else}}disabled{{/if}}>
+          <option value="" disabled {{#unless item.system.skill}}selected{{/unless}}>{{ localize 'DUNE.items.choose' }}
+          </option>
+          <option {{#if (eq item.system.skill 'Battle' )}}selected{{/if}} value="Battle">{{ localize 'DUNE.battle' }}
+          </option>
+          <option {{#if (eq item.system.skill 'Communicate' )}}selected{{/if}} value="Communicate">{{ localize
+            'DUNE.communicate' }}</option>
+          <option {{#if (eq item.system.skill 'Discipline' )}}selected{{/if}} value="Discipline">{{ localize
+            'DUNE.discipline' }}</option>
+          <option {{#if (eq item.system.skill 'Move' )}}selected{{/if}} value="Move">{{ localize 'DUNE.move' }}</option>
+          <option {{#if (eq item.system.skill 'Understand' )}}selected{{/if}} value="Understand">{{ localize
+            'DUNE.understand' }}</option>
+        </select>
+      </div>
+      {{/if}}
+      {{#if (or (not actor) item.system.forDrive) }}
+      <div class="flexrow drive">
+        <span class="flexrow">
+          <label for="for-drive" class="flex1">{{ localize 'DUNE.items.drive' }}</label>
+          <input name="system.forDrive" class="flex0" id="for-drive" type="checkbox" {{#if item.system.forDrive}}checked{{/if}}
+            {{#if actor }}disabled{{/if}} />
+        </span>
+        <select name="system.drive" class="flex3" {{#if item.system.forDrive}}required{{else}}disabled{{/if}}>
+          <option value="" disabled {{#unless item.system.drive}}selected{{/unless}}>{{ localize 'DUNE.items.choose' }}
+          </option>
+          <option {{#if (eq item.system.drive 'Duty' )}}selected{{/if}} value="Duty">{{ localize 'DUNE.duty' }}</option>
+          <option {{#if (eq item.system.drive 'Faith' )}}selected{{/if}} value="Faith">{{ localize 'DUNE.faith' }}
+          </option>
+          <option {{#if (eq item.system.drive 'Justice' )}}selected{{/if}} value="Justice">{{ localize 'DUNE.justice' }}
+          </option>
+          <option {{#if (eq item.system.drive 'Power' )}}selected{{/if}} value="Power">{{ localize 'DUNE.power' }}
+          </option>
+          <option {{#if (eq item.system.drive 'Truth' )}}selected{{/if}} value="Truth">{{ localize 'DUNE.truth' }}
+          </option>
+        </select>
+      </div>
+      {{/if}}
+      {{#if actor }}
+      <div class="flexrow note">
+        <label for="player-note">{{ localize 'DUNE.items.note' }}</label>
+        <input name="system.note" id="player-note" type="text" value="{{item.system.note}}" />
+      </div>
+      {{/if}}
+    </div>
+  </section>
+</div>

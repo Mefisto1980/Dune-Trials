@@ -1,0 +1,36 @@
+{
+  "name": "Bold",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "5Pr3Hwm5GFBkdjBL",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "When you take calculated risks, you tend to succeed more often than seems reasonable.",
+    "rule": "When you select this talent, choose a single skill. When you attempt a test using the chosen skill, and you buy additional d20s by generating Threat for the gamemaster, you may re-roll a single d20 in that dice pool.",
+    "faction": "",
+    "skill": "",
+    "forSkill": true,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!5Pr3Hwm5GFBkdjBL"
+}

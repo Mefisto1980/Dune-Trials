@@ -1,0 +1,36 @@
+{
+  "name": "Stirring Rhetoric",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "gMFm53M8ybOZPqPo",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You are an able public speaker, and your words carry weight and purpose.",
+    "rule": "When you succeed at a Communicate test to address a group of people, you may select a number of those people equal to your Communicate skill. Those characters may re-roll a single d20 on the next test they attempt which uses the same drive that you used on your Communicate test.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!gMFm53M8ybOZPqPo"
+}

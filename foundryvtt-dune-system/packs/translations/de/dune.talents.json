@@ -1,0 +1,301 @@
+{
+	"label": "Talents",
+	"mapping": {
+		"description": "system.description",
+		"rule": "system.rule",
+		"faction": "system.faction"
+	},
+	"entries": {
+		"Adrenaline Shot": {
+			"name": "Adrenalinspritze",
+			"description": "Du kennst dich damit aus, Menschen wieder auf die Beine zu bringen, selbst wenn du sie nur für einen Moment ihren Schmerz vergessen lässt.",
+			"rule": "Durch den Einsatz einer Aktion kann der Charakter die Effekte einer beliebigen körperlichen Komplikation von einem Charakter entfernen, der sich in derselben Zone befindet. Diese Komplikation wird nicht entfernt und kehrt am Ende der Szene zurück, wenn sie nicht anderweitig entfernt wird. Dieses Talent kann nur einmal pro Szene und Charakter angewendet werden, kann aber auf jeden Charakter angewendet werden.",
+			"faction": "Suk-Arzt"
+		},
+		"Advisor": {
+			"name": "Berater",
+			"description": "Du hast ein Händchen dafür, anderen bei Problemen zu helfen.",
+			"rule": "Wenn du dieses Talent wählst, bestimme eine Fertigkeit. Immer wenn du einem Verbündeten hilfst und diese Fertigkeit einsetzt, darf der Verbündete, dem du hilfst, 1W20 in seinem Würfelpool neu würfeln."
+		},
+		"Binding Promise": {
+			"name": "Verbindliches Versprechen",
+			"description": "Ob durch dein Auftreten, deinen Ruf oder deine Überredenskünste, du hast etwas an dir, das Menschen zögern lässt, ein Versprechen zu brechen, das sie dir gegeben haben.",
+			"rule": "Wenn du bei einer Probe auf Kommunikation, um jemanden davon zu überzeugen, einem Versprechen oder einer Vereinbarung zuzustimmen, erfolgreich bist, kannst du 1, 2 oder 3 Punkte Momentum ausgeben, um diese Vereinbarung verbindlich zu machen. Wenn die Person das Versprechen brechen will, muss sie Bedrohung ausgeben, die dem doppelten Momentum entspricht, das du ausgegeben hast."
+		},
+		"Bold": {
+			"name": "Wagemut",
+			"description": "Wenn du kalkulierte Risiken eingehst, scheinst du häufiger Erfolg zu haben, als man erwarten würde.",
+			"rule": "Wenn du dieses Talent wählst, bestimme eine Fertigkeit. Wenn du eine Probe auf die gewählte Fertigkeit ablegst und durch das Erzeugen von Bedrohung zusätzliche W20 kaufst, darfst du einen einzelnen W20 aus diesem Würfelpool neu würfeln"
+		},
+		"Bolster": {
+			"name": "Ermutigen",
+			"description": "Deine Sicherheit und Entschlossenheit sind ein Leuchtfeuer für andere, die ohne dein Beispiel ins Wanken geraten könnten.",
+			"rule": "Einmal pro Szene, wenn ein Verbündeter eine Fertigkeitsprobe nicht besteht, darfst du sofort 2 Punkte Momentum ausgeben oder die Bedrohung um +2 erhöhen, um diesem Verbündeten zu erlauben, seinen Würfelpool neu zu würfeln. Wenn er neu würfelt, darf er deinen Disziplin-Wert anstelle der Fertigkeit verwenden, die er benutzt hat."
+		},
+		"Calculated Prediction": {
+			"name": "Berechnete Vorhersage",
+			"description": "Mithilfe der Fakten und Zahlen, die du memoriert hast, und deiner Fähigkeit, Informationen zu verarbeiten, kannst du versuchen, die Zukunft vorherzusagen. Solche Vorhersagen sind nicht hundertprozentig perfekt, da es Variablen geben kann, die du nicht kennst und die die Zukunft beeinflussen.",
+			"rule": "Du kannst dir ein paar Minuten Zeit nehmen, um über die Vorhersage der Zukunft zu meditieren. Dies erfordert eine Probe auf Wissen mit einer Schwierigkeit von 4; wenn sie erfolgreich ist, darfst du die Spielleiterin bitten, etwas zu sagen, das in der Zukunft wahrscheinlich eintreten wird. Für je 2 Punkte Momentum, die du ausgibst, darfst du eine zusätzliche Vorhersage verlangen. Die Spielleiterin kann diese Vorhersagen vage halten und muss keinen Kontext für die Vorhersage erklären oder warum diese Sache wahrscheinlich eintreten wird.",
+			"faction": "Mentat"
+		},
+		"Cautious": {
+			"name": "Vorsicht",
+			"description": "Du bist geduldig und umsichtig und handelst nur, wenn die Chancen zu deinen Gunsten stehen.",
+			"rule": "Wenn du dieses Talent wählst, wähle eine Fertigkeit. Wenn du eine Probe auf diese Fertigkeit ablegst und zusätzliche W20 durch Ausgabe von Momentum kaufst, darfst du einen einzelnen W20 aus diesem Würfelpool neu würfeln."
+		},
+		"Collaboration": {
+			"name": "Zusammenarbeit",
+			"description": "Du hast deine Verbündeten darauf trainiert, deine Expertise zu nutzen, und diese Mühe hat sich ausgezahlt.",
+			"rule": "Wenn du dieses Talent wählst, wähle eine Fertigkeit mit einem Wert von 6 oder höher. Immer wenn ein Verbündeter eine Probe auf diese Fertigkeit ablegt und du mit ihm kommunizieren kannst, darfst du 2 Punkte Momentum ausgeben, um ihm zu gestatten, deinen Wert für diese Fertigkeit und einen deiner Fokusse (falls zutreffend) zu verwenden."
+		},
+		"Combat Medic": {
+			"name": "Kampfsanitäter",
+			"description": "Du kannst schnelle medizinische Hilfe leisten, auch während eines Kampfes.",
+			"rule": "Als Aktion darfst du 1 Punkt Momentum ausgeben, um die erweiterte Aufgabe eines Verbündeten im physischen Kampf um -2 zu reduzieren.",
+			"faction": "Suk-Arzt"
+		},
+		"Constantly Watching": {
+			"name": "Immer Wachsam",
+			"description": "Du bist wachsam, an der Grenze zur Paranoia … Wenig trifft dich unvorbereitet.",
+			"rule": "Immer wenn du eine Fertigkeitsprobe zum Aufspüren von Gefahren oder versteckten Feinden ablegst, reduzierst du die Schwierigkeit um –2, bis auf ein Minimum von 0. Zusätzlich kannst du einmal pro Szene, wenn sich ein Feind entschließt, die Initiative zu behalten, die Kosten dafür um +2 erhöhen"
+		},
+		"Cool Under Pressure": {
+			"name": "Stressresistenz",
+			"description": "Wenn die Situation knifflig wird, holst du tief Luft und erledigst den Job.",
+			"rule": "Wenn du dieses Talent wählst, wähle eine Fertigkeit. Wenn du eine Probe mit dieser Fertigkeit ablegst, kannst du vor dem Würfeln 1 Entschlossenheitspunkt ausgeben, um die Probe automatisch erfolgreich zu bestehen, aber du generierst dabei kein Momentum. Die normalen Bedingungen für das Ausgeben von Entschlossenheit gelten weiterhin."
+		},
+		"Decisive Action": {
+			"name": "Enschlossenes Handeln",
+			"description": "Du gehst im Kampf Risiken ein, oft solche, die tollkühn oder unnötig wirken. Du hast ein Händchen dafür, dass sich diese Wagnisse auszahlen.",
+			"rule": "Wenn du in einem Konflikt eine Kampfprobe bestehst, um gegnerischen Besitz zu entfernen, und du einen oder mehrere Würfel durch Erzeugen von Bedrohung gekauft hast, darfst du 2 Punkte Momentum ausgeben, um einen zweiten gegnerischen Besitz zu entfernen."
+		},
+		"Dedication": {
+			"name": "Hingabe",
+			"description": "Dein Engagement für eine Sache ist unerschütterlich, und das hat dich schon durch so manche schwierige Situation gebracht.",
+			"rule": "Zu Beginn einer Szene, wenn kein Momentum im Gruppenpool ist, würfle 1W20. Falls der Wurf gleich deinem oder kleiner als dein Disziplin-Wert ist, erhöhe den Momentum-Pool der Gruppe um +1."
+		},
+		"Deliberate Motion": {
+			"name": "Bewusste Bewegung",
+			"description": "Jeder Schritt, den du tust, ist wohlüberlegt - und du bist außergewöhnlich trittsicher.",
+			"rule": "Wenn du eine Probe auf Bewegung ablegst und eine oder mehrere Komplikationen erleidest, darfst du Momentum ausgeben, um einige oder alle dieser Komplikationen zu ignorieren; dies kostet 1 Punkt Momentum pro ignorierter Komplikation."
+		},
+		"Direct": {
+			"name": "Führung",
+			"description": "Dein Wille und deine Präsenz können andere dazu bringen, schnell und effizient zu handeln.",
+			"rule": "Einmal pro Szene kannst du einem Verbündeten oder Untergebenen befehlen, zu handeln. Dies erfordert keine Probe von dir, aber der befohlene Verbündete darf sofort eine eigene Aktion versuchen, und du darfst jede Probe, die er ablegt, unterstützen. Wenn dies während eines Konfliktes geschieht, handelt der Verbündete in deinem Zug, unabhängig davon, ob er bereits gehandelt hat, und dies hindert ihn nicht daran, später in der Runde zu handeln."
+		},
+		"Driven": {
+			"name": "Getrieben",
+			"description": "Deine Entschlossenheit wankt niemals.",
+			"rule": "Nachdem du 1 Punkt Entschlossenheit ausgegeben hast, würfle 1W20. Wenn der Wurf gleich oder kleiner als dein (allein genommener) Disziplin-Wert ist, erhältst du diesen Punkt Entschlossenheit sofort zurück."
+		},
+		"Dual Fealty": {
+			"name": "Doppelte Verbundenheit",
+			"description": "Du schuldest zwei verschiedenen Fraktionen gleichermaßen deinen Dienst und dein Leben, und du genießt das Vertrauen von beiden.",
+			"rule": "Wähle zwei Fraktionen, denen gegenüber du loyal bist. Dies wird normalerweise dein Haus und eine andere Gruppe wie die Bene Gesserit sein, aber es kann jede beliebige Fraktion sein, mit der du vernünftigerweise Kontakt haben kannst. Beide Fraktionen sind sich deiner Loyalität zu beiden bewusst und erwarten, dass du die eine nicht an die andere verraten wirst. Du kannst mit Mitgliedern beider Fraktionen freundschaftlich interagieren, ohne mit Verrat oder anderen Gefahren rechnen zu müssen."
+		},
+		"Failed Navigator": {
+			"name": "Gescheiterter Navigator",
+			"description": "Du hast dich den Prüfungen unterzogen, um ein Gildennavigator zu werden, aber du bist an den geforderten Standards gescheitert … Dennoch wurde dein Bewusstsein für einen kurzen Moment eins mit dem Universum. Im Stress wiederholt dein Geist dies manchmal und gewährt dir eine Art momentane Einsicht.",
+			"rule": "Immer wenn du 1 Entschlossenheitspunkt ausgibst, gewährt dir die Spielleiterin eine zusätzliche Einsicht. Diese kann sich auf deine aktuellen Aktivitäten beziehen oder auch völlig unabhängig davon sein.",
+			"faction": "Raumgilde"
+		},
+		"Find Trouble": {
+			"name": "Ärger suchen",
+			"description": "Du weißt, wo du kriminelle Elemente finden kannst - egal, wo du bist.",
+			"rule": "Wo du dich auch befindest, einmal pro Abenteuer kannst du zu jedem Zeitpunkt die kriminelle Unterwelt oder den Schwarzmarkt kontaktieren (sofern es in diesem Gebiet einen solchen gibt). Das bedeutet nicht, dass man dir dort wohlgesonnen sein wird, sondern nur, dass du einen Kontakt finden kannst."
+		},
+		"Guildsman": {
+			"name": "Gildenmitglied",
+			"description": "Du hast Verbindungen zur Raumgilde, was dir mehr Zugang zu deren Ressourcen gewährt als den meisten anderen. Du bist kein Navigator, aber du kannst ein Agent, Vertreter, Bankier, Diplomat oder ein ähnlicher Mitarbeiter der Gilde sein.",
+			"rule": "Einmal pro Abenteuer kannst du deine Verbindung zur Raumgilde in Anspruch nehmen, um Einrichtungen oder Ressourcen der Gilde zu nutzen oder um ein Treffen mit wichtigen Personen innerhalb der Gilde zu organisieren. Du hast keine Befugnis, Forderungen an die Gilde selbst zu stellen. Wenn du im Laufe eines Abenteuers mehr als einmal Gildenressourcen nutzen musst, erhöht sich die Bedrohung beim zweiten Mal um +2, beim dritten Mal um +4 und so weiter, da deine wiederholte Nutzung das Risiko birgt, ungewünschte Aufmerksamkeit auf dich zu lenken.",
+			"faction": "Raumgilde"
+		},
+		"Hidden Motives": {
+			"name": "Verborgene Motive",
+			"description": "Du bist ein Meister darin, deine Absichten und Motivationen zu verbergen. Nur wenige wissen wirklich, was dich antreibt, selbst wenn sie glauben, dich zu verstehen.",
+			"rule": "Wenn ein Gegner eine Probe auf Wissen oder Kommunikation gegen dich verliert, kannst du sofort ein Merkmal erschaffen, das einen Irrglauben beschreibt, dem derjenige unterliegt."
+		},
+		"Hyperawareness": {
+			"name": "Hyperwahrnehmung",
+			"description": "Dein Training hat deine Wahrnehmung auf ein unglaubliches Maß geschärft, das es dir erlaubt, Details zu bemerken, die für andere zu fein sind, um sie wahrzunehmen. Mit diesen Einsichten kannst du Geheimnisse und Wahrheiten aufdecken, die anderen vielleicht nicht bewusst sind.",
+			"rule": "Wann immer du Momentum ausgibst, um über die aktuelle Situation, deinen aktuellen Standort oder eine Person, die du gerade beobachten kannst, Informationen zu erlangen, kannst du für den ersten ausgegebenen Punkt Momentum zwei Fragen stellen. Außerdem gelten die Grenzen dessen, was andere wahrnehmen könnten, für deine Fragen nicht.",
+			"faction": "Bene-Gesserit"
+		},
+		"Imperial Conditioning": {
+			"name": "Imperiale Konditionierung",
+			"description": "Durch intensive psychologische Konditionierung kannst du kein menschliches Leben nehmen oder einen Menschen zu Schaden kommen lassen. Dies ist ein notwendiger Schritt, denn diejenigen mit Macht und Status müssen frei sein von der Angst, dass ihre Ärzte Assassinen sein könnten.",
+			"rule": "Du kannst keinem Menschen willentlich Schaden zufügen oder ihn töten. Jeder Versuch, dich zu einer solchen Handlung zu zwingen, scheitert automatisch, und jede Fertigkeitsprobe, um einen anderen davon zu überzeugen, dass du ihm kein Leid zufügen willst, gelingt dir automatisch.",
+			"faction": "Suk-Arzt"
+		},
+		"Improved Resources": {
+			"name": "Verbesserte Ressourcen",
+			"description": "Du hast einen erleichterten Zugang zu den Werkzeugen und Ressourcen, die du benötigst, um deine Ziele zu erreichen.",
+			"rule": "Du kannst die Anzahl deiner Besitztümer um +1 erhöhen. Dieses Talent kann mehrfach erworben werden."
+		},
+		"Improvised Weapon": {
+			"name": "Improvisierte Waffe",
+			"description": "Du kannst die harmlosesten Gegenstände im Handumdrehen in tödliche Waffen verwandeln.",
+			"rule": "Einmal pro Szene kannst du (ohne Kosten) einen Gegenstand der Qualität 0 erschaffen, den du in einem persönlichen Konflikt oder einem Scharmützel einsetzen kannst. Dabei kann es sich um einen Stein, eine zerbrochene Flasche oder eine Glasscherbe handeln, in jedem Fall reicht es aus, um als Waffe zu fungieren. Der Gegenstand wird am Ende des Konfliktes, in dem er verwendet wurde, entfernt, da er zu stark beschädigt ist, erneut verwendet zu werden."
+		},
+		"Intense Study": {
+			"name": "Intensives Studium",
+			"description": "Du bist extrem belesen und verfügst über umfangreiches Wissen zu einer Vielzahl von Themen.",
+			"rule": "Einmal pro Szene darfst du deine Wissensfertigkeit bei einer Fertigkeitsprobe anstelle einer anderen Fertigkeit einsetzen, und es gilt, dass du für diese Probe einen Fokus hast."
+		},
+		"Make Haste": {
+			"name": "Sich Beeilen",
+			"description": "Schnelligkeit hat ihren Wert, aber auch ihren Preis.",
+			"rule": "Wenn du eine Probe auf Bewegung ablegst, kannst du dich entscheiden, eine zusätzliche Komplikation zu erleiden, um dafür einen automatischen Erfolg bei der Probe zu erzielen. Während eines Konfliktes darfst du die Bedrohung um +1 erhöhen, um die erste Aktion durchzuführen, unabhängig davon, wer sonst zuerst handeln würde."
+		},
+		"Mask of Power": {
+			"name": "Maske der Macht",
+			"description": "Du kannst vortäuschen, mehr über die Geheimnisse eines Gegners zu wissen, als du tatsächlich weißt.",
+			"rule": "Einmal pro Szene kannst du (ohne Kosten) einen Besitz, wie z. B. erpresserische Beweise oder einen geschuldeten Gefallen, erschaffen, der es dir erlaubt, eine Intrige oder einen Spionagekonflikt mit einer Person deiner Wahl zu beginnen. Der Besitz ist natürlich eine Lüge; du hast rein gar nichts, aber dein Ziel weiß das nicht. Der Besitz wird entfernt, sobald der Konflikt vorbei ist, und wenn du besiegt wirst, wird die Tatsache, dass du geblufft hast, aufgedeckt und du erleidest eine zusätzliche Komplikation."
+		},
+		"Master-at-Arms": {
+			"name": "Waffenmeister",
+			"description": "Dein Fachwissen über den Kampf ist beachtlich. Nur wenige können es mit deiner Effektivität im Kampf aufnehmen.",
+			"rule": "Zu Beginn eines Duells, Scharmützels oder einer Kampfszene wählst du einen Besitz, der eine Nahkampfwaffe oder eine Truppeneinheit darstellt. Aufgrund deines Könnens darfst du 1 Momentum ausgeben, um die Qualität dieses Besitzes für den nächsten Konflikt in dieser Szene um +1 zu verbessern."
+		},
+		"Masterful Innuendo": {
+			"name": "Meisterhafte Anspielung",
+			"description": "Du hast ein besonderes Talent dafür, mehr als eine Sache auf einmal zu sagen. Du vermitteltst eine Botschaft mit der wörtlichen Bedeutung deiner Worte und eine weitere mit Anspielungen, Andeutungen und Signalen, die nur die beabsichtigten Empfänger verstehen werden.",
+			"rule": "Wenn du eine Probe auf Kommunikation ablegst, kannst du die Schwierigkeit der Probe um +1 erhöhen, um eine versteckte Botschaft in deinen Worten zu verbergen. Du musst angeben, wer der beabsichtigte Empfänger dieser versteckten Botschaft ist. Andere Personen als der vorgesehene Empfänger können nicht erkennen, dass du eine andere Nachricht versteckt hast, es sei denn, sie haben dieses Talent oder eine andere Fähigkeit, Dinge zu erkennen, die Menschen normalerweise nicht erkennen können (wie z. B. das Talent Hyperwahrnehmung)."
+		},
+		"Mentat Discipline": {
+			"name": "Mentatendisziplin",
+			"description": "Intensive mentale Konditionierung und umfangreiches Training haben deinen Intellekt mächtig und wertvoll werden lassen. Du kannst große Mengen an Informationen in außerordentlicher Geschwindigkeit behalten und verarbeiten.",
+			"rule": "Du hast ein nahezu perfektes Erinnerungsvermögen, selbst für die komplexesten Daten. Wenn du eine Probe auf Wissen ablegst, die sich auf das Erinnern von Daten bezieht, kannst du einen der W20 in deinem Pool, statt ihn zu würfeln, so behandeln, als würde er eine 1 zeigen.",
+			"faction": "Mentat"
+		},
+		"Mind Palace": {
+			"name": "Gedankenpalast",
+			"description": "Du hast ein außergewöhnliches Erinnerungsvermögen und kannst Orte und Ereignisse, die du erlebt hast, mit perfekter Genauigkeit rekonstruieren, sodass du später auf sie zurück- greifen kannst.",
+			"rule": "Du kannst eine Probe auf Wissen mit Schwierigkeit 0 ablegen, um dich an ein vergangenes Ereignis oder an einen Ort zu erinnern, an dem du schon einmal warst. Das Momentum, das du bei dieser Probe generierst, kannst du verwenden, um dich an Fakten und Details über dieses Ereignis oder diesen Ort zu erinnern; dies wird wie Informationen erlangen behandelt, aber du kannst Fragen über Dinge stellen, denen du zuvor begegnet bist, und nicht nur über solche, die aktuell in der Szene vorhanden sind.",
+			"faction": "Mentat"
+		},
+		"Nimble": {
+			"name": "Flink",
+			"description": "Du bist schnell auf den Beinen, und nur wenige Hindernisse können dich aufhalten.",
+			"rule": "Wenn du eine Probe auf Bewegung ablegst, um dich über, durch oder um schwieriges Gelände oder ähnliche physische Hindernisse herum zu bewegen (z. B. während eines Duells oder Scharmützels), kannst du die Schwierigkeit der Probe um -2 reduzieren. Wenn dies die Schwierigkeit auf 0 reduziert, kannst du dich frei über oder um das Hindernis herum bewegen, als existiere es nicht."
+		},
+		"Other Memory": {
+			"name": "Genetische Erinnerungen",
+			"description": "Du hast dich der Agonie unterzogen, an der eine andere Ehrwürdige Mutter teilgenommen hat, und kannst nun auf die Erinnerungen und Weisheit all deiner Vorfahren zurückgreifen. Im Zuge dessen bist du eine Ehrwürdige Mutter der Bene Gesserit geworden.",
+			"rule": "Du musst eine Ehrwürdige Mutter der Bene Gesserit sein (und ein entsprechendes Merkmal besitzen, das dies widerspiegelt), um dieses Talent zu wählen. Wenn dieses Talent im Spiel gewählt wird, muss eine andere Ehrwürdige Mutter anwesend und in physischem Kontakt mit dir stehen, um dieses genetische Gedächtnis an dich weiterzugeben. Wann immer du eine Probe ablegst, bei der das Wissen über vergangene Ereignisse - auch solche, die viele Generationen zurückliegen - von Vorteil wäre, erhältst du automatisch 3 Erfolge. Du kannst dein genetisches Gedächtnis auch nach Belieben an andere Ehrwürdige Mütter weitergeben.",
+			"faction":"Bene-Gesserit"
+		},
+		"Passive Scrutiny": {
+			"name": "Passive Überprüfung",
+			"description": "Du bemerkst schnell Details, die später von Bedeutung sein können.",
+			"rule": "Wenn du eine Szene betrittst, darfst du der Spielleiterin eine Frage stellen, als hättest du Momentum für Informationen erlangen ausgegeben."
+		},
+		"Performer": {
+			"name": "Unterhalter",
+			"description": "Deine Fähigkeiten in Musik oder Poesie helfen, deine Kameraden zu beruhigen und zu inspirieren.",
+			"rule": "Einmal pro Szene darfst du die Gruppe mit einer kurzen Darbietung unterhalten. Dies kann das Spielen des Balisetts, Singen, Rezitieren eines Gedichts, Tanzen oder sogar Jonglieren sein. Nach der Darbietung darfst du +1 zum Momentum-Pool der Gruppe hinzufügen."
+		},
+		"Prana-Bindu": {
+			"name": "Prana-Bindu-Konditionierung",
+			"description": "Du hast die absolute Kontrolle über deinen Körper. Jeder Muskel und jeder Nerv gehorcht dir, und du hast sogar deine eigene Körperchemie und deinen Stoffwechsel im Griff.",
+			"rule": "Wann immer du eine Probe auf Bewegung oder Disziplin ablegst, die auf deiner Körperbeherrschung beruht, darfst du 1W20 neu würfeln. Du kannst deine Atmung, deinen Herzschlag und deine inneren Organe perfekt kontrollieren (einschließlich der Fähigkeit, zu entscheiden, ob du ein Kind empfangen willst, und die Bestimmung der körperlichen und genetischen Merkmale des Kindes).",
+			"faction": "Bene-Gesserit"
+		},
+		"Priority Boarding": {
+			"name": "Priority Boarding",
+			"description": "Du kannst ein paar Gefallen einfordern, um sicherzustellen, dass die Gildeninspektoren nicht zu lange brauchen, um dein Gepäck zu begutachten.",
+			"rule": "Du musst keine Bestechungsgelder anbieten, um sicherzustellen, dass die Gildeninspektoren dich einfach beim Wort nehmen, dass deine Fracht und dein Besitz so sind, wie sie sein sollten. So kannst du alles an Bord eines Gildenschiffes schmuggeln. Wenn jedoch etwas, das du an Bord gebracht hast, der Gilde Probleme verursacht, verlierst du dieses Talent.",
+			"faction": "Raumgilde"
+		},
+		"Putting Theory into Practice": {
+			"name": "Theorie in die Praxis umsetzen",
+			"description": "Du hast gelernt, wie du neu gewonnenes Wissen schnell in einen praktischen Vorteil verwandeln kannst.",
+			"rule": "Einmal pro Szene, wenn du Informationen erlangst, darfst du kostenlos ein Merkmal erschaffen, das einen Vorteil, eine Gelegenheit oder eine Schwäche darstellen muss, die du mit den erhaltenen Informationen identifiziert hast."
+		},
+		"Ransack": {
+			"name": "Durchstöbern",
+			"description": "Wenn die Zeit drängt, ist es dir wichtiger, die Arbeit zu erledigen, als deine Spuren zu verwischen.",
+			"rule": "Wenn du eine Probe auf Wissen ablegst, um ein Gebiet zu durchsuchen, darfst du die Bedrohung um +2 erhöhen, um die Schwierigkeit der Probe um -1 zu reduzieren und um die Zeit zu halbieren, die du für den Versuch benötigst."
+		},
+		"Rapid Maneuver": {
+			"name": "Blitzartiges Manöver",
+			"description": "Du bist schnell, kannst geschickt Gelände durchqueren, den kürzesten Weg finden und deine Werkzeuge schneller als die meisten anderen zum Einsatz bringen.",
+			"rule": "Wenn du eine Fertigkeitsprobe ablegst, um ein Ziel schnell zu erreichen, während du dich zu Fuß oder in einem Fahrzeug bewegst, reduziere die Schwierigkeit um -1. Wenn du in einem Konflikt einen Besitz bewegst, darfst du den Besitz für 1 statt für 2 Punkte Momentum eine zusätzliche Zone bewegen."
+		},
+		"Rapid Recovery": {
+			"name": "Schnelle Erholung",
+			"description": "Du erlangst nach einer Verletzung schnell deine Kampf- form zurück, auch wenn es riskant sein mag, ins Gefecht zurückzukehren.",
+			"rule": "Einmal pro Szene, zu Beginn deines Zuges, darfst du die Bedrohung um +2 erhöhen, um eine Komplikation zu entfernen, die eine Verletzung darstellt. Zusätzlich darfst du wäh- rend eines Konfliktes ein weiteres Mal zahlen, um Niederlage abwenden zu kaufen."
+		},
+		"Resilience": {
+			"name": "Widerstandsfähigkeit",
+			"description": "Es braucht viel, um dich in einem Konflikt zu Fall zu bringen. Du stehst öfter wieder auf als die meisten anderen.",
+			"rule": "Normalerweise darf man nur einmal pro Szene eine Niederlage abwenden. Du kannst dies zweimal pro Szene tun, aber nur, wenn du dich in einem Konflikt befindest, in dem du die aufgeführte Fertigkeit einsetzt.",
+			"faction": "Fremen"
+		},
+		"Rigorous Control": {
+			"name": "Strenge Kontrolle",
+			"description": "Du bist eine Insel der Ruhe inmitten des Chaos des Universums und behältst die Kontrolle über dich selbst, wenn du nichts anderes kontrollieren kannst.",
+			"rule": "Wann immer du eine erweiterte Aufgabe versuchst, deren Anforderung auf einer deiner Fertigkeiten basiert, kannst du für den Preis von 1 Momentum für die Aufgabe deine Disziplin anstelle der normalerweise verwendeten Fertigkeit einsetzen. Wenn die Anforderung normalerweise auf deiner Disziplin basieren würde, bekommst du einen zusätzlichen Punkt auf die Erfüllung der Aufgabe angerechnet."
+		},
+		"Specialist": {
+			"name": "Spezialist",
+			"description": "Deine Pflichten erfordern, dass du einen größeren Typ einer bestimmten Art von Besitz verwaltest.",
+			"rule": "Du kannst dieses Talent mehrfach erwerben. Jedes Mal, wenn du dieses Talent auswählst, wähle eine einzelne Kategorie von Besitz aus der folgenden Liste: Duellieren, Kriegsführung, Spionage oder Intrige. Du erhöhst die Anzahl deiner Besitztümer um +2, aber diese zwei zusätzlichen Besitztümer müssen aus der gewählten Kategorie stammen."
+		},
+		"Stirring Rhetoric": {
+			"name": "MItreissende Rhetorik",
+			"description": "Du bist ein fähiger Redner, und deine Worte haben Gewicht und Bedeutung.",
+			"rule": "Wenn dir beim Ansprechen einer Gruppe eine Probe auf Kommunikation gelingt, darfst du eine Anzahl Personen daraus auswählen, die deiner Kommunikationsfertigkeit entspricht. Diese Charaktere dürfen bei der nächsten Probe, die sie ablegen, die dieselbe Motivation verwendet, die du bei deiner Probe auf Kommunikation verwendet hast, 1W20 neu würfeln."
+		},
+		"Subtle Step": {
+			"name": "Subtile Bewegung",
+			"description": "Du bist versiert darin, nicht aufzufallen, und du verrätst wenig unbeabsichtigt.",
+			"rule": "Wenn du eine Probe auf Bewegung ablegst, um zu schleichen oder auf andere Weise ungesehen durch ein Gebiet zu gelangen, oder wenn du versuchst, einen Besitz während eines Konfliktes unauffällig zu bewegen, ist der erste zusätzliche W20, den du für die Probe erhältst, kostenlos."
+		},
+		"Subtle Words": {
+			"name": "Subtile Worte",
+			"description": "Du bist geschickt darin, andere mit ein paar leisen Worten, die zur richtigen Zeit am richtigen Ort gesprochen werden, zu beeinflussen. Vielleicht merken noch nicht einmal sie selbst, welchen Einfluss deine Worte haben.",
+			"rule": "Wenn du eine Probe auf Kommunikation ablegst und einen oder mehrere Würfel durch Ausgabe von Momentum kaufst, kannst du den Charakter, mit dem du gesprochen hast, kostenlos mit einem neuen Merkmal belegen, das deinen Einfluss auf seine Gedanken oder seine Stimmung widerspiegelt."
+		},
+		"The Reason I Fight": {
+			"name": "Der Grund, weshalb ich Kämpfe (Motivation)",
+			"description": "Können ist nicht der einzige Faktor, der über den Sieg entscheidet; diejenigen mit einer größeren Willenskraft und Zielstrebigkeit können triumphieren, wenn sie eigentlich hätten scheitern müssen.",
+			"rule": "Wenn du dieses Talent wählst, wähle eine Motivation mit einem Wert von 6 oder höher. Wenn du eine Kampfprobe mit der gewählten Motivation ablegst und das Motivationsmotto mit der versuchten Aktion übereinstimmt, darfst du 1W20 neu würfeln."
+		},
+		"The Slow Blade": {
+			"name": "Langsame Klinge",
+			"description": "Langsam geführte Klingen können Schilde durchdringen. Du bist versiert in den subtilen Möglichkeiten, die Verteidigung eines Gegners zu umgehen.",
+			"rule": "Wenn du während eines Duells oder eines Scharmützels einen Angriff mit einer Nahkampfwaffe ausführst und du einen oder mehrere Würfel durch Ausgaben von Momentum kaufst, darfst du einen Besitz des Gegners wählen, der sich in der gleichen Zone wie dein Angriff befindet: Du kannst diesen Besitz während deines Angriffs ignorieren."
+		},
+		"To Fight Someone Is to Know Them": {
+			"name": "Jemanden zu bekämpfen, bedeuetet, ihn zu kennen",
+			"description": "Du bist ein Experte darin, deine Gegner in einem Konflikt zu studieren, zu lernen, wie sie denken und ihnen Geheimnisse zu entlocken, basierend darauf, wie sie sich bewegen, angreifen und verteidigen.",
+			"rule": "Wenn du dieses Talent wählst, wähle eine Fertigkeit. Wenn du einen Konflikt mit der gewählten Fertigkeit gewinnst, erhältst du 2 Bonus-Momentum-Punkte, die du für Informationen erlangen oder das Erschaffen eines Merkmals verwenden kannst, das ein Wissen oder eine Einsicht darstellt, die du über deinen Gegner gewonnen hast."
+		},
+		"Twisted Mentat": {
+			"name": "Verdorbener Mentat",
+			"description": "Deine Mentatenfähigkeiten wurden von den Bene Tleilax so geformt und entwickelt, dass so belanglose Dinge wie Moral, Tabu oder Anstand dich nicht belasten.",
+			"rule": "Immer wenn du eine Probe auf Wissen ablegst, generierst du 1 Bonus-Momentum-Punkt für jeden Würfel, den du durch die Erhöhung von Bedrohung gekauft hast. Dieses Bonus-Momentum darf nur verwendet werden, um darüber Informationen zu erlangen, wie man einer Person in der Szene am effektivsten schaden oder Schmerzen zufügen kann, oder um ein Merkmal zu erschaffen, das eine von dir entdeckte Schwäche darstellt, die du ausnutzen kannst. Dieses Talent kann nur bei der Charaktererschaffung gewählt werden.",
+			"faction": "Mentat"
+		},
+		"Unquestionable Loyalty": {
+			"name": "Unerschütterliche Loyalität",
+			"description": "Deine Loyalität zu deinem Haus ist so stark, dass sie dich selbst unter den schlimmsten Umständen zum Handeln antreiben kann.",
+			"rule": "Zu Beginn jedes Abenteuers beginnst du mit einem zusätzlichen Entschlossenheitspunkt. Dieser zusätzliche Punkt kann nur für eine Aktion verwendet werden, die im direkten Dienst für dein Haus steht."
+		},
+		"Verify": {
+			"name": "Verifizieren",
+			"description": "Du hast so viele Daten zur Verfügung, dass du sehen kannst, wo sie sich widersprechen und welche nicht der Wahrheit entsprechen.",
+			"rule": "Du darfst 1 Punkt Momentum ausgeben, um die Spielleiterin zu fragen, ob eine Information, über die du verfügst, wahr oder falsch ist. Du musst keine Fertigkeitsprobe wie bei Information erlangen ablegen, und bei den Daten kann es sich sowohl um deine Vermutung als auch um ein konkretes Dokument oder ein Gerücht handeln.",
+			"faction": "Mentat"
+		},
+		"Voice": {
+			"name": "Stimme",
+			"description": "Du wurdest darin geschult, deine Stimme zu modulieren, um das Unterbewusstsein anderer zu beeinflussen. Mit dieser Fertigkeit kannst du andere subtil manipulieren, Motivationen und Stimmungen verändern oder sogar unwillige Personen zum Handeln zwingen.",
+			"rule": "Du kannst die Stimme immer dann einsetzen, wenn du mit einer anderen Person sprichst, allerdings musst du diese vorher eine kurze Zeit lang beobachten können und die Person muss in der Lage sein, dich sprechen zu hören. Wenn du die Stimme einsetzt, kannst du die Bedrohung um +1, +2 oder +3 Punkte erhöhen, um die gleiche Anzahl von automatischen Erfolgen bei jeder Probe auf Kommunikation zu erzielen, die du ablegst, um dein gewähltes Ziel zu beeinflussen. Je größer die Anzahl der automatischen Erfolge, desto offensichtlicher ist dein Einsatz der Stimme, was andere bemerken könnten. Dein Training erlaubt es dir auch, diese automatischen Erfolge bei jeder Probe zu kaufen, die abgelegt wird, um den Effekten der Stimme zu widerstehen.",
+			"faction":"Bene-Gesserit"
+		}
+	}
+}

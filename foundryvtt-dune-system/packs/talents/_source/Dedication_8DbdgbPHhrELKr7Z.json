@@ -1,0 +1,36 @@
+{
+  "name": "Dedication",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "8DbdgbPHhrELKr7Z",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "Your commitment to a cause is unwavering, and this has carried you through many a tough situation.",
+    "rule": "At the start of a scene, if there is no Momentum in the group pool, roll 1d20. If you roll equal to or less than your Discipline score, add 1 to the group Momentum pool.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!8DbdgbPHhrELKr7Z"
+}

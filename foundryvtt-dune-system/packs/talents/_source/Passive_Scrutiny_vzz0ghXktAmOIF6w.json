@@ -1,0 +1,36 @@
+{
+  "name": "Passive Scrutiny",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "vzz0ghXktAmOIF6w",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You are quick to notice details which may be of importance later.",
+    "rule": "When you enter a scene, you may ask one question of the gamemaster as if you’d spent Momentum to Obtain Information.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!vzz0ghXktAmOIF6w"
+}

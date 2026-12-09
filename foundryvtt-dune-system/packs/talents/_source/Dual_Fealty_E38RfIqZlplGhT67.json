@@ -1,0 +1,36 @@
+{
+  "name": "Dual Fealty",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "E38RfIqZlplGhT67",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You owe your service and your life to two different factions equally, and you have the trust of both.",
+    "rule": "Choose two factions to be loyal to. This will normally be your House and another group such as the Bene Gesserit, but it can be to any two factions you would reasonably have contact with. Both factions are aware of your loyalties to both and expect that you will not betray one to the other.\nYou may interact on friendly terms with members of both factions, without any expectations of betrayal or other peril.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!E38RfIqZlplGhT67"
+}

@@ -1,0 +1,80 @@
+# -*- yaml -*-
+default:
+  before_script:
+    - apk add jq make zip curl npm
+
+stages:
+  - build
+  - upload
+  - release
+
+image: registry.gitlab.com/gitlab-org/release-cli:latest
+    
+variables:
+  PACKAGE_REGISTRY_URL: "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/foundryvtt-dune-system"
+  PKG: "dune-${CI_COMMIT_TAG}.zip"
+  PKG_U: "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/foundryvtt-dune-system/${CI_COMMIT_TAG}/dune-${CI_COMMIT_TAG}.zip"
+  MANIFEST_U: "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/foundryvtt-dune-system/${CI_COMMIT_TAG}/system.json"
+  MANIFEST: "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/foundryvtt-dune-system/latest/system.json"
+  FVTT_PASSWORD: "${PACKAGE_RELEASE_TOKEN}"
+  FVTT_CHANGELOG_URL: "https://gitlab.com/fvtt-modiphius/foundryvtt-dune-system/-/releases/${CI_COMMIT_TAG}"
+  FVTT_MANIFEST_URL: "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/packages/generic/foundryvtt-dune-system/${CI_COMMIT_TAG}/system.json"
+  FVTT_USERNAME: bastien
+  FVTT_PACKAGE_ID: dune
+
+prepare_job:
+  stage: build
+  rules:
+    - if: $CI_COMMIT_TAG                  # Run this job when a tag is created manually
+  script:
+    - echo 'running prepare_job'
+    - (cd release ; npm install)
+    - rm -Rf dune
+    - make clean build TAG='${CI_COMMIT_TAG}'
+    - node release/pack.mjs _build
+    - mv _build dune
+  artifacts:
+    paths: ['dune']
+
+upload:
+  stage: upload
+  rules:
+    - if: $CI_COMMIT_TAG                  # Run this job when a tag is created manually
+  script:
+    - zip -r dune.zip dune
+    - |
+      curl --header "JOB-TOKEN: ${CI_JOB_TOKEN}" --upload-file dune.zip "${PKG_U}"
+    - |
+      curl --header "JOB-TOKEN: ${CI_JOB_TOKEN}" --upload-file dune/system.json "${MANIFEST_U}"
+    - |
+      curl --header "JOB-TOKEN: ${CI_JOB_TOKEN}" --upload-file dune/system.json "${MANIFEST}"
+
+release_job:
+  stage: release
+  rules:
+    - if: $CI_COMMIT_TAG                  # Run this job when a tag is created manually
+  script:
+#    - echo 'running release_job'
+    - apk add jq
+    - |
+      if [ -z "$FVTT_MINIMUM_CORE_VERSION" ] ; then
+        export FVTT_MINIMUM_CORE_VERSION=$(jq -r '.compatibility.minimum' dune/system.json)
+      fi
+      if [ -z "$FVTT_VERIFIED_CORE_VERSION" -a -z "$FVTT_COMPATIBLE_CORE_VERSION" ] ; then
+        export FVTT_VERIFIED_CORE_VERSION=$(jq -r '.compatibility.verified' dune/system.json)
+      fi
+      if [ -z "$FVTT_MAXIMUM_CORE_VERSION" ] ; then
+        export FVTT_MAXIMUM_CORE_VERSION=$(jq -r '.compatibility.maximum' dune/system.json)
+      fi
+    - |
+      release-cli create --name "Release $CI_COMMIT_TAG" --tag-name $CI_COMMIT_TAG \
+      --assets-link "{\"name\":\"${PKG}\",\"url\":\"${PKG_U}\"}" \
+      --assets-link "{\"name\":\"system.json\",\"url\":\"${MANIFEST_U}\"}" \
+      --assets-link "{\"name\":\"manifest.json\",\"url\":\"${MANIFEST}\"}"
+    - apk add npm
+    - node release/release.mjs
+#  release:
+#    name: 'Release $CI_COMMIT_TAG'
+#    description: 'Created using the release-cli'
+#    tag_name: '$CI_COMMIT_TAG'
+#    ref: '$CI_COMMIT_TAG'

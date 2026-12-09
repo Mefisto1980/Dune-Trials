@@ -1,0 +1,36 @@
+{
+  "name": "Voice",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "2GTzcB8Jg3psRr4H",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You have been trained to modulate your voice to influence the subconscious minds of others. With this skill you can subtly manipulate others, alter motivations and moods, or even compel action from the unwilling.",
+    "rule": "You may use Voice whenever you speak to someone else, though you must be able to observe them for a short while beforehand, and they must be able to hear you speak. When you use Voice, you may add one, two, or three points to Threat to score the same number of automatic successes on any Communicate test made to influence your chosen target. The greater the number of automatic successes, the more overt your use of Voice, which others may notice. Your training also allows you to buy those automatic successes on any test made to resist the effects of Voice.",
+    "faction": "Bene Gesserit",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!2GTzcB8Jg3psRr4H"
+}

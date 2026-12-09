@@ -1,0 +1,36 @@
+{
+  "name": "Unquestionable Loyalty",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "z3TPzFPqkOv2yfsa",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "Your loyalty to your House is such that it can drive you to action even in the direst of circumstances.",
+    "rule": "At the start of each adventure, you begin with one additional point of Determination. This extra point can only be used on an action which is in direct service to your House.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!z3TPzFPqkOv2yfsa"
+}

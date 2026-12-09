@@ -1,0 +1,36 @@
+{
+  "name": "Advisor",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "UbVSkEYgV3cTPbg0",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You’ve got a knack for guiding others through problems.",
+    "rule": "When you choose this talent, select a single skill. Whenever you assist an ally and you use that skill, the ally you assist may re-roll a single d20 in their dice pool.",
+    "faction": "",
+    "skill": "",
+    "forSkill": true,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!UbVSkEYgV3cTPbg0"
+}

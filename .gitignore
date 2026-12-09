@@ -1,0 +1,34 @@
+# Node modules
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Foundry VTT specific
+.foundryconfig.json
+packs/**/*.db
+packs/**/*.lock
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Session/Cache
+.cache/
+.session/
+
+# Build artifacts
+dist/
+build/

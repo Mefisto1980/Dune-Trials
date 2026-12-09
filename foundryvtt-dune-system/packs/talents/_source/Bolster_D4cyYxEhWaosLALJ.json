@@ -1,0 +1,36 @@
+{
+  "name": "Bolster",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "D4cyYxEhWaosLALJ",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "Your certainty and resolve are a beacon to others, who might waver without your example.",
+    "rule": "Once per scene, when an ally fails a skill test, you may immediately spend 2 points of Momentum or add 2 to Threat to allow that ally to re-roll their dice pool. When they re-roll, they may use your Discipline score instead of the skill they were using.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!D4cyYxEhWaosLALJ"
+}

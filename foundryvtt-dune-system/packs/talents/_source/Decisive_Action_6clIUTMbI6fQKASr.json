@@ -1,0 +1,36 @@
+{
+  "name": "Decisive Action",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "6clIUTMbI6fQKASr",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You take risks in combat, often ones that seem foolhardy or needless. You have a knack for making those gambles pay off.",
+    "rule": "In a conflict, when you succeed at a Battle test to remove an opponent’s assets, and you bought one or more dice by generating Threat, you may spend 2 points of Momentum to remove a second enemy asset.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!6clIUTMbI6fQKASr"
+}

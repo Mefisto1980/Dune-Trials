@@ -1,0 +1,34 @@
+{
+  "_id": "LLUxdhB8do2ulkT7",
+  "name": "Lasgun",
+  "type": "asset",
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "12.327",
+    "systemId": "dune",
+    "systemVersion": "12.0.7",
+    "createdTime": null,
+    "modifiedTime": 1735730808732,
+    "lastModifiedBy": "ivsru9grUntcRBn1",
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "UZCr0JURJiaIINUF": 3
+  },
+  "system": {
+    "temporary": false,
+    "quality": 0,
+    "description": "The most commonly used firearm in the Imperium. These continuous wave-laser projectors are fitted into either pistols or rifles, enhancing their range. The beam forms a tight, narrow laser that can be widened, reducing the strength while increasing the area impacted.\n\nLasguns use an energy cell capable of firing 30 shots before needing to be replaced. The number of shots is based on the narrow beam setting, and wider beams require additional energy. The universe is filled with lasguns, befitting the planet, culture, and group using them, making countless variants available for purchase. They are expensive and sometimes unreliable, and the reaction with shields makes them often undesirable in mass combat, when a stray shot could have catastrophic results.",
+    "usage": "Lasguns are the conventional method of combat and can be used to destroy obstacles.",
+    "keywords": "Laser, Ranged Weapon",
+    "actor": null,
+    "note": ""
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "_key": "!items!LLUxdhB8do2ulkT7"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Mask of Power",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "fySXbaLlWV8NNoes",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You can intimate that you know more than you do about an enemy’s secrets.",
+    "rule": "Once per scene you may create an asset (at no cost) such as blackmail evidence or an owed favor that will allow you to initiate an intrigue or espionage conflict with a person of your choosing. The asset is a lie, of course; you don’t have anything, but your target doesn’t know that. The asset is removed once the conflict is over, and if you are defeated the fact you were bluffing is exposed and you suffer an additional complication.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!fySXbaLlWV8NNoes"
+}

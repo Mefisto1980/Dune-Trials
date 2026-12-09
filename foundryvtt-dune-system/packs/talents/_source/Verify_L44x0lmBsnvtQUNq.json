@@ -1,0 +1,36 @@
+{
+  "name": "Verify",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "L44x0lmBsnvtQUNq",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You have so much data at your fingertips you can see where it contradicts and determine where falsehoods lie.",
+    "rule": "You may spend a point of Momentum to ask the gamemaster if a piece of information you have is true or false. You need not be making a skill test as with Obtain Information, and the data can be your supposition as much as a specific document or rumor.",
+    "faction": "Mentat",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!L44x0lmBsnvtQUNq"
+}

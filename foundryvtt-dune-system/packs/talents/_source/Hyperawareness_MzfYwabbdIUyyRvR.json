@@ -1,0 +1,36 @@
+{
+  "name": "Hyperawareness",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "MzfYwabbdIUyyRvR",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "Your training has honed your awareness to an incredible degree, allowing you to notice details too small for others to perceive. Armed with these insights, you can uncover secrets and truths that others may be oblivious to.",
+    "rule": "Whenever you spend Momentum to Obtain Information about the current situation, your current location, or a person you can currently observe, you may ask two questions for the first point of Momentum spent. Further, the limits of what others would be able to notice do not apply to you for any questions.",
+    "faction": "Bene Gesserit",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!MzfYwabbdIUyyRvR"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Subtle Words",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "69l5dESnBqXDHJeJ",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You are skilled at swaying others with a few quiet words spoken in the right place at the right time. Even they may not realize what influence your words have had.",
+    "rule": "When you attempt a Communicate test, and you buy one or more dice by spending Momentum, you may create a new trait for free upon the character you have spoken to, which reflects your influence upon their thoughts or mood.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!69l5dESnBqXDHJeJ"
+}

@@ -1,0 +1,37 @@
+{
+  "_id": "1LldBbNyTeBevAW6",
+  "name": "Prana-Bindu",
+  "type": "talent",
+  "flags": {},
+  "img": "icons/svg/mystery-man.svg",
+  "effects": [],
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You have absolute control over your body. Every muscle and every nerve is under your control, and you have even mastered your own body chemistry and metabolism.",
+    "rule": "Whenever you attempt a Move or Discipline test which relies on your control of your body, you may re-roll a single d20. You can perfectly control your breathing, heart rate, and your internal organs (including the ability to choose whether to conceive a child, and to determine the child’s physical and genetic traits).",
+    "faction": "Bene Gesserit",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null,
+    "temporary": false
+  },
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!1LldBbNyTeBevAW6"
+}

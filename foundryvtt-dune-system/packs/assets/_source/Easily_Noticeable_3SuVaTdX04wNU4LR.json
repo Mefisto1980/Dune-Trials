@@ -1,0 +1,29 @@
+{
+  "_id": "3SuVaTdX04wNU4LR",
+  "name": "Easily Noticeable",
+  "type": "trait",
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 2,
+    "UZCr0JURJiaIINUF": 3
+  },
+  "system": {
+    "temporary": false,
+    "note": ""
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "_key": "!items!3SuVaTdX04wNU4LR"
+}

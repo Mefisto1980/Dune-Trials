@@ -1,0 +1,36 @@
+{
+  "name": "Performer",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "aV9YbJBg3LK1r5zn",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "Your skill with music or poetry helps to soothe and inspire your comrades.",
+    "rule": "Once per scene you may entertain the group with a short performance. This might be playing the balliset, singing, reciting a poem, dancing, or even juggling. Once the performance is over you may add 1 to the group’s Momentum pool.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!aV9YbJBg3LK1r5zn"
+}

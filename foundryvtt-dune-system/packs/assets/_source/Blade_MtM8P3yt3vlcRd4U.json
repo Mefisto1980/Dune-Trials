@@ -1,0 +1,34 @@
+{
+  "_id": "MtM8P3yt3vlcRd4U",
+  "name": "Blade",
+  "type": "asset",
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "UZCr0JURJiaIINUF": 3
+  },
+  "system": {
+    "temporary": false,
+    "quality": 0,
+    "actor": null,
+    "description": "Blades are as ancient as Old Terra and are just as critical for defense now as then. The creation of the personal shield has elevated them into common use. Blades come in a variety of shapes, sizes, and forms. Types of blades include daggers, swords, and rapiers, but many other specialized or culturally specific blades exist.\n\nSince ancient times, numerous new versions of traditional blades have arisen, sometimes crafted from new material, sometimes combined with new technology. Most modern blades are crafted with plasteel or damasteel.",
+    "usage": "If used correctly, can penetrate a shield, and thus are a common part of a hand-to-hand combat attack. Some blades are presented as parts of ceremonies, used to signify rank and status. Historically they are known to be given as a diplomatic gift between warring factions.",
+    "keywords": "Melee Weapon",
+    "note": ""
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "_key": "!items!MtM8P3yt3vlcRd4U"
+}

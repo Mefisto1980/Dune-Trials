@@ -1,0 +1,36 @@
+{
+  "_id": "9Y9qmeNiePvTFKnQ",
+  "name": "Intense Study",
+  "type": "talent",
+  "flags": {},
+  "img": "icons/svg/mystery-man.svg",
+  "effects": [],
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You are extremely well-read, with vast amounts of knowledge about a wide range of subjects.",
+    "rule": "Once per scene, you may use your Understand skill on a single skill test instead of any other skill, and you are counted as having a focus for that test.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!9Y9qmeNiePvTFKnQ"
+}

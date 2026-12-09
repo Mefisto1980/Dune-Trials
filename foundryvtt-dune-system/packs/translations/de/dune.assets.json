@@ -1,0 +1,574 @@
+{
+	"label": "Assets",
+	"mapping": {
+		"description": "system.description",
+		"usage": "system.usage",
+		"keywords": "system.keywords",
+		"note": "system.note"
+		},
+	"entries": {
+		"Ambitious Newcomer": {
+			"name": "Ehrgeiziger Neuankömmling",
+			"description": "Sich Zugang zum Hof des Padischah-Imperators zu verschaffen, kann schwierig sein, selbst für erfahrene und gut vernetzte Agenten. Jemanden zu finden, der die richtigen Handzeichen, die richtigen Gesten versteht, um Zutritt zu diesem Heiligtum, zu dieser Bibliothek, zu erhalten, ist ein entscheidender Schritt für jeden, der hofft, sich im ultimativen Knotenpunkt der Macht zu platzieren. Es geht dabei nicht nur um den Zutritt an sich. Ohne den richtigen Wegweiser durch die unzähligen Fraktionen und wechselnden Loyalitäten des imperialen Hofes kann selbst der klügste Agent völlig aufgeschmisse sein. Neuankömmlinge am Hof, die über die nötigen Verbindungen verfügen, um schnell aufzusteigen, sind ideale Ziele für Agenten, die versuchen, den Hof zu infiltrieren - potenziell mächtig, aber unerfahren genug, um mit einer schnellen Zunge überlistet zu werden.",
+			"usage": "Kürzlich am Hof des Imperators angekommen, will dieser Spross eines Hauses oder ein anderweitig gut verbundener junger Mensch schnell in den Augen des Hofes aufsteigen.",
+			"keywords": "Aufdringlich, Ehrgeizig, Eifrig"
+		},
+		"Anti-Grav Platform": {
+			"name": "Antigrav-Plattform",
+			"description": "Ursprünglich keine Kriegswaffe, wurden Antigrav-Plattformen, oder einfach nur Grav-Plattformen, vor Jahrtausenden in die moderne imperiale Kriegsführung übernommen. Die meisten sind wie Mannschaftstransporter mit Schilden geschützt, aber ihre Grav-Systeme erlauben es ihnen, Festungsmauern zu überwinden, Truppen auf engem Raum zu transportieren, als Aufzüge an unbearbeiteten Felswänden zu operieren oder Menschen und Ausrüstung über Flüsse oder anderes unwegsames Gelände zu befördern. Sie variieren in ihrer Größe, aber die meisten sind so konstruiert, dass sie bequem einen ganzen Trupp Soldaten, deren Ausrüstung und einen Piloten bzw. Operator transportieren können. Da sie einen Holtzman-Effekt benötigen, um zu funktionieren, sind sie auf Arrakis selten, wenn auch Glossu Rabban Harkonnen eine als Köder benutzte, als er einen Sandwurm jagte.",
+			"usage": "Sie können als Kurzstreckentransporter für Truppen oder andere Vorräte genutzt werden und sind oft nicht viel mehr als eine Plattform, die mit einem Schild, Antigravitationsgeneratoren und einer Kontrollkonsole ausgestattet ist.",
+			"keywords": "Antigravitation, Flachbett, Schildgeschützt"
+		},
+		"Artillery": {
+			"name": "Artillerie",
+			"description": "Artilleriegeschütze sind riesige Kanonen, oft auf einer Fahrzeugplattform montiert, die Explosivgranaten über Kilometer hinweg abfeuern, um nicht mit Schilden geschützte Infanterie und befestigte Stellungen zu schwächen. Artillerie gilt als veraltet und wird nur in den seltenen Fällen eingesetzt, wenn eine Streitmacht gegen nicht mit Schilden geschützte Rebellen kämpft oder auf Arrakis, wo die Unmöglichkeit, auf dem Großteil des Planeten Schilde zu benutzen, ihren Einsatz zu einer brauchbaren Militärstrategie macht.",
+			"usage": "Diese Geschütze müssen von einer Gruppe von Soldaten bemannt werden, die in ihrem Gebrauch geschult sind, aber wenn dies der Fall ist, sind sie sehr effektiv und können eine Vielzahl von Sprengköpfen einsetzen, von Luftschlag- und Explosivgeschossen, die darauf ausgelegt sind, nicht mit Schilden geschützte Soldaten aufzureiben, bis hin zu panzerbrechenden Geschossen, Bunkerbrechern und sogar Gas- und Giftgeschossen, die tödliche Krankheitserreger oder giftige Gase über das Schlachtfeld verteilen können.",
+			"keywords": "Granatenvarianten, Bemannt, Langstrecke"
+		},
+		"Assassin": {
+			"name": "Assassine",
+			"description": "Assassinen, die die Regeln, Vorschriften und zulässigen Techniken aus dem Assassinenhandbuch kennen, sind keine Verbrecher, die außerhalb des Systems arbeiten, sondern ein wichtiger Teil der Funktionsweise des Imperiums. Indem sie sich an die Beschränkungen halten, die im Assassinenkrieg im Rahmen der Großen Konvention und des Gildenfriedens festgelegt wurden, tragen Assassinen dazu bei, dass Kriege zwischen den Häusern des Landsraads zivilisiert geführt werden … oder zumindest mit minimalen zivilen Opfern. Assassinen sind clever, gefährlich und werden oft in Machtpositionen innerhalb der Hohen Häuser eingesetzt.",
+			"usage": "Ein Assassine hat bestimmte Fertigkeiten und ein Verständnis dafür, wie die Gesellschaft funktioniert, das nicht allen zuteilwird. Er ist ein guter Freund, aber auch ein grausamer Feind. Mit seinen Kontakten in die Unterwelt des Imperiums und in die höchsten Ränge des Adels verfügt er oft über Informationen, die andere nicht haben.",
+			"keywords": "Gefährlich, Gerissen, Trügerisch"
+		},
+		"Baradye Pistol": {
+			"name": "Baradyepistole",
+			"description": "Baradyepistolen werden auf Arrakis von den Fremen hergestellt, um zu kommunizieren. Die Pistole feuert eine statische Ladung ab, die in der Lage ist, einen großen Bereich mit einem Durchmesser von 20 Metern orange zu färben (oder eine andere Farbe, falls programmiert). Die Ladung erhält die Färbung für mehrere Stunden aufrecht, bevor sie wieder verschwindet. Ein so markierter Bereich hat viele Einsatzmöglichkeiten, von Signalen an Händler oder Gewürzräuber bis hin zum Einfangen von Sandwürmern.",
+			"usage": "Die Baradyepistole ist eine verdeckte Waffe, die nützlich ist, um Nachrichten zu übermitteln und andere abzulenken.",
+			"keywords": "Arrakis, Fremen, Signalisieren"
+		},
+		"Bene Gesserit Coded Dots": {
+			"name": "Code-punkte der Bene Gesserit",
+			"description": "Um im Geheimen miteinander zu kommunizieren, entwickelten die Bene Gesserit ein System von erhabenen oder eingravierten Punkten, die auf fast jeder Oberfläche hinterlassen werden können. Die Schwestern können Botschaften füreinander an unerwarteten Stellen verstecken, die selbst erfahrene Spione nicht finden. Um die für sie hinterlassenen Informationen zu lesen, fährt eine Bene-Gesserit-Schwester mit ihren Fingerspitzen über die Punkte.",
+			"usage": "Zu wissen, wie man die Code-Punkte der Bene Gesserit liest, gibt einer Person die Fähigkeit, Informationen zu erlangen, die nicht für sie bestimmt sind. Sie kann auch Nachrichten für eine Bene-Gesserit-Schwester hinterlassen … und möglicherweise eine Schwester mit absichtlichen Fehlinformationen auf die falsche Fährte führen.",
+			"keywords": "Bene Gesserit, Heimlich, Ungewöhnlich"
+		},
+		"Black Market Trader": {
+			"name": "Schwarzmarkthändler",
+			"description": "Jeder braucht Dinge. Manche dieser Dinge sind leicht zu beschaffen, man kann sie auf jedem Basar, jedem Markt und in jedem Laden kaufen. Andere Dinge müssen vorsichtiger beschafft werden, und genau dafür gibt es Schwarzmarktkontakte. Normalerweise können sie alles, was du brauchst, besorgen. Dabei verlangen sie in der Regel eine Menge, aber du bekommst, wofür du bezahlst. Vor allem wenn du nach sehr obskuren und illegalen Dingen suchen solltest, wird du jemanden brauchen, der vertrauenswürdig ist - oder zumindest vertrauenswürdig genug.",
+			"usage": "Ein Schwarzmarkthändler steht mit einem Fuß in der Welt des Handels und mit dem anderen in der Unterwelt. Er kann dir besorgen, was du brauchst, wenn du es brauchst - ohne Fragen zu stellen, solange die Bezahlung stimmt.",
+			"keywords": "Bekannt, Einfallsreich, Erfahren"
+		},
+		"Blade": {
+			"name": "Klinge",
+			"description": "Klingen existieren seit dem alten Terra und sind heute noch genauso wichtig für die Verteidigung wie damals. Die Erfindung des persönlichen Schildes hat sie in den allgemeinen Gebrauch zurückgeholt. Klingen gibt es in einer Vielzahl von Formen, Größen und Ausprägungen. Zu den Klingen gehören Dolche, Schwerter und Rapiere, aber es gibt auch viele andere spezialisierte oder kulturspezifische Klingen. Seit der Antike sind zahlreiche neue Versionen traditioneller Klingen entstanden, manchmal aus neuem Material gefertigt, manchmal mit neuer Technologie kombiniert. Die meisten modernen Klingen werden aus Plastahl oder Damastahl gefertigt.",
+			"usage": "Wenn sie richtig eingesetzt werden, können Klingen einen Schild durchdringen und sind daher typisch für Nahkampfangriffe. Manche Klingen werden in Zeremonien verliehen, um Rang und Status zu signalisieren. In der Historie wurden sie als diplomatisches Geschenk zwischen kriegführenden Parteien überreicht.",
+			"keywords": "Nahkampfwaffe (verschiedene Größen und Formen von Klingen können zusätzliche Schlagwörter haben)"
+		},
+		"Bodkin": {
+			"name": "Stilett",
+			"description": "Diese winzigen, gut gearbeiteten Klingen dienen der persönlichen Verteidigung und werden häufig von Assassinen eingesetzt. Obwohl sie nicht zum Schneiden geeignet sind, eignen sie sich hervorragend für Stichangriffe. Einige bekannte Beutelschneider benutzen sie als Hilfsmittel bei ihren Verbrechen.",
+			"usage": "as Stilett lässt sich leicht in einer Handgelenkscheide verstecken und vor der Gefangennahme leicht entsorgen.",
+			"keywords": "Versteckbar, Nahkampfwaffe, Leise"
+		},
+		"Bunker": {
+			"name": "Bunker",
+			"description": "Bunker, Schützenstände, verschanzte Stellungen oder jede Art von befestigtem Ort, mit Schilden versehen oder nicht, sind kleinere Verteidigungsanlagen, die Angreifer verlangsamen oder aufhalten sollen. Sie sind kleiner als Festungen und können schnell mit Schanzwerkzeug errichtet werden. Manchmal werden komplexere permanente Bunker an Orten errichtet, die zu klein sind, um durch eine Festung in voller Größe gesichtert zu werden – zum Beispiel an einer Brücke mit nur schmalen bebaubaren Ufern auf beiden Seiten. Bunker werden auch verwendet, um temporäre Systeme zu verteidigen, wie z. B. Unterminierungsoperationen, die darauf abzielen, mit Schilden geschützte Festungen von unten zu durchdringen.",
+			"usage": "Ein Bunker ist ein taktischer Besitz, der dazu dient, defensive Einheiten und Charaktere zu schützen und ihnen einen Bonus zu geben. Er verteidigt einen kleineren, aber kritischen Ort, wie z. B. die einzige Flussbrücke in mehreren Meilen Umkreis, oder temporäre Verteidigungsanlagen, die gebaut wurden, um schwieriges Gelände zu halten, das kürzlich in einer Schlacht gewonnen wurde.",
+			"keywords": "Defensiv, Schwere Deckung, Taktisch"
+		},
+		"Carryall": {
+			"name": "Carryall",
+			"description": "Auf Arrakis werden die Carryalls am häufigsten als Lufttransportmittel für die Gewürzerntemaschinen eingesetzt. Sie sind das Arbeitspferd des militärischen und zivilen Sektors des Imperiums. Diese massiven Schiffe, die im Grunde genommen große Ornithopter sind, nutzen eine Vielzahl von Flugsystemen - von modifizierten Ornithopterflügeln bis hin zu Düsen-, Raketen- und Antigravitationssystemen -, um schnell über den Himmel der Planeten des Imperiums zu reisen. Die Designs der Carryalls variieren je nach vorgesehener Ladung. Personen-Carryalls sehen aus wie große zivile Lufttransporter. Interne Fracht-Carryalls sind im Vergleich zu den Person-Carryalls ähnlich, aber voluminöser gebaut, während externe Fracht-Caryalls, wie sie auf Arrakis zum Aufnehmen und Transportieren von Gewürzerntemaschinen verwendet werden, nicht viel mehr als ein großer Rahmen mit angebrachten Flugsystemen und verschiedenen Frachtklammern zum Halten der speziellen Fracht während des Transports zu sein scheinen. Fracht-Carryalls, wie sie in der Gewürzernte verwendet werden, haben in der Regel nur Platz für vier Besatzungsmitglieder: zwei Piloten und zwei Gehilfen.",
+			"usage": "Je nach Design eines Carryalls eignet er sich hervorragend für den Transport von Fracht oder Personal über Planeten in suborbitalen Höhen. Diese Arbeitstiere von Maschinen werden von Gewürzschmugglern auf Arrakis eingesetzt, um schnell zu illegalen Gewürzernteoperationen in den tiefen Wüsten zu kommen oder um von dort zu verschwinden.",
+			"keywords": "Fliegen, Frachtraum, Schildgeschützt, Größe: groß bis gigantisch"
+		},
+		"Chaumas and Chaumurky": {
+			"name": "Chaumas und Chaumurky",
+			"description": "Einen Freund, Feind oder ein Familienmitglied durch Essen und Trinken zu vergiften ist eine altehrwürdige Praxis im Imperium. Chaumas bezieht sich auf Gift, das durch das Essen verabreicht wird, während Chaumurky die Kategorie der vergifteten Getränke ist. Diese Begriffe umfassen sowohl schnell als auch langsam wirkende Gifte.",
+			"usage": "Die Mitglieder des Landsraads sind sowohl vor Chaumas als auch vor Chaumurky auf der Hut und machen großzügig Gebrauch von Giftschnüfflern. Diejenigen, die Chaumas und Chaumurky einsetzen, müssen oft Wege finden, um Giftschnüffler und die verschiedenen Methoden zum Aufspüren und Identifizieren verschiedener Gifte zu umgehen.",
+			"keywords": "Heimlich, Teuer, Verschluckbar"
+		},
+		"Cibus Hood": {
+			"name": "Cibus Haube",
+			"description": "Eine verformbare, flexible schwarze Maske, die von den Ixianern geschaffen wurde. Wenn sie über das Gesicht des Trägers gestülpt wird, verbirgt sie alle seine Gesichtszüge. Das Gerät sendet keine Energiewerte aus. Wenn die Haube benutzt wird, erscheint der Träger im Vorbeigehen wie eine normale Person und sieht bei einem zweiten oder dritten Blick anders aus.",
+			"usage": "Eine Cibus-Haube ermöglicht es ihrem Träger, leicht unbemerkt zu bleiben und in Menschenmengen zu verschwinden.",
+			"keywords": "Tarnung, Infiltration, Technologie"
+		},
+		"Communinet": {
+			"name": "Kommnetz",
+			"description": "Das planetarische universelle System für Kommunikation.",
+			"usage": "Das Kommnetz ist essenziell für die Weitergabe von Informationen im großen Maßstab. Das Kommunikationssystem kann gehackt und als Waffe gegen andere Häuser eingesetzt werden.",
+			"keywords": "Kommunikation, Information, Universell"
+		},
+		"Confidant of the Emperor": {
+			"name": "Vertrauter des Imperators",
+			"description": "Die wenigen Glücklichen, die die Gunst des Imperators erlangt haben, sind fortwährend auf der Suche nach Neuem, nach etwas, das den Padischah-Imperator amüsiert oder überrascht, und nach jemandem, der eines Tages ein nützlicher Sündenbock sein könnte. Am imperialen Hof gibt es nur wenig Loyalität; dafür sind die Launen des Padischah-Imperators viel zu wechselhaft. Freundschaften und Allianzen sind eher kurz, wenn auch zahlreich. Wer am Morgen noch ein Feind ist, kann am Abend schon ein enger Freund sein und ein Möchtegern-Assassine, sobald die Sonne untergegangen ist. Die Lieblinge des Imperators sind selten lange dieselben und nutzen jedes Mittel, um ihre Position zu verteidigen. Dies kann von den gerissenen Individuen zu ihrem Vorteil genutzt werden, aber es kann auch Katastrophen nach sich ziehen …",
+			"usage": "Da er in der Wertschätzung des Imperators hoch aufgestiegen ist, kann dieser Besitz dich an Orte bringen und dir Informationen geben, über die nur wenige andere verfügen. Allerdings birgt das Risiken; er könnte ohne Vorwarnung inhaftiert oder hingerichtet werden, weil er dem Imperator missfallen hat, was dich ebenfalls in die Säuberung hineinziehen kann.",
+			"keywords": "Gerissen, Paranoid, Rücksichtslos"
+		},
+		"Conscript": {
+			"name": "Wehrpflichtiger",
+			"description": "Wehrpflichtige sind das Niedrigste vom Niedrigen: Soldaten, die mit wenig bis gar keinem Training und schlechter oder nicht vorhandener Ausrüstung zusammengestellt werden. Sie besitzen fast nie Schilde und sind mit einer Kombination aus Fernkampfwaffen und schäbigen Nahkampfwaffen ausgestattet. Diese Soldaten können rebellierende Bauern, entlaufene Sklaven oder zwangsrekrutierte Gefangene sein, die die feindlichen Truppen binden sollen, während andere Soldaten in flankierende Positionen manövrieren.",
+			"usage": "Wehrpflichtige werden eingesetzt, um eine feindliche Streitmacht abzulenken, zu behindern oder zu verlangsamen, oder um unvorbereitete feindliche Standorte anzugreifen, die nur von Nichtkämpfern verteidigt werden.",
+			"keywords": "(wähle drei): Entbehrlich, Schlechte Ausbildung, Fernkampfwaffen, keine Schilde"
+		},
+		"Corporate Spy": {
+			"name": "Wirtschaftsspion",
+			"description": "Haus Vernius, Haus Harkonnen und andere leiten große Organisationen. Sie versorgen den Rest des Imperiums mit Technologie, Waffen und anderen Ressourcen. Viele Häuser besitzen außerdem Anteile an dem imperiumsweiten Wirtschaftssyndikat MAFEA, der Merkantilen Allianz für Fortschritt und Entwicklung im All. Infolgedessen haben viele Häuser, die MAFEA selbst, die Bene Gesserit und andere Fraktionen im gesamten Imperium Spione in diese Institutionen geschleust.",
+			"usage": "Spione können Zugriff auf geheime Schemata, exklusive Technologien, vertrauliche Formeln und andere wertvolle Informationen haben oder wissen, wie sie an solche gelangen können. Womöglich haben sie Zugang zu sensiblen Details über ihre Arbeitgeber, was jedem, der einen Spion in die Finger bekommt, die Chance gibt, den Spieß umzudrehen.",
+			"keywords": "Ausweichend, Wissend"
+		},
+		"Courtesan": {
+			"name": "Kuritisane",
+			"description": "Sex ist immer eine mächtige Verlockung, und eine Kurtisane egal welchen Geschlechts ist ein nützlicher Kontakt. Unbekleidete Menschen sind selten zurückhaltend, und eine erfahrene Kurtisane kann viel erfahren, sowohl aus Gesprächen als auch aus einem schnellen Studium dessen, was eine Person in ihren Taschen hat - und in welcher Gesellschaft sie sich bewegt. Die Kurtisane ist eine Verbündete und ein Kontakt von höchstem Nutzen, vorausgesetzt du findest eine, die bereit ist, Informationen weiterzugeben. Das Risiko, erwischt zu werden, und die damit verbundene Strafe für eine Kurtisane, die Informationen verkauft, ist viel höher als bei jeder anderen Rolle. Die Belohnungen müssen daher entsprechend größer sein.",
+			"usage": "Eine ausgebildete Kurtisane mit Zugang zu den Schlafgemächern der Wohlhabenden und Einflussreichen, kann eine Menge entdecken, wenn sie dabei vorsichtig vorgeht und bedacht eingesetzt wird.",
+			"keywords": "Attraktiv, Einfallsreich, Gerissen"
+		},
+		"Crysknife": {
+			"name": "Krismesser",
+			"description": "Diese heilige Klinge der Fremen wird aus dem Zahn eines toten Sandwurms gefertigt. Ein durchschnittliches Krismesser besitzt eine 20 cm Meter lange, gekrümmte, milchig-weiße Doppelklinge mit einem anatomisch geformten Griff. Manchmal ist die Spitze der Klinge mit einem tödlichen, schnell wirkenden Gift bestrichen. Ein Teil der Fremen-Tradition, die die Klinge umgibt, besagt, dass sie niemals in die Scheide zurückgesteckt werden darf, ohne Blut vergossen zu haben. Außerdem ist es Außenstehenden nicht erlaubt, diese Klingen zu sehen, und wenn sie es doch tun, wird die Klinge durch ein langes Ritual gereinigt und/oder der Außenstehende getötet. Es gibt zwei typische Arten von Krismessern: fixiert und nicht fixiert. Nicht fixierte Klingen müssen in der Nähe des Körpermagnetfelds einer Person bleiben, sonst lösen sie sich auf. Fixierte Klingen werden mit einem speziellen Prozess behandelt, der es ermöglicht, sie zu lagern.",
+			"usage": ": Ein Krismesser ist für einen Außenseiter unter den Fremen ein Statussymbol, um zu zeigen, dass man ein Freund ist. Es ist eine effektive Waffe gegen einen Gegner mit einem Schild.",
+			"keywords": "Nahkampfwaffe, Heilig"
+		},
+		"Dartgun": {
+			"name": "Pfeilpistole",
+			"description": "Das Assassinenhandbuch singt ein Loblied auf die bescheidene Pfeilpistole. Mit ihren kleinen, unauffälligen Geschossen, die mit den im Assassinenkrieg zugelassenen Giften ummantelt sind, ist diese kleine Waffe ein bevorzugtes Instrument, um politische und diplomatische Veränderungen im Landsraad herbeizuführen. Kompakt und leicht zu verstecken, ist die Pfeilpistole ein vielseitiges Werkzeug.",
+			"usage": "Da sie in die Handfläche, in den Ärmel oder unter die Jacke passen, sind Pfeilpistolen ausgezeichnete, unauffällige Verteidigungswaffen … oder Werkzeuge für Assassinen. Die Beschichtung der Pfeile mit einer Vielzahl von Drogen und Giften bietet ein breites Arsenal an Möglichkeiten, diese handlichen Geräte einzusetzen.",
+			"keywords": "Fernkampfwaffe, Klein, Leise"
+		},
+		"Debtor": {
+			"name": "Schuldner",
+			"description": "Jemand schuldet dir etwas. Ob es nun Bargeld, Drogen oder etwas anderes ist, er hat sich in irgendeiner Weise etwas von dir geliehen. Bei Bedarf kannst du diese Schulden einfordern und ihn dazu zwingen, dir etwas im Gegenzug zu geben. Das kann schrittweise geschehen, indem du immer wieder andeutest, dass der Gefallen, den du ihm gewährt hast, langsam aber sicher überstrapaziert ist, oder du kannst es plötzlich tun und irgendeine Art von Entschädigung sofort einfordern! Natürlich kann ein solches Vorgehen den Besitz „vernichten“. Einmal genutzt, oder sobald der Gefallen eingefordert wurde und sich als Quid Pro Quo herausgestellt hat, ist die Beziehung zwischen dem Agenten und seinem Besitz für gewöhnlich unwiederbringlich beendet. In einigen wenigen Fällen, durch die subtilsten und erfahrensten Agenten - vielleicht mit Mentatenausbildung - kann es möglich sein, solche fatalen Konsequenzen zu vermeiden, aber das ist selten.",
+			"usage": "Eine unerwartete, entscheidende Ressource kann aufgetan werden, sobald sie gebraucht wird: Geldmittel, ein Unterschlupf, irgendetwas. Wenn die Situation verzweifelt ist und es nur wenige Optionen gibt, kann dies eine lebensrettende Option sein.",
+			"keywords": "Paranoid, Verängstigt, Verzweifelt"
+		},
+		"Dew Collector": {
+			"name": "Tausammler",
+			"description": "Diese Geräte sind häufig auf Arrakis zu finden. Der Tausammler ist ein kleines, eiförmiges Werkzeug, das den Morgentau zur späteren Verwendung auffängt.",
+			"usage": "Tausammler sind eine der Möglichkeiten, um auf dem Planeten zu überleben.",
+			"keywords": "Arrakis, Überleben, Wasser"
+		},
+		"Distrans": {
+			"name": "Distrans",
+			"description": "Distrans ermöglicht dem Anwender, Informationen in ein Tier zu implantieren und es zu einem unbekannten Komplizen bei der Übermittlung von Nachrichten zu machen, wobei die spezifische Technologie je nach Planet und Thema variiert. Der Empfänger des Tieres ruft die Nachricht mit Hilfe eines Codes ab. Das Tier übermittelt die Nachricht durch Zwitschern, Kreischen und andere Geräusche, die Wörtern ähneln. Vögel werden häufig als Kuriere eingesetzt, wobei Fledermäuse wegen ihrer nächtlichen Fähigkeiten am meisten gefragt sind.",
+			"usage": "Distrans sorgen für private und sichere Kommunikation.",
+			"keywords": "Kurier, Tarnung, Tier"
+		},
+		"Elacca": {
+			"name": "Elacca",
+			"description": "Auf Ecaz, einem Planeten in Alpha Centauri B, wird Elacca-Holz verbrannt, um dieses starke Rauschgift herzustellen. Es versetzt die Anwender in einen intensiven Wutanfall, der die Überlebensinstinkte unterdrückt und der Haut einen seltsamen karottenfarbenen Farbton verleiht. Nur wenige im Imperium nehmen diese Droge aus freien Stücken ein. Die häufigste Anwendung dieses Rauschmittels ist die Vorbereitung von Sklavenkämpfern für die Gladiatorenarenen. Manche Soldaten entscheiden sich jedoch dafür, es vor einer Schlacht einzunehmen, um ihre Entschlossenheit zu stärken.",
+			"usage": "Obwohl das Imperium diese Praxis generell missbilligt, haben einige Kommandeure ihre Truppen damit berauscht, um das Risiko der Desertion vor oder während eines Gefechts zu eliminieren. Manche schlagen auch vor, ein ahnungsloses Individuum auf einen Amoklauf gegen ein Ziel zu schicken, um den Verdacht abzulenken. In der Vergangenheit starben unwissentlich berauschte Opfer durch die Hand derer, die sich gegen durch Elacca aufgestachelte Individuen verteidigten.",
+			"keywords": "Blutrausch, Droge, Orangefarbene Haut, Preisgünstig"
+		},
+		"Elite Troops": {
+			"name": "Elitetrupp",
+			"description": "Die elitäre Hausgarde der Großen Häuser des Landsraads. Bei den meisten dieser Einheiten handelt es sich um eine kleine Elitetruppe, die als Ehrengarde oder Sicherheitskommando zum Schutz des Herrschers und seiner engen Familie dient. Einige mächtige, militärisch orientierte Häuser können jedoch ganze Regimenter unterhalten. Die imperialen Sardaukar sind eine solche Armee, und die Fedaykin der Fremen sind eine weitere."
+		},
+		"Elite Troops: Fedaykin": {
+			"name": "Elitetruppen: Fedaykin",
+			"description": "Die Fedaykin sind Todeskommandos der Fremen. Diese Krieger schwören einen Bluteid auf ihre Sache und gehören zu den härtesten Kriegern des Imperiums."
+		},
+		"Elite Troops: Sardaukar": {
+			"name": "Elitetruppen: Sardaukar",
+			"description": "Die Sardaukar sind die Elitegarde und persönliche Armee des Imperators. Diese Soldaten wurden auf dem rauen Planeten Salusa Secundus ausgehoben, wo mehr als die Hälfte von ihnen stirbt, bevor sie das Erwachsenenalter erreicht und ihre Ausbildung abgeschlossen haben. Nur die Fedaykin können es mit ihren Kampffähigkeiten aufnehmen."
+		},
+		"Emergency Transmitter": {
+			"name": "Notsender",
+			"description": "Notsender sind kleine, münzgroße Geräte mit begrenzter Reichweite. Sie werden eingesetzt, um andere zu alarmieren, dass der Nutzer Hilfe benötigt. Die Geräte werden häufig von Adligen und hochrangigen Beamten getragen, während sie im Einsatz sind. Paranoidere Träger haben sie immer bei sich und unterhalten ein  Sicherheitskontingent, das bereitsteht, um einzugreifen. Das Signal wird an eine Relaisstation oder einen Kommunikator bei den Verbündeten gesendet. Je größer die Relaisstation, desto mehr Reichweite hat das Signal."
+		},
+		"Ex-Agent": {
+			"name": "Ex-Agent",
+			"description": "Seitdem die Mitglieder des Landsraads daran arbeiten, sich gegenseitig zu untergraben, seitdem der Padischah-Imperator die Angelegenheiten der Häuser mit paranoider Panik beobachtet, gibt es Agenten. Sie arbeiten, um Informationen zu sammeln, um das Kommen und Gehen der Häuser auszuspionieren, um das Schicksal der Welten zu beeinflussen. Manche dieser Agenten ziehen sich zurück, manche werden vertrieben und manche entkommen. Manche überleben sogar außerhalb ihres Hauses. Aber manche entkommen diesem Leben nie ganz und bleiben an seiner Peripherie, indem sie sich auf ihre alte Ausbildung und ihr Netzwerk von Kontakten stützen, um lebensfähig zu bleiben und ihre Erfahrung aus früheren Tagen in Profit zu verwandeln. Ex-Agenten kennen unweigerlich andere ehemalige oder sogar aktive Agenten und können sie hin und wieder um Rat bitten, um Orientierung, um die Art von Gefallen, die alte Agenten besser verstehen als jeder andere. Aufgrund der Natur des Spiels sind dies jedoch nicht die vertrauenswürdigsten Leute, und sie sollten mit Bedacht eingesetzt werden.",
+			"usage": "Einen ehemaligen Agenten, dem man in der Vergangenheit begegnet ist und dem man vertraut hat, kann man um ein sicheres Versteck oder Tipps zu den Zügen der Gegner bitten.",
+			"keywords": "Erfahren, Gerissen, Intelligent"
+		},
+		"Face Dancer": {
+			"name": "Gestalttänzer",
+			"description": "Diese gentechnisch veränderten Humanoiden, die von den Bene Tleilax gezüchtet wurden, sind im Bereich der Spionagekunst unübertroffen. Mit ihrer Fähigkeit, ihr Aussehen und sogar ihre äußeren Geschlechtsmerkmale zu verändern, können Gestalttänzer ihre Ziele bis zu einem fast unerkennbaren Grad imitieren. Wenn ein Gestalttänzer eine Organisation infiltriert hat, kann es nahezu unmöglich sein, ihn aufzuspüren. Dies verleiht den Bene Tleilax eine unglaubliche Macht im Imperium, trotz der allgemeinen Verachtung für sie als Volk.",
+			"usage": "Gestalttänzer können sich unbemerkt in fast jeden Ort, jede Organisation oder Regierung einschleichen. Allerdings sind sie auf Loyalität zu den Bene Tleilax programmiert, sodass es nicht einfach ist, sie gegen ihre Meister oder für die Unabhängigkeit zu gewinnen. Im Gegenteil, ihre Ergebenheit gegenüber ihren Bene-Tleilax-Meistern kann zu einem Problem werden. Ein Gestalttänzer kann auch zu der Überzeugung gelangen, dass er die Person ist, deren Leben er übernommen hat, wenn er zu lange verweilt; in manchen Fällen kann er sich so von seinen Tleilaxu-Meistern lösen.",
+			"keywords": "Genetisch programmiert, Trügerisch, Ununterscheidbar"
+		},
+		"Filmbook": {
+			"name": "Filmbuch",
+			"description": "Das Filmbuch ist ein Shigadraht-Druck, der mit mnemonische Impulse zur Ausbildung eingesetzt wird. Der Inhalt variiert von Buch zu Buch. Shigadraht ist nur auf Salusa Secundus und III Delta Kaising zu finden ist.",
+			"usage": "Adelshäuser und andere elitäre Menschen nutzen Filmbücher für die Ausbildung ihrer jüngeren Haus- und Gildenmitglieder.",
+			"keywords": "Mnemonisch, Shigadraht, Ausbildung"
+		},
+		"Flip-Dart": {
+			"name": "Springdorn",
+			"description": "Der winzige und diskrete Springdorn hat seinen Namen von dem Klappdeckel, der seine scharfen Widerhaken verbirgt. Die Elite-Sardaukar des Imperators tragen oft einen Springdorn versteckt bei sich. Als drogen- oder giftumhüllte Nadeln, die in ihrem Schmuck oder ihrer Uniform versteckt ist, nutzen die Sardaukar Springdorne im Nahkampf, um sich einen unfairen Vorteil zu verschaffen.",
+			"usage": "Da sie so einfach zu tarnen sind, eignen sich Springdorne sowohl für Angriff als auch Verteidigung. Diese kleinen Waffen sind unglaublich vielseitig, dank der großen Anzahl von Giften und Drogen, mit denen man ihre kleinen Nadeln beschichten kann. Manche Spione verlassen sich auf sie, um Gegengifte zu verabreichen oder sich selbst oder andere im Verhör am Reden zu hindern.",
+			"keywords": "Leise, Nahkampfwaffe, Winzig"
+		},
+		"Fortress": {
+			"name": "Festung",
+			"description": "Da sie mit strategischen Schilden verteidigt werden können, sind befestigte Orte wie Burgen und Festungen - Orte, die sich auf eine defensive Architektur verlassen, die darauf ausgelegt ist, bewaffnete Bodentruppen im Nahkampf zu behindern - zur Standardform der Verteidigung strategischer Orte im gesamten Imperium und sogar auf Arrakis geworden. Auf Arrakis kombiniert man nur im imperialen Becken Festungen mit Schilden, aber auch die verschiedenen Fremen-Sietches auf dem gesamten Planeten sind sowohl gegen konventionelle als auch nicht-konventionelle Angriffe befestigt.",
+			"usage": "Als weiterer strategischer Besitz spielen Festungen und ihre Kontrolle eine große Rolle dabei, wer einen Planeten kontrolliert und wer vor dem Landsraad und dem Imperator den Besitz eines Territoriums beanspruchen kann. Sie sind darauf ausgelegt, Angreifer zu behindern und zu töten, während sie in friedlichen Zeiten weiterhin den Zugang für reguläre Geschäfte ermöglichen.",
+			"keywords": "Defensiv, Schwere Deckung, Strategisch"
+		},
+		"Fremkit": {
+			"name": "Fremen-Rucksack",
+			"description": "Ein Fremen-Rucksack ist ein Überlebenskit für die Wüste, das von den Fremen entwickelt wurde. In ihm finden sich alle Werkzeuge, die man braucht, um etwa einen Monat lang auf Arrakis überleben zu können. Normalerweise enthält er ein Handbuch, einen Parakompass, ein Destillzelt, Bringerhaken, Notfallflicken für den Destillanzug und einen Klopfer.",
+			"usage": "Der primäre Zweck des Rucksacks besteht darin, jemandem das Überleben in der Wüste für eine kurze Zeit zu ermöglichen. Die Notfallflicken für den Destillanzug können verwendet werden, um Risse im Destillanzug für etwa einen Tag zu reparieren",
+			"keywords": "Wüste, Fremen, Überleben"
+		},
+		"Glowglobe": {
+			"name": "Leuchtglobus",
+			"description": "Diese kleinen Geräte nutzen den Holtzman-Effekt, um in der Nähe des Benutzers zu schweben und zu leuchten. Die Farbe des Lichts variiert je nach Konstruktion. Energier erhalten Leuchtgloben aus einer organischen Batterie. Sie lassen sich durch eine Berührung einfach ein- und ausschalten.",
+			"usage": "Leuchtgloben werden verwendet, um dunkle Bereiche zu beleuchten, als Ablenkung und möglicherweise als verdeckter Sprengstoffträger.",
+			"keywords": "Schwebend, Licht"
+		},
+		"Heighliner": {
+			"name": "Heighliner",
+			"description": "Das Imperium existiert wegen des Gewürzes und des Holtzman-Antriebs. Das Triebwerk ermöglicht augenblickliche Sprünge von einem Ort im All zu einem anderen, indem es den Raum dazwischen faltet. Das Gewürz ermöglicht es den Navigatoren und Steuermännern der Raumgilde, diesen Sprung durch den Raum zu navigieren, während sie mondähnliche Raumschiffe, die Heighliner, steuern. Diese riesigen Raumschiffe erreichen oft eine Länge von 20 Kilometern und können Hunderte von Orbitaltransportern aller Größen gleichzeitig aufnehmen. Jeden Tag bereisen mehrere Heighliner Routen zu jedem Planeten des Imperiums, um den Handel in Gang zu halten. Mit einem dieser Schiffe kann man an einem Tag leicht das halbe Imperium durchqueren.",
+			"usage": " Der Raumgilde die Kontrolle über einen Heighliner zu entreißen, wäre eines der größten Verbrechen gegen das Imperium, und man müsste den spezialisierten und mutierten Navigator kontrollieren, um das Schiff überhaupt irgendwo anders hin zu transportieren. Aber es sind schon seltsamere Dinge passiert …",
+			"keywords": "Gewaltig, Navigator-Pilot erforderlich, Raumschiff, Träger, Überlichtreisen"
+		},
+		"Hostage": {
+			"name": "Geisel",
+			"description": "Für diejenigen, die rücksichtslos genug sind, ihre Ressourcen wirklich derart einzusetzen, kann Erpressung zum Ziel führen. Die Entführung eines geliebten Menschen, eines Familienmitglieds oder eines engen Freundes - und die Androhung, ihnen zu schaden - kann ausreichen, um selbst die treuesten Diener eines Hauses zu brechen. Manche Mentaten stellen sogar die Hypothese auf, dass eine solch extreme Vorgehensweise ausreichen könnte, um die imperiale Konditionierung zu erschüttern. Natürlich hatte noch niemand die Gelegenheit, eine solch abwegige Theorie zu testen, aber sie hält sich hartnäckig. Während Schande, Spott, Exil oder Tod bereits mächtige Motivatoren sind - und zu den traditionelleren Formen der Erpressung zählen -, könnte die andauernde Folter eines geliebten Menschen ausreichen, um eine Person dazu zu bringen, alles zu tun, nur damit die Folter endet. Nur der Verstand einer besonders verdorbenen Sorte von Mentat ist in der Lage, solche Dinge in Erwägung zu ziehen, aber solche Kreaturen existieren.",
+			"usage": "Entführt, eingesperrt und verängstigt, ist eine Geisel ein extrem starkes Druckmittel, birgt aber auch entsprechend hohe Risiken. Die Geisel am Leben zu halten, kann schwierig sein, und sie an der Flucht zu hindern kann ebenfalls einigen Aufwand erfordern.",
+			"keywords": "Gefangen, Verängstigt, Wertvoll"
+		},
+		"House Retainer": {
+			"name": "Hauswürdenträger",
+			"description": "Jedes Haus besitzt eine Vielzahl von loyalen Mitarbeitern, die den Mitgliedern des Hauses und seinen besten Interessen dienen. Die Art, Qualität und Verantwortlichkeiten dieser Personen variieren stark, aber alle sind Erweiterungen des Hauses selbst und werden als solche als Besitz betrachtet.",
+			"usage": "Kapitel 3: Erschafft euer Haus beschreibt die Erschaffung eures Hauses und verschiedener Rollen, die zu eurem Haus gehören.",
+			"keywords": "Loyal, Vertrauter"
+		},
+		"Hunter-Seeker": {
+			"name": "Jägersucher",
+			"description": "Wenn es auf Tarnung und Anonymität ankommt, setzen Assassinen Jägersucher ein. Diese kompakten Geräte, die nur fünf Zentimeter groß sind, schweben mithilfe eines Suspensors. Aufgrund des universellen Verbots von Denkmaschinen benötigt ein Jägersucher einen Operator in der Nähe, der ihn steuert, und ist aufgrund der eingeschränkten Sicht schwer gegen unbewegte Ziele einzusetzen (das Suspensorfeld stört die Optik der Kamera, durch die der Operator das Geschehen beobachtet). Diese vom Assassinenhandbuch zugelassenen Instrumente bohren sich durch Haut und Muskeln, um Herzen, Gehirne und andere lebenswichtige Organe zu zerstören. Adlige Kinder lernen schon früh, diese Waffen zu identifizieren und wie man ihnen entgeht, indem man absolut still steht.",
+			"usage": "Jägersucher sind brutale und effektive Waffen für Assassinen. Allerdings benötigen sie einen Verräter oder einen Infiltrator im Inneren, um das Gerät zu steuern. Erpressungsopfer, fanatische Loyalisten oder hochbezahlte Söldner sind allesamt gute Operatoren.",
+			"keywords": "Ferngesteuert, Heimlich, Kurze Reichweite"
+		},
+		"Illicit Recording": {
+			"name": "Kompromittierende Aufnahme",
+			"description": "Es liegt in der menschlichen Natur, Dinge zu begehren. Es liegt in der menschlichen Natur, Dinge zu begehren, die man nicht haben darf: Drogen, Fleisch, Geld … Was auch immer die Gesetze des Landsraads oder die Regeln eines Hauses verbieten, begehrt die menschliche Natur umso mehr. Wann haben Gesetze und andere solche Nebensächlichkeiten die Menschen jemals davon abgehalten, genau das zu tun, was sie wollen? Schließlich gibt es immer diejenigen, die bereit sind, verbotenen Gelüsten nachzugeben und diejenigen, die bereit sind, davon zu profitieren. Natürlich beschränkt sich das nicht einfach auf die Erfüllung eines Wunsches und die Entgegennahme der Bezahlung. Viele sind bereit, genau das zu tun, aber einige spezielle Individuen sind bereit, noch ein wenig weiter zu gehen … „Zufällig“ werden solche illegalen Aktivitäten in der einen oder anderen Form aufgezeichnet. Anschließend wandern solche Aufnahmen in eine Schublade, bereit für den passenden Moment, in dem sie von Nutzen sein können.",
+			"usage": "Komprommtierende Aufnahmen, visuell oder akustisch, von illegalen (oder zumindest extrem peinlichen) Praktiken einer Person (sprich eines Besitzes) können mit Drogen, Sex oder anderen Aktivitäten zu tun haben, die das Ziel des Agenten geheim halten will.",
+			"keywords": "Ehrenrührig, Peinlich"
+		},
+		"Indebted Landowner": {
+			"name": "Verschuldeter Grundbesitzer",
+			"description": "Nicht alle, die einen Titel tragen, sind wohlhabend. Launen des Marktes oder politische Duldung können dazu führen, dass ein Landbesitzer relativ arm ist. Vielleicht bewohnt er nur die Hülle eines früheren Anwesens - aufgeräumt um Besitztümer zu verkaufen, die das Überleben sichern - oder lebt von Schulden, die aufgenommen wurden, um die Illusion von Wohlstand aufrechtzuerhalten. Am Ende des Tages, wenn abgerechnet wird, ist das Haus, und besonders sein Oberhaupt, verschuldet.",
+			"usage": "Verschuldete Landbesitzer sind potenziell das extremste aller höfischen Besitztümer. Die Spanne reicht von grimmiger Loyalität und der Hoffnung, ihren Status innerhalb des Hauses, das über sie herrscht, zu verbessern, bis hin zu verbitterten Versagern, die denjenigen, die über ihnen stehen, die Schuld für ihren erbärmlichen Zustand geben, und von ihren Feinden gegen das Haus eingesetzt werden können.",
+			"keywords": "Gefallen, Loyal oder Illoyal (wähle eins), Verschuldet"
+		},
+		"Intelligence": {
+			"name": "Geheimdienstinformationen",
+			"description": "Illegale Informationen gibt es im Imperium in vielen Formen. Winzige Kurzfilme auf Shigadraht, Code-Punkte der Bene Gesserit, Decoder, abgefangene Nachrichten, Spione und Verräter können jeweils unterschiedliche Einblicke in die trudelnden Zahnräder des Imperiums gewähren. Ixianische Dämpfer und ähnliche Vorkehrungen existieren im Imperium aus gutem Grund. Vertraue niemandem.",
+			"usage": "Das Sammeln von Informationen funktioniert in beide Richtungen. Wer nach Geheimnissen sucht, kann auch selbst wertvolle Details preisgeben.",
+			"keywords": "Geheime Informationen"
+		},
+		"Interrogation": {
+			"name": "Verhör",
+			"description": "Vor allem die Harkonnen sind dafür bekannt, dass sie unwilligen Gefangenen Informationen entlocken können. Folter, Verite und verschiedenste Arten brutaler Methoden sind im Imperium verbreitet und akzeptiert.",
+			"usage": "Verhöre sind effektiv. Sie zu nutzen oder sich dagegen zu wehren, erfordert mentale, physische und spirituelle Stärke.",
+			"keywords": "Geheime Informationen"
+		},
+		"Ixian Damper": {
+			"name": "Dämpfer, Ixianischer",
+			"description": "Die Geheimhaltung der Ixianer führte zur Entwicklung dieser Geräte, um Lauscher auszuschalten. Diese kleinen Geräte decken in der Regel eine Kuppel von etwa 10 Metern Fläche ab. Größere Ixianische Dämpfer vergrößern den Wirkungsbereich der Kuppel und schwächen Gegenmaßnahmen.",
+			"usage": "Der Dämpfer sichert die Privatsphäre von Gesprächen (als defensiver Besitz gegen lauschende Agenten oder Geräte). Er kann auch offensiv eingesetzt werden, wenn er verwendet wird, während ein Gegner versucht, mit entfernten Verbündeten zu kommunizieren.",
+			"keywords": "Gegenmaßnahme, Privatsphäre, Technologie"
+		},
+		"Ixian Probe": {
+			"name": "Sonde, ixianische",
+			"description": "Die Ixianische Sonde ist ein von den Menschen von Ix hergestelltes Gerät, das es dem Benutzer ermöglicht, die elektrochemischen Signale eines menschlichen Gehirns - ob lebendig oder tot - zu scannen und zu replizieren, um so eine Kopie der Persönlichkeitsmerkmale, der Sinneserfahrungen und des Gedächtnisses für spätere Zwecke zu erschaffen. Die Sonde selbst ist ein mittelgroßes Gerät und erfordert Sensoren, die an der zu untersuchenden Person angebracht werden, sowie einen aktiven Bediener während des Prozesses.",
+			"usage": "Eine Ixianische Sonde kann den Verstand eines lebenden oder kürzlich verstorbenen Menschen kopieren und den Zugang zu einem digitalen Simulakrum von ihm ermöglichen, als würde man mit ihm persönlich sprechen.",
+			"keywords": "Ixianer, Wissen, Geheime Informationen, Technologie"
+		},
+		"Jubba Cloak": {
+			"name": "Jubba Umhang",
+			"description": "Diese langlebigen und vielseitigen Umhänge sind ein Segen für Überlebenskünstler. Der Jubba-Umhang ist ein fließender Mantel mit verschiedenen Stilen und Funktionen. Die Umhänge lassen sich leicht in eine Hängematte oder ein behelfsmäßiges Zelt umwandeln und regulieren die Temperatur, indem sie Wärme absorbieren oder abstrahlen.",
+			"usage": "Der kompakte Umhang sieht aus wie jeder andere Umhang und bleibt unbemerkt, bis er benutzt wird. Obwohl er hauptsächlich ein Überlebenswerkzeug ist, werden manchmal komplizierte Muster in die Umhänge gewebt und Jobba-Umhänge somit als Statussymbol getragen.",
+			"keywords": "Anpassungsfähig, Mode, Überleben"
+		},
+		"Kindjal": {
+			"name": "Kindjal",
+			"description": "Diese großen Messer mit gebogener Klinge sind zwischen 18 und 22 cm lang. Ihre Verwendung ist in allen Adelshäusern üblich, die seit Einführung des Faufreluches in ihrem Gebrauch unterrichtet werden. Die Eigenschaft dieser Klingen, Schilde sicher zu umgehen, hat ihre Beliebtheit so weit gesteigert, dass sie inzwischen alltäglich sind.",
+			"usage": "Der Kindjal kann persönliche Schilde durchstoßen und in (akrobatischen) Demonstrationen der Schwertkunst verwendet werden. Viele Adelshäuser gravieren die Griffe mit ihrem Hauswappen.",
+			"keywords": "Lange Klinge, Nahkampfwaffe, Traditionell"
+		},
+		"Krimskel Fiber rope": {
+			"name": "Krimskellseil",
+			"description": "Stränge der Hufufranke von Ecaz werden zur Krimskellfaser zusammengeflochten. Wenn man daran zieht, „krallt“ sich die Faser zu einem festeren und stärkeren Verbund zusammen. Der Versuch, sich der Faser zu entziehen, verstärkt die Verbindung.",
+			"usage": "Ein Seil aus Krimskellfasern kann verwendet werden, um Gefangene zu fesseln oder sogar als Vorrichtung, um Türen zu sichern, indem sie ein Aufreißen verhindert.",
+			"keywords": "Gefangennahme, Gefangene, Werkzeug"
+		},
+		"Land Rights": {
+			"name": "Abbaurechte",
+			"description": "Eine Stufe höher als der Handel mit Rohstoffen kann der Zugang zu der Fläche, auf der diese Materialien gewonnen werden, gehandelt werden, sofern der Preis gut genug ist und derjenige mit dem Zugang die Erlaubnis hat, so viel von dem Rohstoff zu produzieren, wie er will … vorausgesetzt, er ist bereit, die Arbeit zu erledigen. Dies kann ein zweischneidiges Schwert sein - jeder begehrt Gewürz, aber nur wenige sind bereit, sich den Gefahren und Schwierigkeiten der Ernte und Verarbeitung zu stellen -, aber Abbaurechte können als Teil eines lukrativen Geschäfts dienen und gute Möglichkeiten für Einfluss schaffen.",
+			"usage": "Abbaurechte an einen anderen zu verpachten kann lukrativ sein und eine andere Partei offener für andere Geschäfte machen, weil sie es sich nicht leisten kann, dich zurückzuweisen … aber das ist nie ohne Risiko, denn du gibst einen Teil deiner Kapazität, dieselben Materialien zu produzieren, an einen anderen ab.",
+			"keywords": "Land, Produktion (plus weitere Schlagwörter je nach Art des Materials, z. B. Knapp oder Reichlich)"
+		},
+		"Lasgun": {
+			"name": "Lasgun",
+			"description": "Lasguns sind die am häufigsten verwendeten Feuerwaffen im Imperium. Konstantwellen-Laserprojektoren werden entweder in Pistolen oder Gewehre eingebaut und erhöhen deren Reichweite. Der Laser erschafft einen kompakten, schmalen Strahl, der verbreitert werden kann, um die Trefferfläche zu vergrößern, wobei aber die Stärke abnimmt. Lasguns verwenden eine Energiezelle, die in der Regel 30 Schüsse abfeuern kann, bevor sie ausgetauscht werden muss. Die Anzahl der Schüsse bezieht sich auf die Einstellung mit engem Strahl; breitere Strahlen benötigen mehr Energie. Das Universum ist voll von Lasguns, passend zum Planeten, der Kultur und der Gruppe, die sie einsetzt, sodass es unzählige Varianten zu kaufen gibt. Sie sind teuer und manchmal unzuverlässig, und die Wechselwirkung mit Schil- den macht sie im Massenkampf oft unerwünscht, denn ein verirrter Schuss kann katastrophale Folgen haben",
+			"usage": "Lasguns sind eine übliche Waffe im Kampf und können zur Zerstörung von Hindernissen eingesetzt werden.",
+			"keywords": "Laser, Fernkampfwaffe"
+		},
+		"Maker Hooks": {
+			"name": "Bringerhaken",
+			"description": "Diese schmalen Metallschäfte werden verwendet, um eine Lücke in den Ringsegmenten eines Sandwurms zu öffnen und die darunter liegende, weniger gepanzerte Haut den Elementen auszusetzen. Nach dem Aufhebeln rollt sich der Sandwurm auf die Seite, um zu verhindern, dass Sand in das empfindliche, freigelegte Fleisch zwischen den Ringsegmenten gerät. Dies ermöglicht es dem Benutzer, den Sandwurm zu erklimmen und das Tier dorthin zu lenken, wohin der Reiter will.",
+			"usage": "Bringerhaken können verwendet werden, um Sandwürmer in feindliche Gebiete zu lenken oder große Entfernungen auf Arrakis zu überwinden.",
+			"keywords": "Fremen, Sandwurm, Transport"
+		},
+		"Manufactured Goods": {
+			"name": "Fertigwaren",
+			"description": "Dein Haus stellt etwas Wertvolles her, oder dir ist es gelungen, an wertvolle Güter zu gelangen, die jemand brauchen könnte. Es kann sich dabei um Technologie oder Handwerksgegenstände handeln, etwa Schilde, Waffen oder Fahrzeuge, oder um eine veredelte, gebrauchsfertige Substanz, wie z. B. die verschiedenen nützlichen Formen und Substanzen, in die Gewürz verwandelt werden kann.",
+			"usage": "Die Fähigkeit, Waren herzustellen, kann dich dem Einfluss derjenigen aussetzen, die die Rohstoffe liefern, aber Fertigwaren sind eine sehr wertvolle Fracht und der Zugang zu ihnen kann Türen öffnen, die sonst vielleicht verschlossen blieben.",
+			"keywords": "Gefertigt, Handelswaren (plus weitere Schlagwörter je nach Ware, wie z. B. Selten oder Reichlich)"
+		},
+		"Map": {
+			"name": "Karte",
+			"description": "Gildenbestechung, absichtliche Täuschung, finanzieller und geografischer Betrug tragen alle zu fehlerhaften oder unvollständigen Karten der verschiedenen Planeten und Systeme innerhalb des Imperiums bei. Genaue Karten sind entscheidend für Überleben und Planung, aber nicht immer einfach zu finden. Viele Häuser und Gemeinschaften haben ihre Gründe, diese Art von Information zu verbergen.",
+			"usage": "Eine verlässliche Karte kann viel über einen Planeten, die Menschen und die lokalen Häuser verraten … und was sie verbergen. Ressourcen, Waffen, Technologie, Lagerhäuser oder weitreichende Veränderungen in der Umwelt eines Planeten können Dinge sein, die verschiedene Fraktionen für sich behalten wollen.",
+			"keywords": "Geheime Informationen"
+		},
+		"Maula Pistol": {
+			"name": "Maulapistole",
+			"description": "Maulapistolen sind Waffen der Assassinen. Diese Pistolen verfügen über einen federgelagerten Abzug und können Giftpfeile oder andere Geschosse mit beachtlicher Genauig- keit bis zu 40 Meter weit abfeuern. Sie stammen aus der Zeit der Einführung des Faufreluches und sind eng mit den Betäubungsgewehren verwandt. Die Nadelpistole ist eine Variante der Maulapistole.",
+			"usage": "Die Geräuschlosigkeit der Maulapistole macht sie zu einer hervorragenden Wahl für Assassinen.",
+			"keywords": "Versteckbar, Fernkampfwaffe, Leise"
+		},
+		"Memocorder": {
+			"name": "Gedankenaufzeichner",
+			"description":"Die technologischen Meister von Ix bauten diese winzigen, transportablen schwarzen Quadrate, um geschriebene Nachrichten zu speichern. Der Absender schreibt eine Nachricht mit einer Nadel auf das Quadrat, ein Wort über das nächste, bis die Nachricht vollständig ist, während das Kästchen jedes Wort aufnimmt. Die Nachricht wird von Nervenrezeptoren gelesen, wodurch der Empfänger die Nachricht vor seinen Augen aufblitzen sieht.",
+			"usage": "Die Geräte können nur mittels extrem fortgeschrittener Technologie geknackt werden.",
+			"keywords": "Infiltration, Geheimhaltung, Technologie"
+		},
+		"Mentat Master of Assassins": {
+			"name": "Mentaten-Assassinenmeister",
+			"description": "Nach dem Verbot von Denkmaschinen im Imperium übernahmen Mentaten (auch menschliche Computer genannt) die Beurteilungs- und Prognoseaufgaben, die einst die Denkmaschinen ausführten. Mentaten werden oft auch zum Kämpfen und Töten ausgebildet. Assassinenmeister sind Mentaten, die einem Großen Haus dienen. Sie entwerfen die Strategien in einem Assassinenkrieg gegen und für das Haus. Die Häuser legen großen Wert auf ihre Assassinenmeister",
+			"usage": "Mentaten verfügen über unglaubliche Fähigkeiten, die es ihnen erlauben, Situationen zu bewerten und dabei riesige Mengen an Daten zu verarbeiten. Sie können oft kommende Offensiven vorhersagen und die beste Vorgehensweise für ihr Haus erkennen. Ein Mentaten-Assassinenmeister ist ein gefährlicher und cleverer Gegner.",
+			"keywords": "Intelligent, Listig, Menschlicher Computer"
+		},
+		"Naval Transport": {
+			"name": "Marinetransporter",
+			"description": "Marinetransporter befördern Truppen und Nachschub über große Gewässer oder Flüsse, wenn es strategisch unklug wäre, mit orbitalen Transportern zu reisen. Diese Schiffe haben sich seit den Zeiten, bevor die Menschheit die Sterne eroberte, kaum verändert. Der Hauptunterschied besteht darin, dass sie mit einem Schild ausgestattet sind, um Angriffe abzuwehren. Sie können von kleinen Patrouillenschiffen bis hin zu massiven Frachttransportern reichen, die Zehntausende von Kämpfern transportieren können.",
+			"usage": "Sie können als Transportmittel auf dem Wasser für Truppen oder anderen Nachschub eingesetzt werden werden, wenn Luft- oder Orbitalreisen unklug oder verboten sind.",
+			"keywords": "Marine, Schildgeschützt"
+		},
+		"Old Friendship": {
+			"name": "Alte Freundschaft",
+			"description": "Ein Gefallen, den ein Agent jemandem gewährt, in der Hoffnung, dass er irgendwann einmal nützlich wird, hinterlässt keine Spuren. Eine unerwartete Geldsumme wirkt dagegen verdächtig; sie zieht Aufmerksamkeit auf sich oder lässt ihren Besitzer naiv handeln. Ein Messer hinterlässt Spuren, oder, noch schlimmer, eine Leiche, die versteckt oder erklärt werden muss. Solche Methoden sind ungeschickt. Ein wahrer Agent, ein Agent, der des in ihn gesetzten Vertrauens würdig ist, hinterlässt keine solch offensichtlichen Hinweise, denen ein Jäger folgen kann. Wo jedoch ist der Schaden bei einem Gefallen? Am Ende ist es einfach ein Freund, der versucht, einem Freund zu helfen - eine völlig normale, natürliche Angelegenheit, an der nichts auszusetzen ist. Natürlich ist es nicht einfach, Vertrauen zu gewinnen und eine Beziehung aufzubauen; es erfordert Arbeit, das Ziel sorgfältig einzuschätzen und herauszufinden, was es begehrt und was es braucht. Aber sobald du dieses Wissen hast, kannst du, wenn nötig, mit der entsprechenden Sorgfalt diese Freundschaft über Jahre aufrechterhalten.",
+			"usage": "Eine alte Freundschaft ist ein Gefährte, den du schon länger kennst, über den du sorgfältig Informationen zusammenträgst und als dessen Freund du agierst. Er kann dich mit Informationen versorgen, ein Ziel ausspionieren oder dich verstecken, wenn es brenzlig wird.",
+			"keywords": "Gerissen, Treu, Zuverlässig"
+		},
+		"Orbital Transport": {
+			"name": "Orbitaltransporter",
+			"description": "Um die Heighliner der Raumgilde zu erreichen, verfügt die Raumgilde über zahllose große Schiffe, die in den Orbitalraum und wieder zurück reisen. Jedes Gildenschiff kann Tausende von Individuen und Millionen von Tonnen an Waren für planetare Märkte und Börsen transportieren. Einige Landsraad-Häuser besitzen ihre eigenen Orbitaltransporter und ziehen es aus Sicherheits- und Komfortgründen vor, an Bord ihrer eigenen Transporter zu bleiben. Diese Schiffe variieren in der Größe von Ein- oder Zwei-Personen-Einheiten bis hin zu den Ausmaßen von Gildenschiffen. Zwischenfälle im Weltraum sind fast unbekannt, da die Raumgilde die Kriegsführung im Weltraum verbietet; obwohl es seltene Zwischenfälle gibt, sind sie im Allgemeinen begrenzt. Häufiger kommt es vor, dass Transporter in eine mobile Schlacht verwickelt werden, wenn sie in der Nähe eines strategischen Ortes landen oder wenn sie Truppen absetzen auf einer Planetenoberfläche absetzen.",
+			"usage": "Wie bei den Gewürzerntemaschinen sind diese Transporter eher strategische Ziele als eigenständige Werkzeuge oder Waffen. Gerissene Charaktere wie Baron Vladimir Harkonnen haben jedoch Wege entdeckt, sie als Waffen einzusetzen.",
+			"keywords": "Fracht, Gilden-/Hausdesign, Kabinen, Raumschiff, Schildgeschützt"
+		},
+		"Ornithopter": {
+			"name": "Ornithopter",
+			"description": "Diese fortschrittlichen Flugmaschinen verwenden riesige Flügel, um wie Libellen zu fliegen. Das erlaubt ihnen, senkrecht zu starten und zu landen und zu gleiten, um Treibstoff zu sparen. Im Flug sind sie leise und weit weniger umweltschädlich als ein traditionelles Düsentriebwerk. Der Antrieb macht sie auch unglaublich wendig. Es gibt viele Versionen von Ornithoptern, von kleinen Ein- oder Zwei-Personen-Flugzeugen bis hin zu riesigen Frachtflugzeugen, die Truppen oder Nachschub transportieren können. Bei größeren Ornithoptern können Düsentriebwerke eingesetzt werden, um die Geschwindigkeit und den Auftrieb zu erhöhen.",
+			"usage": "Ornithopter können in der Kriegsführung zum Sammeln von Informationen eingesetzt werden, aber auch zur Verlegung von Truppen und zum Angriff auf Luft- und Bodenziele. Als Spionagegeräte ermöglichen sie eine stille Beobachtung eines Ziels sowie eine schnelle und unauffällige Fluchtmöglichkeit aus einem Gebiet. Ein außergewöhnlich aufwändiger persönlicher Ornithopter kann sogar einen gewissen sozialen Status verleihen. Auf Arrakis erfüllen sie eine erweiterte Rolle, die über die reine Aufklärung und den Transport hinausgeht. Sie können mit Kanonen, Raketen und Marschflugkörpern bewaffnet werden, um als nahe Luftunterstützung zu fungieren und Luftüberlegenheit herzustellen, wenn es das Wetter zulässt.",
+			"keywords": "Späher: Fliegen, Gleiten, Leise, Schnell, Größe: Klein // Truppentransporter: Fliegen, Gleiten, Leise, Schnell, Größe: Trupp // Nachschubtransporter: Fliegen, Gleiten, Jet-unterstützt, Schnell, Größe: Kompanie // Angriff/Arrakis: Fliegen, Gleiten, Geschütze, Leise, Marschflugkörper, Raketen, Schnell, Größe: Klein"
+		},
+		"Palm Lock": {
+			"name": "Handflächenschloss",
+			"description": "Diese kleinen bis mittelgroßen Schlösser können an Objekten bis zur Größe einer Lagerhaustür angebracht werden. Jedes Schloss ist auf die Handfläche einer bestimmten Person oder eines genetischen Typs (z. B. einer Bene Gesserit) zugeschnitten. Jeder andere muss das Schloss knacken, um es zu öffnen. Schlösser höherer Qualität sind schwieriger zu knacken.",
+			"usage": "Ein Handflächenschloss ist ein vielseitiges Werkzeug für Sicherungen und kann auf der Flucht helfen, indem es eine Tür verschließt.",
+			"keywords": "Verschlüsselt, Sicherheit, Werkzeug"
+		},
+		"Paracompass": {
+			"name": "Parakompass",
+			"description": "Der Parakompass nutzt magnetische Anomalien im Magnetfeld eines Planeten, um durch Messung von Instabilitäten Richtungen zu bestimmen. Das Gerät ist klein, rund und passt problemlos in eine Handfläche.",
+			"usage": "Parakompasse sind unentbehrlich, um Richtungen zu bestimmen und sich in der Wildnis zu orientieren.",
+			"keywords": "Navigation, Überleben"
+		},
+		"Personal Shield": {
+			"name": "Schild, persönlicher",
+			"description": "Der Holtzman-Schild wurde nach dem Entdecker des Holtzman-Effekts benannt - und leider nicht nach seiner Assistentin Norma Cenva, die seine Anwendung eigentlich entdeckte, bevor Holtzman das Projekt übernahm. Der Holtzman-Effekt wird genutzt, um ein schützendes Energiefeld um eine Person zu erzeugen. Schon bald wurden die Schilde zu einer persönlichen Verteidigungsmaßnahme, aber obwohl Schilde einen umfassenden Schutz bieten, können sich langsam bewegende Objekte sie durchdringen. Es wurden Schilde entwickelt, die eine Seite oder eine Körperhälfte schützen, aber bis heute ist es niemandem gelungen, Schilde zu entwickeln, die nur einen einzelnen Körperteil oder eine einzelne Gliedmaße schützen. Schilde sind für die meisten Häuser erschwinglich und bei Adligen und ihren Gefolgsleuten üblich. Sogar manche Händler besitzen Schilde. Holtzman-Schilde sind der Hauptgrund für den Übergang zu mittelalterlichen Formen des Kampfes mit Nahkampfwaffen. Ihr Einsatz auf Arrakis ist begrenzt, da ihre Vibrationen Sandwürmer anlocken und in eine heftige Wut versetzen.",
+			"usage": "Schilde werden zur Verteidigung eingesetzt und können, wenn sie aktiviert sind, verwendet werden, um jemanden mit einer Lasgun zu bedrohen.",
+			"keywords": "Atomar, Verteidigung, Schutz"
+		},
+		"Personal Suspensor": {
+			"name": "Suspensor, persönlicher",
+			"description": "Persönliche Suspensoren werden häufig in Gürtel, Stühle und andere tragbare Gegenstände eingebaut. Diese Geräte arbeiten mit der sekundären (Niederspannungs-)Phase des Holtzman-Feldgenerators und heben die lokale Schwerkraft auf. Schwebehöhe und verbrauchte Energie sind abhängig vom Gewicht des angehobenen Objektes. Persönliche Suspensoren haben nicht die Kraft, um einen Flug zu ermöglichen oder Stürze aus sehr großen Höhen zu stoppen, bevor ihnen die Energie ausgeht. Während ihrer Zeit als Pionierin bei Tio Holtzman trieb Norma Cenva diese Anwendung dieses Feldes bei der Entwicklung der Leuchtgloben voran.",
+			"usage": "Persönliche Suspensoren können als Transportmittel verwendet werden, um schwere Gegenstände zu tragen oder große Mengen von Versorgungsgütern zu bewegen.",
+			"keywords": "Anti-Gravitation, Holtzman, Mobilität"
+		},
+		"Personnel Carrier": {
+			"name": "Mannschaftstransporter",
+			"description": "Diese massiven, mit Schilden geschützten Fahrzeuge wurden entwickelt, um Truppen über planetare Oberflächen zu transportieren, und sind so vielfältig und einzigartig wie die Planeten, die sie befahren sollen. Die meisten sind radbasiert, aber auch Geher, Tretfahrzeuge und sogar Antigravitationsvarianten sind keine Seltenheit. Die Größe reicht von Truppentransportern bis hin zu massiven, schildgeschützten Landungsschiffen, die Kompanien oder sogar ein ganzes Regiment von Soldaten transportieren können.",
+			"usage": "Eine Flotte dieser Fahrzeuge wird normalerweise von einem Haus unterhalten, damit es Truppen schnell zu verschiedenen strategischen Orten innerhalb seines Territoriums transportieren kann. Kleinere Fahrzeuge sind häufiger anzutreffen.",
+			"keywords": "Geländegängig, Schildgeschützt, Truppentransport"
+		},
+		"Poison Snooper": {
+			"name": "Giftschnüffler",
+			"description": "Gift ist seit dem alten Terra die bevorzugte Mordmethode der Adligen. Gift ist schwierig zu entdecken, es ist schwierig herauszufinden, wer der eigentliche Feind ist, und noch schwieriger ist es, zu beweisen, wer das Gift eingesetzt hat. Gifte kommen typischerweise in zwei Formen vor: im Essen (Chaumas) oder in Getränken (Chaumurky). Unzählige Todesfälle durch Vergiftungen führten zur Erfindung von Giftschnüfflern, die die Vorkoster von Lebensmitteln ersetzen. Diese mechanischen Geräte prüfen essbare Substanzen, bevor sie eingenommen werden. Ix und Richese sind die wichtigsten Hersteller von Giftschnüfflern; die anhaltende Propaganda der Ixianer lässt jedoch die Öffentlichkeit glauben, dass ihre Modelle empfindlicher seien. Giftschnüffler gibt es in zwei Formen. Die erste ist eine tragbare Version in Form einer in der Hand gehaltenen Box mit einem ausziehbaren Schlauch, der über die Substanz gelegt wird. Ein Alarm ertönt, wenn der Schnüffler Gift aufspürt. Fortschrittlichere Modelle vibrieren, statt ein hörbares Geräusch abzugeben, was den versteckten Einsatz erleichtert. Eine größere Form von Giftschnüfflern wird unter Decken, meist über Essensräumen, installiert und ist immer aktiv. Ausgelöste Alarme geben kontinuierlich einen ohrenbetäubenden Ton ab, dessen Frequenz jede Minute ansteigt",
+			"usage": "Giftschnüffler eignen sich hervorragend zur Verteidigung und zum Einsatz beim Schutz gefährdeter Personen.",
+			"keywords": "Detektion, Sicherheit, Technik"
+		},
+		"Poisoned Tooth": {
+			"name": "Giftzahn",
+			"description": "Ein Giftzahn, der wie ein natürlicher Zahn aussieht, kann sogar Giftschnüffler und Scanner täuschen. Nur eine genaue, gründliche Untersuchung wird seine wahre Natur enthüllen. Diese Waffen sind tödlich für das Ziel und denjenigen, der den Zahn im Mund trägt. Wenn man auf dieses Instrument des Verderbens beißt, wird der spröde, falsche Zahnschmelz zerdrückt und die nervenförmige Tablette im Inneren aktiviert, was eine Wolke aus Giftgas freisetzt, die den Träger des Zahns und jeden in der unmittelbaren Umgebung umwabert.",
+			"usage": "Der Giftzahn ist eine verzweifelte Option. Es ist nicht ungewöhnlich, dass Spione einen solchen Zahn im Mund haben, wenn sie auf Missionen sind, um einer Gefangennahme oder einem Verhör zu entgehen. Sie werden auch bei versuchten Attentaten eingesetzt, wenn der Assassine weiß, dass er in die Nähe des Ziels kommen wird und nicht vorhat, die Begegnung zu überleben.",
+			"keywords": "Letzter Ausweg, Toxisch, Verborgen"
+		},
+		"Political Spy": {
+			"name": "Politischer Spion",
+			"description": "Der Landsraad repräsentiert alle Großen und Kleinen Häuser des Imperiums, ist aber nur eines seiner Entscheidungsgremien. Bei so vielen verschiedenen Teilen des Imperiums, die weitreichende Politik beeinflussen, sind politische Spione weit verbreitet. Viele Häuser versuchen, die Regierung des Padischah-Imperators zu infiltrieren. Andere versuchen, rivalisierende oder weniger bedeutende Häuser mit den Informationen zu erpressen, die sie sammeln. Für ein Mitglied eines Hauses ist es schwierig, herauszufinden, wem man vertrauen kann, selbst innerhalb der eigenen Familie.",
+			"usage": "Ein politischer Spion kann Informationen über einen Assassinenkrieg, Erpressungsmaterial oder Pläne für Landsraad-Initiativen liefern. Einen Spion zu fangen, kann zu neuen Informationen über einen bekannten Feind oder einen unbekannten Widersacher führen. Der Schutz der eigenen Spione und die Verteidigung gegen feindliche Spione ist ein nie endender Kampf für die Häuser des Imperiums",
+			"keywords": "Kenntnisreich, Listig, Trügerisch"
+		},
+		"Politician": {
+			"name": "Politiker",
+			"description": "Ein Politiker ist unentbehrlich, wenn es darum geht, herauszufinden, wer in der Gunst des Imperators steht, wer im Begriff ist, in der Gunst zu stehen und wer kurz davor ist, einen jähen Sturz zu erleben. Solche Informationen sind von unschätzbarem Wert und ermöglichen es Agenten, Strategien zu entwickeln, um sich bei einer Fraktion auf Kosten einer anderen einzuschmeicheln. In diesem Hin und Her der höfischen Politik werden die großen Lehen an diejenigen verteilt, die der Imperator belohnen (oder bestrafen) will. Nur die Politiker, die mit den Stimmungen am Hof und dem Aufstieg und Fall von Personen in der Gunst des Imperators vertraut sind, können bestimmte bevorstehende Veränderungen vorhersagen. Als Graf Fenring nach Arrakis geschickt wurde, um die Harkonnen-Operation zu inspizieren, war dieser Schritt unter den verschiedenen Politikern am Hof bekannt, lange bevor er zum Landsraad durchgesickert ist.",
+			"usage": "Als langjähriges Mitglied des Hofes, das alles gesehen und verschiedene Putschversuche überlebt hat, kennt ein Politiker alles und jeden und ist gerissen genug, um das Schlimmste zu verhindern.",
+			"keywords": "Gerissen, Intelligent, Verschlagen"
+		},
+		"Pulse-Sword": {
+			"name": "Pulsschwert",
+			"description": "Das Pulsschwert ist eine Verschmelzung zweier Welten: der mittelalterlichen und der technologisch fortgeschrittenen. Diese Klingen nutzen Vibrationen, um die Angriffskraft des Schwertträgers zu verstärken, werden aber aufgrund der Gefahr, Sandwürmer anzulocken, nur selten auf Arrakis eingesetzt.",
+			"usage": "Der Vibrationseffekt der Klinge stört die Gelschaltkreise von Denkmaschinen.",
+			"keywords": "Zerstörerisch, Nahkampfwaffe, Vibro-Klinge"
+		},
+		"Raw Materials": {
+			"name": "Rohstoffe",
+			"description": "Du hast Zugang zu einer großen Menge an Rohstoffen, die zur Herstellung anderer Waren benötigt werden. Dies kann von Mineralien und Baumaterialien, wie Holz oder Metallen, bis hin zu rohen Nahrungsmitteln, wie bestimmten Fleischsorten oder pflanzlichen Stoffen, reichen und in der Seltenheit von alltäglich (aber in großen Mengen benötigt) bis hin zu extrem selten (aber kostbar wie die Gewürzmelange) variieren. Der Zugang zu großen Mengen von Rohstoffen kann für den Handel nützlich sein, vor allem wenn du mit jemandem verhandelst, der diese Rohstoffe für etwas braucht oder sie begehrt. Allerdings wird jeder, der sich mit Handel auskennt, nach einem besseren Deal suchen.",
+			"usage": "Der Handel mit Rohstoffen ist ein einfacher Weg, um in eine Intrige verwickelt zu werden; und die Fähigkeit, Ressourcen zu produzieren und zu verteilen, kann ein erfolgversprechender Weg sein, um Einfluss zu gewinnen.",
+			"keywords": "Rohstoffe, Handelsgüter (plus weitere Schlagwörter je nach Art des Materials, wie z. B. Knapp oder Reichlich)"
+		},
+		"Residual Poison": {
+			"name": "Spurengift",
+			"description": "Der verdorbene Mentat Piter de Vries hat ein System der Abhängigkeit geschaffen, bei dem ein Individuum regelmäßig Gegengift erhalten muss, da das Gift, das durch seinen Körper fließt, es sonst mit der Zeit tötet. Das Opfer kann von dem Tod, der es erwartet, wissen oder auch nicht. Der Einsatz von Spurengift ist eine grausame, aber effektive Methode der Kontrolle.",
+			"usage": "Das Spurengift kann als Erpressung oder als Ausfallsicherung genutzt werden. Das Opfer kann sich wesensfremd verhalten, um sicherzustellen, dass es sein Gegengift rechtzeitig bekommt. Einem Opfer, das nichts von dem Spurengift weiß, kann man das Gegengift einfach vorenthalten, wenn seine Nützlichkeit nachlässt.",
+			"keywords": "Droge, Teuer, Unauffällig",
+			"note": "anhaltendes Gift währe wahrscheinlich eine bessere Übersetzung gewesen, aber das deutsche Regelwerk nennt es Spurengift."
+		},
+		"Ridulian Crystal": {
+			"name": "Ridulianischer Kristall",
+			"description": "Ridulianische Kristalle haben Bücher revolutioniert, da jede Seite aus diesem Kristall nur wenige Moleküle dick ist. Wegen des komprimierten Zustands des Buches können sie nur mit einem automatischen Umblätterer im Buchrücken verwendet werden. Ein Buch mit mehreren tausend Seiten wäre etwas über 1 cm dick.",
+			"usage": "Ein nützliches Werkzeug, um große Mengen an Informationen zu vermitteln, ohne viel Platz zu benötigen. Bei Bedarf können so Daten einfach transportiert, aber auch entsorgt werden.",
+			"keywords": "Kristall, Wissen, Fertigkeiten"
+		},
+		"Rocket/Missile Launcher": {
+			"name": "Raketenwerfer",
+			"description": "Raketenwerfer reichen von Ein-Mann-Wegwerfgranaten bis hin zu großen fahrzeugbetriebenen Systemen, die Massen von „dummen“ Raketen oder Lenkraketen auf eine Vielzahl von nicht mit Schilden geschützten Zielen abfeuern können. Lenkwaffensysteme werden auch in der Flugabwehr eingesetzt. Ähnlich wie die Artillerie sind auch die Raketenwerfer mit der weit verbreiteten Einführung von Schilden fast verschwunden. Sie werden jedoch weiterhin auf Arrakis und gegen nicht schildgeschützte Ziele auf anderen Planeten eingesetzt.",
+			"usage": "Sie wurden im Laufe der Jahrhunderte von verschiedenen Fraktionen auf Arrakis mit großem Erfolg eingesetzt. Die Fremen setzen Panzerfäuste bei Angriffen auf Gewürzerntemaschinen und andere verwundbare Ziele ein.",
+			"keywords": "Granatwerfer: Explosiv, Individualwaffe, Panzerbrechend, Tragbar, Ungelenkt // Boden-Luft: Einweg, Explosiv, Flugabwehr, Gelenkt, Individualwaffe, Panzerbrechend, Tragbar // Mörser: Anti-Personen, Explosiv, Panzerbrechend, Parabelbeschuss, Zwei-Personen-Bedienung // Raketenwerfer: Bodenfahrzeug, Dauerfeuer, Explosiv, Panzerbrechend, Parabelbeschuss, Ungelenkt // enkrakete: Bodenfahrzeug, Dauerfeuer, Explosiv, Flugabwehr, Gelenkt, Panzerbrechend"
+		},
+		"Sapho": {
+			"name": "Sapho",
+			"description": "Sapho ist ein Saft, der aus den Wurzeln von Pflanzen auf dem Planeten Ecaz gewonnen wird. Der Saft wird zu einem hochenergetischen Getränk verfeinert, das die mentalen Kräfte verstärkt.",
+			"usage": "Sapho macht bei wiederholtem Konsum süchtig und hinterlässt verräterische Hinweise, indem es rubinrote Flecken im Mund und auf den Lippen erscheinen lässt. Mentaten nutzen häufig Sapho.",
+			"keywords": "Süchtig machend, Mentat, Stimulans"
+		},
+		"Semi Shield": {
+			"name": "Schild, semi-",
+			"description": "Eine Variante des persönlichen Schildes, der Semischild, ist so konstruiert, dass er nur einen Teil des Körpers schützt, normalerweise den Oberkörper oder eine Hälfte des Oberkörpers und das entsprechende Bein. Er wird auch Halbschild genannt. Oft wird er in Gladiatorenspielen oder bei leichtem Sparring verwendet, wobei es auf Geschicklichkeit ankommt, um Bereiche zu treffen, die nicht durch den Halbschild gedeckt sind.",
+			"usage": "Wie reguläre Schilde werden Semischilde zur Verteidigung eingesetzt und können, wenn sie aktiviert sind, dazu verwendet werden, jemanden mit einer Lasgun zu bedrohen.",
+			"keywords": "Atomar, Verteidigung, Schutz"
+		},
+		"Semuta": {
+			"name": "Semuta",
+			"description": "Ecaz' wertvoller Elacca-Baum produziert auch Semuta, ein hochgradig süchtig machendes Narkotikum. Im Gegensatz zu dem Rausch, den die Elacca-Droge bei ihren Nutzern auslöst, ruft Semuta eine euphorische Glückseligkeit hervor, wenn es mit atonaler Semuta-Musik kombiniert wird. Ein Semuta-Nutzer kann der Wirkung mit einem Gegengift entgegenwirken.",
+			"usage": "Viele wählen Semuta als Mittel zur Entspannung. Andere nutzen jedoch die damit verbundene Sucht aus, um andere zu manipulieren, indem sie die Droge zurückhalten oder einem Süchtigen große Mengen des Rauschmittels anbieten. Eine stetige, zuverlässige Versorgung sicherzustellen, kann zu extremer Loyalität führen. Semuta ist auch eine beliebte Währung für Bestechung.",
+			"keywords": "Einnehmbar, Euphorisierend, Süchtig machend, Teuer"
+		},
+		"Service": {
+			"name": "Dienstleistungen",
+			"description": "Alles hat seinen Preis. Das Universum lebt vom Handel; alles lebt vom Handel. Aber für diejenigen, die wirklich mächtig sind, oder diejenigen, die wissen, was wahre Macht ist und wo sie liegt, ist Geld wertlos. Gefälligkeiten … nun, Gefälligkeiten sind von Wert. Gefälligkeiten sind die einzige Währung, abgesehen von Gewürz, die ihren Wert behält und nicht von den Schwankungen der Marktpreise beeinflusst wird. Wenn du Dienstleistungen für große Organisationen erbringst, erfährst du im Gegenzug, wohin sie deine Ressourcen schicken. Sie wissen, dass sie sich an dich wenden können, wenn es brenzlig wird; und du weißt, dass du dich auf sie verlassen kannst.",
+			"usage": "Du hast eine große Organisation auf deiner Seite und kannst in vernünftigem Rahmen so viel von einem anderen Besitz erlangen, wie du benötigst.",
+			"keywords": "Wertvoll, Zuverlässig"
+		},
+		"Shere": {
+			"name": "Shere",
+			"description": "Eine Droge, die von jedem eingenommen wird, der befürchtet, einer Ixianischen Sonde unterzogen zu werden (siehe S. 199). Sie verschleiert die neuralen Prozesse, die die Sonde ausliest, und macht das Sammeln und Kopieren der Gedanken, Erinnerungen und Emotionen des Subjekts unmöglich. Nach dem Tod erleidet ein Subjekt, das Shere benutzt, eine schnelle neurale Desintegration, die jede Möglichkeit des zukünftigen Kopierens ausschließt. Das Risiko von Nebenwirkungen wie Nervenschäden macht die Einnahme dieser Droge zu einem verzweifelten Mittel.",
+			"usage": "Ein Subjekt, das Shere konsumiert hat, ist immun gegen die Auswirkungen einer Ixianischen Sonde, egal, ob lebend oder tot. Die Droge behindert jedoch nicht die neuere T-Sonde.",
+			"keywords": "Einnehmbar, Teuer, Ungewöhnlich, Vernebelnd"
+		},
+		"Shield": {
+			"name": "Shield",
+			"description": "Der Holtzman-Schild ist nach dem Entdecker des Holtzman-Effekts benannt und wird verwendet, um ein schützendes Energiefeld um ein größeres Gebiet wie eine Burg oder in manchen Fällen einen Planeten zu erzeugen. Schilde sind eine gängige Verteidigung für Einrichtungen und machen den Einsatz von Lasguns für alle am Kampf beteiligten Seiten wegen der aus der unvorhersehbaren Wechselwirkung resultierenden Explosion tödlich. Ein Schild kann größere Bereiche schützen und erschwert es deutlich, in sie einzudringen.",
+			"usage": "Wer über die nötigen Mittel verfügt, besitzt in der Regel einen Schild. Schilde sind immer zu berücksichtigen, wenn es darum geht, Strategien gegen Agenten und Soldaten eines Hauses zu entwickeln. Ihr Einsatz auf Arrakis ist begrenzt, da ihre Vibration die Würmer in heftige Wut versetzt und anlockt.",
+			"keywords": "Atomar, Undurchdringlich, Statische Verteidigung"
+		},
+		"Shield Infantry": {
+			"name": "Schildinfaterie",
+			"description": "Dies ist die Standardinfanterie, die im gesamten Imperium eingesetzt wird: Soldaten mit Schilden, die mit Nahkampfwaffen ausgerüstet und für den effizienten Kampf in großen Formationen von tausend Soldaten oder mehr ausgebildet sind. Sie lernen, schnell zu verteidigen und langsam anzugreifen, sich in Formation zu bewegen und andere Formationen festzunageln und zu umgehen.",
+			"usage": "Dieser Besitz repräsentiert eine ausgebildete Einheit von einem kleinen Trupp bis hin zu einer großen Brigade von Soldaten.",
+			"keywords": "Formation, Nahkampfwaffen, Schildgeschützt"
+		},
+		"Shigawire": {
+			"name": "Shigadraht",
+			"description": "Shigadraht ist ein organisches Produkt der Narviium-Bodenranke, die auf Salusa Secundus und III Delta Kaising zu finden und für die Kommunikation im Imperium von entscheidender Bedeutung ist. Obwohl die Sardaukar den starken, dünnen Draht manchmal als Garotte verwenden, findet man ihn häufiger in Aufnahme- und Übertragungsgeräten. Winzige, unauffällige Minimic-Filme und die mnemonischen, impulsbedruckten Filmbücher sind zwei typische Verwendungen dieser Ranke.",
+			"usage": "Minimic-Filme haben nur einen Durchmesser von einem Mikrometer, wodurch sie leicht zu schmuggeln und zu verstecken sind. Verschlüsselte Shigadraht-Rollen dienen auch als Mittel, um Nachrichten zu übermitteln.",
+			"keywords": "Physischer Gegenstand, Preiswert, Verbreitet"
+		},
+		"Shigawire Garrote": {
+			"name": "Shigadraht-Garotte",
+			"description": "Shigadraht stammt von der Bodenranke Narvi narviium, die auf Salusa Secundus und III Delta Kaising zu finden ist. Seine primäre Verwendung ist das Festhalten und Übermitteln von Nachrichten. Die Sardaukar waren die Ersten, die die starken, dünnen Fäden als Garroten verwendeten. Sie tragen sie inzwischen als Standardausrüstung, oft ins Haar eingearbeitet oder anderweitig versteckt.",
+			"usage": "Shigadraht ist im Imperium nicht schwer zu finden, wenn man bedenkt, wie vielfältig er in der Kommunikation eingesetzt wird. Wenn ein Individuum ihn für den Angriff oder die Verteidigung braucht, ist er fast immer in der Nähe. Das bedeutet aber auch, dass ein Gegner leichten Zugang dazu hat.",
+			"keywords": "Nahkampfwaffe, Subtil, Verbreitet"
+		},
+		"Slip-Tip": {
+			"name": "Flinkdolch",
+			"description": "Ein Flinkdolch kann selbst den stärksten Gegner durch einen einfachen Kratzer in der Haut außer Gefecht setzen. Diese Waffe ist aus der Welt des Schildkampfes hervorgegangen, bei dem die Kämpfer Klingen in beiden Händen tragen. In einem traditionellen Kampf ist der Flinkdolch die kürzere, giftbeschichtete Klinge, die in der linken Hand gehalten wird. Diejenigen, die sie außerhalb der Schildkampfarena benutzen, setzen mit diesen archaischen Waffen meist ein Zeichen.",
+			"usage": "Obwohl diese Klingen eine lange Tradition im Imperium haben und ursprünglich aus dem rituellen Kampf stammen, trägt manch einer sie mit gefährlichen Absichten im täglichen Leben. Je nach gewähltem Gift können diese dünnen Klingen zu einem schnellen, leisen oder einem langen, qualvollen Tod führen.",
+			"keywords": "Archaisch, Klein, Nahkampfwaffe"
+		},
+		"Specialist": {
+			"name": "Spezialist",
+			"description": "Spezialisierte Truppen repräsentieren jede Einheit von Soldaten, die nicht für den Kampf an der Hauptlinie gedacht sind. Ingenieure, Sappeure, Militärpolizei/Sicherheit, Techniker, Mechaniker, Spezialeinheiten, Fahrer, Späher oder sogar ein Geschwader von Piloten ohne ihre Ornithopter sind allesamt militärische Spezialisten, die normalerweise nicht an der Front konventioneller Schlachten des Imperiums kämpfen.",
+			"usage": "Dies stellt normalerweise eine Standardeinheit von spezialisierten Soldaten dar, die groß genug ist, um ihre übliche Spezialaufgabe zu erfüllen. Gib an, welches Merkmal ihre Spezialität ist, wenn sie erworben werden.",
+			"keywords": "Schildgeschützt, Spezialausrüstung: ______, Spezialität: ______, oder gut bewaffnet"
+		},
+		"Spice Harvester": {
+			"name": "Gewürzerntemaschine",
+			"description": "Gewürzerntemaschinen (auch: Gewürzfabriken oder Sandkriecher) sind gewaltige mobile Ernte- und Raffineriefabriken, die buchstäblich die Quelle der imperialen Macht speisen. Sie werden mit wagemutigen Crews bemannt, die fieberhaft daran arbeiten, so viel Gewürz wie möglich aus Gewürzblasen zu ernten, bevor ein Sandwurm erscheint. Sandwürmer erscheinen immer, da sie von den Vibrationen der Erntemaschinen angelockt werden. Die Designs variieren, aber sie werden oft als massive, käferähnliche Bodenfahrzeuge beschrieben, die von einem Carryall an ihren Platz geflogen werden. Während einer kurzen Zeitspanne schicken sie Spähfahrzeuge aus, um nach dem nahenden Wurm zu suchen, während Bohrer und Schaufeln ausfahren, um das Gewürz in die Gewürzfabrik zu saugen, um den Raffinierungsprozess zu beginnen.",
+			"usage": "Die Herrscher von Arrakis sind nominell die einzigen, die Gewürzfabriken kontrollieren, aber Schmuggler und Fremen setzen ihre eigenen ein. Die Fremen, die vom Imperium unterstützten Herrscher und die Schmuggler führen einen ständigen Schattenkrieg und greifen die gegnerischen Sandkriecher an, wann immer sie eine Gelegenheit sehen. Aus diesem Grund finden sich Erntemaschinen nicht selten mitten in einer Schlacht wieder.",
+			"keywords": "Entwickelt für Carryall-Transport, Fabrik, Gewürz, Riesig, Wurmruf, Zugehörige Spähfahrzeuge"
+		},
+		"Stillsuit": {
+			"name": "Destillanzug",
+			"description": "Diese Ganzkörperanzüge sind für das Überleben auf Arrakis außerhalb der Städte unerlässlich. Ihre Hauptfunktion besteht darin, die Feuchtigkeit des Körpers zu bewahren, indem sie Schweiß, Urin und andere Körperflüssigkeiten absorbieren. Der Destillanzug verarbeitet diese Flüssigkeiten, indem er Verunreinigungen filtert und die aufgefangenen Flüssigkeiten zu trinkbarem Wasser recycelt, das in Auffangtaschen gesammelt und durch einen Schlauch getrunken wird. Die Hauptbestandteile des Destillanzugs sind der Nasenstopfen (sammelt die Feuchtigkeit aus der ausgeatmeten Luft), die Gesichtslasche (Gesichtsmaske, die den Träger vor feinem Staub schützt), die Auffangschläuche (verbinden die Auffangtaschen) und die Destillanzug-Kappe oder -Kapuze.",
+			"usage": "Ein funktionsfähiger Destillanzug ermöglicht es dem Träger, wochenlang in der Wüste zu überleben, indem er das Wasser, das der Körper verliert, auffängt. Jeder Destillanzug ist sorgfältig gearbeitet und besteht aus mehreren plattierten Schichten. Im Durchschnitt verliert der Träger eines Destillanzugs 2,7 ml Wasser pro Tag. Qualitativ bessere Anzüge können dies noch weiter reduzieren.",
+			"keywords": "Arrakis, Fremen, Überleben"
+		},
+		"Stilltent": {
+			"name": "Destillzelt",
+			"description": "Dieses luftdichte Zelt funktioniert ähnlich wie der Destillanzug, indem es die Luftfeuchtigkeit in seinem Inneren auffängt und sie für den Gebrauch durch den Benutzer sammelt. Es wird häufig unter mehreren Sandschichten verwendet. Die Zelte nutzen Sandschnorchel (installierte Luftschläuche), um das Innere des Zeltes mit Luft zu versorgen.",
+			"usage": "Destillzelte sind essenziell für das Reisen auf der Oberfläche von Arrakis und werden häufig von Fremen genutzt.",
+			"keywords": "Fremen, Versiegelt, Überleben"
+		},
+		"Stolen File": {
+			"name": "Gestohlene Akte",
+			"description": "Je nach Umstand und Zeitpunkt verlangt die Politik von ihren Spielern, verschiedene Masken aufzusetzen. Ein heute treuer Verbündeter der Atreides kann morgen ein enger Freund der Harkonnen sein. Das ist der Lauf der Dinge und wird gemeinhin akzeptiert, solange niemand diese früheren Loyalitäten jemals beweisen kann - solange niemand beispielsweise eine Aufzeichnung über die Zahlungen an einen Assassinen besitzt, der einen Harkonnen-Helfer tötet, oder Aufnahmen einer Person (sprich eines Besitzes), die von den Gewürzvorräten der Atreides stiehlt. Natürlich kann es schwierig sein, an solche Beweise heranzukommen, aber es lohnt sich. Es lohnt sich auf jeden Fall.",
+			"usage": "Beweise für die verschiedenen Machenschaften einer Zielperson gegen einen aktuellen Arbeitgeber, aus den persönlichen Akten der Zielperson extrahiert, sind mächtige Anreize, um die fortgesetzte Kooperation einer Zielperson sicherzustellen.",
+			"keywords": "Ehrenrührig, Subtil, Verboten"
+		},
+		"Strategic/House Shield": {
+			"name": "Strategischer/Haus-Schild",
+			"description": "Strategische oder Haus-Holtzman-Schilde, die ihren Namen vom Holtzman-Effekt ableiten, sind große Schilde, die ein Energiefeld um strategische Orte projizieren. Persönliche Schilde gibt es auch, aber sie kommen nicht an die Stärke dieser massiven Verteidigungsanlagen heran, bei denen Energieniveaus wie das eines abstürzenden Raumschiffs, Kometen oder Meteoriten benötigen würde, um sie versagen zu lassen. Sie werden verwendet, um massive Festungen und kleine Städte gegen alle Arten von Hochgeschwindigkeitsgeschossen zu verteidigen, von Bombardements bis hin zu Kleinwaffenfeuer.",
+			"usage": "Ein Schild ist ein Besitz auf Hausebene, dessen Kontrolle das Blatt einer Schlacht wenden kann. Auf Arrakis werden sie nur innerhalb des imperialen Beckens eingesetzt, da es dort keine Sandwürmer gibt; würden sie anderswo auf dem Planeten eingesetzt, würden die Sandwürmer von ihren Vibrationen angezogen und angreifen.",
+			"keywords": "Atomar, Undurchdringlich, Strategisch"
+		},
+		"Supply Contract": {
+			"name": "Liefervertrag",
+			"description": "Ein einmaliger Verkauf von Waren ist eine Sache, aber ein langfristiger Vertrag kann ein mächtiges Werkzeug auf dem Parkett sein, auf dem Politik und Handel aufeinandertreffen. Ein Vertrag über die Produktion von Waren für eine andere Fraktion kann eine dauerhafte Beziehung zu dieser Fraktion aufbauen und dazu beitragen, ihren Reichtum zu deinem Vorteil zu nutzen. Umgekehrt kann ein Vertrag mit einer anderen Fraktion sicherstellen, dass es dir nie an den benötigten Ressourcen mangeln wird. So oder so gibt es eine dauerhafte Verbindung zwischen beiden Parteien, die dir später einen größeren Einfluss ermöglichen kann.",
+			"usage": "Es ist schwierig, feindliche Maßnahmen gegen jemanden zu ergreifen, der dir Waren liefert oder den du belieferst; diese Art von Verflechtungen tragen dazu bei, den Anschein von Frieden im Imperium zu wahren, indem sie die Interessen der konkurrierenden Häuser miteinander verknüpfen. Ein gerissener Spieler dieses komplexen Spiels kann dies zu seinem Vorteil nutzen.",
+			"keywords": "Langfristig, Produktion, Handel (plus weitere Schlagwörter je nach Ware, wie z. B. Knapp oder Reichlich)"
+		},
+		"Thumper": {
+			"name": "Klopfer",
+			"description": "Klopfer sind einfache Geräte, mit dem man auf Arrakis Sandwürmer anlocken kann. Der Klopfer besteht aus einem federgelagerten Klöppel an einem kurzen Stab, der wiederholt auf den Boden schlägt. Es gibt verzögerte Klopfer, an denen eine Kerze befestigt ist, die eine Stunde lang brennt, bevor der Klopfer aktiviert wird. Längere Kerzen können verwendet werden, um die Dauer zu strecken, wobei sich das Risiko eines Ausfalls für jede weitere Viertelstunde erhöht.",
+			"usage": "Der Klopfer ist nützlich, um Sandwürmer zu rufen oder abzulenken. Das Gerät kann verwendet werden, um eine Massenvernichtung herbeizuführen, indem man den Sandwurm in ein bestimmtes Gebiet lockt.",
+			"keywords": "Arrakis, Sandwurm"
+		},
+		"Truthsayer Drug": {
+			"name": "Wahrsager-Droge",
+			"description": "Indem sie in eine Wahrheitstrance fallen, verfügen manche bemerkenswerte Ehrwürdigen Mütter der Bene Gesserit über die Fähigkeit, selbst bei den geübtesten Lügnern zwischen Wahrheit und Lüge zu unterscheiden. Obwohl nicht alle Ehrwürdigen Mütter sie brauchen, erleichtern Wahrsager-Drogen es ihnen, sich in diese Wahrheitstrance zu versetzen. Wer ohne die Konditionierung der Bene Gesserit und die Kontrolle, die das Prana-Bindu-Training bietet, zu beherrschen, die Wahrsager-Droge einnimmt, stirbt einen schmerzhaften Tod.",
+			"usage": "Für diejenigen, die sowohl das Selbstvertrauen besitzen, sich für außergewöhnlich zu halten, als auch den Wunsch haben, die mystischen Künste der Bene Gesserit zu praktizieren, sind die Wahrsager-Drogen eine mächtige Versuchung. Als solche können die Wahrsager-Drogen als Währung, Gift oder bei einer Bene Gesserit, die in die Wahrheitstrance eintreten kann, eingesetzt werden.",
+			"keywords": "Einnehmbar, Giftig, Gewürz-Derivat, Teuer"
+		},
+		"Valuable Items": {
+			"name": "Wertvoller Gegenstand",
+			"description": "Wenn auch nicht unbedingt in der Größenordnung von Handelsverträgen und Abbaurechten, so können einzelne wertvolle Gegenstände doch potente Besitztümer in Handel und Intrigen sein. Gegenstände von künstlerischem Wert, einzigartige Kreationen von historischem oder religiösem Wert und ähnliche kostbare Objekte sind sehr begehrt. Ihr Besitz wechselt in Zeiten politischer Auseinandersetzungen und Unruhen häufig und dient oft als Druckmittel für diejenigen, die große Macht, starken Ehrgeiz und einen teuren Geschmack besitzen.",
+			"usage": "Wertvolle Gegenstände sind oft relativ einfach zu transportieren und zu handeln, da sie im Verhältnis zu ihrem Wert oft klein und leicht sind. Das macht sie zu einem ausgezeichneten Mittel, um Werte diskret von einem Ort zum anderen zu transportieren, was sie wiederum zu einem nützlichen Werkzeug bei Handel und Verhandlungen macht.",
+			"keywords": "Tragbar, Wertvoll, Zerbrechlich"
+		},
+		"Verite": {
+			"name": "Verite",
+			"description": "Ein weiteres Spezialprodukt von Ecaz, Verite, ist eine Pflanze, die nur auf diesem Planeten wächst. Nach einer speziellen Verarbeitungstechnik wird es zu einem Narkotikum. Verite bricht die Willenskraft des Benutzers und zwingt ihn dazu, die Wahrheit zu sagen. Es ist unmöglich, sich dem zu widerstehen.",
+			"usage": "Verite ist eine brauchbare Alternative zu einer Bene-Gesserit-Wahrsagerin. Dieses Narkotikum ist auch eine effektive Verhörtaktik oder ein Werkzeug zum Sammeln von Informationen, wenn es unwissentlich eingenommen wird.",
+			"keywords": "Einnehmbar, Narkotikum, Teuer"
+		}
+	}
+}

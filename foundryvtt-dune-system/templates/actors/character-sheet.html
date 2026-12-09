@@ -1,0 +1,234 @@
+{{#if limited}}
+{{> "systems/dune/templates/actors/limited-sheet.html"}}
+{{else}}
+<div class="dune-cc">
+  <div class="cc-border left"></div><div class="cc-border right"></div>
+  <div class="{{cssClass}} dune flexcol" autocomplete="off">
+    {{!-- Sheet Header --}}
+    <header class="sheet-header flexrow">
+      <div class="profile-wrap">
+        <img class="profile" src="{{actor.img}}" title="{{actor.name}}" data-edit="img" data-action="editImage"/>
+      </div>
+      <section class="header-details flexcol">
+        <div class="cc-top"></div>
+        <div class="name-row">
+          <h1 class="charname">
+            <input name="name" type="text" value="{{actor.name}}" placeholder="{{ localize 'DUNE.Name' }}"/>
+          </h1>
+          {{#if editable}}
+          <span class="soft-lock" data-action="toggleSoftLock"
+          title="{{#if actor.system.softLock}}{{ localize 'DUNE.unlock' }}{{else}}{{ localize 'DUNE.lock' }}{{/if}}"
+          ><i class="fas fa-lock{{#unless actor.system.softLock}}-open{{/unless}}"></i></span>
+          {{/if}}
+        </div>
+        <div class="experience flexrow">
+          <div class="flexcol">
+            <label for="xp-input" class="flexcol">{{ localize "DUNE.XP" }}</label>
+            <input name="system.resources.xp.value" class="flexcol" type="number" value="{{actor.system.resources.xp.value}}" placeholder="0" data-dtype="Number" id="xp-input"/>
+          </div>
+          <div class="flexcol second">
+            <label for="determination-input" class="flexcol">{{ localize "DUNE.Determination" }}</label>
+            <input name="system.resources.determination.value" class="flexcol" type="number" value="{{actor.system.resources.determination.value}}" placeholder="0" data-dtype="Number" id="determination-input" max="{{actor.system.resources.determination.max}}"/>
+          </div>
+        </div>
+      </section>
+    </header>
+    
+    {{!-- NPC Sheet Navigation --}}
+    <nav class="sheet-tabs sheet-navigation tabs" data-group="primary">
+      <a class="item active" data-tab="main">{{ localize "DUNE.Sheet" }}</a>
+      <a class="item" data-tab="biography">{{ localize "DUNE.Biography" }}</a>
+    </nav>
+
+    {{!-- Sheet Body --}}
+    <section class="sheet-body">
+      <div class="tab main" data-group="primary" data-tab="main">
+        <div class="flexrow">
+          <div class="drives flexcol">
+            <ul class="ability-scores">
+              <div class="flexrow ability-score-headers">
+                <h2 class="flex3">{{ localize "DUNE.Drive" }}{{log 'actor' actor }}{{#if editableDrives }} <span data-tooltip="{{ localize "DUNE.edit_drive" }}" data-tooltip-direction="RIGHT">
+              <i class="fa-solid fa-circle-info fa-2xs"></i></span>{{/if}}</h2>
+                <h2 class="flex3">{{ localize "DUNE.Statement" }}</h2>
+              </div>
+              {{#each actor.system.Drives as |drive id|}}
+              <li class="ability drive flexrow" data-ability="{{id}}">
+                <label for="drive-{{id}}" class="flex2">{{localize (concat "DUNE.drives." id)}}</label>
+                <div
+                  role="textbox"
+                  name="system.Drives.{{id}}.value"
+                  class="abilty-score field-contenteditable"
+                  autocomplete="nope"
+                  contenteditable
+                >
+                  {{drive.value}}
+                </div>
+                <div
+                  role="textbox"
+                  name="system.Drives.{{id}}.statement"
+                  class="abilty-drive-statement flex3 field-contenteditable"
+                  autocomplete="nope"
+                  contenteditable
+                >
+                  {{drive.statement}}
+                </div>
+              </li>
+              {{/each}}
+            </ul>
+          </div>
+          <div class="skills flexcol second">
+            <ul class="ability-scores">
+              <div class="flexrow ability-score-headers">
+                <h2 class="flex3">{{ localize "DUNE.Skill" }}</h2>
+                <h2 class="flex3">{{ localize "DUNE.Focuses" }}</h2>
+              </div>
+              {{#each actor.system.Skills as |skill id|}}
+              <li class="ability flexrow" data-ability="{{id}}">
+                <label for="skill-{{id}}" class="flex2">{{localize (concat "DUNE.skills." id)}}</label>
+                <div
+                  role="textbox"
+                  name="system.Skills.{{id}}.max"
+                  class="abilty-score field-contenteditable"
+                  autocomplete="nope"
+                  contenteditable
+                >
+                  {{skill.max}}
+                </div>
+                <div
+                  role="textbox"
+                  name="system.Skills.{{id}}.focuses"
+                  class="abilty-skill-focuses flex3 field-contenteditable focus"
+                  autocomplete="nope"
+                  contenteditable
+                >
+                  {{skill.focuses}}
+                </div>
+                <button type="button" class="roller" data-action="rollSkill" title="{{localize 'DUNE.roll.doroll' type=(localize (concat 'DUNE.' (lower id))) }}"><span class="fas fa-dice-d20"></span></button>
+              </li>
+              {{/each}}
+            </ul>
+          </div>
+        </div>
+        <div class="flexrow">
+          <div class="traits">
+            <h2>{{ localize "DUNE.Traits" }}
+              <span class="btn add-trait" data-action="addTrait"><i class="fas fa-plus"></i></span>
+            </h2>
+            <ul>
+              {{#each actor.items }}
+                {{#if (eq type "trait")}}
+                  {{> "systems/dune/templates/part/trait.html" id=id data=this.system name=name }}{{!-- { --}}
+                {{/if}}
+              {{/each}}
+            </ul>
+          </div>
+          <div class="talents second">
+            <h2>{{ localize "DUNE.Talents" }}</h2>
+            <ul>
+              {{#unless talentCount}}
+              <span class="hint">{{localize 'DUNE.drag_talents'}}</span>
+              {{/unless}}
+              {{#each actor.items }}
+              {{#if (eq type "talent")}}
+              <li class="talent">
+                <div class="flexrow">
+                  <b data-toggle="#talent-{{id}}" data-action="toggleNote">{{name}}<span
+                    data-toggle="#talent-{{id}}" data-action="toggleNote" class="no-b">{{#if system.forSkill}}
+              ({{#if system.skill}}{{
+              localize (concat 'DUNE.' (lower system.skill))}}{{
+              else}}{{
+              localize 'DUNE.items.choose'}}{{/if}}){{/if}}{{#if system.forDrive}}
+              ({{#if system.drive}}{{
+              localize (concat 'DUNE.' (lower system.drive))}}{{
+              else}}{{
+              localize 'DUNE.items.choose'}}{{/if}}){{/if}}</span></b>
+            <span class="player-note">{{ actor.system.note }}</span>
+            <button type="button" data-item-id="{{id}}" data-action="editTalent" class="edit"><span class="fas fa-edit"></span></button>
+            <button type="button" data-item-id="{{id}}" data-action="removeTalent" class="del"><span class="fas fa-trash"></span></button>
+                </div>
+                <div id="talent-{{id}}" class="hidden">
+            <div class="description">{{system.description}}</div>
+            <div class="rule">{{system.rule}}</div>
+                </div>
+              </li>
+              {{/if}}
+              {{/each}}
+            </ul>
+          </div>
+        </div>
+        <div class="flexrow">
+        <div class="assets">
+          <div>
+            <h2>
+              {{ localize "DUNE.Assets" }}
+              <span class="btn add-asset" data-action="addAsset">
+                <i class="fas fa-plus"></i>
+              </span>
+            </h2>
+            {{#unless assetCount}}
+              <span class="hint">{{localize 'DUNE.drag_assets'}}</span>
+            {{/unless}}
+            {{#each actor.items as |asset| }}
+              {{#if (eq type "asset")}}
+                <li class="asset flexrow" data-toggle="#asset-{{asset.id}}">
+                  <img src="{{asset.img}}" class="asset-img">
+                  <input name="items.{{asset.id}}.name" value="{{asset.name}}" type="text">
+                  <input name="items.{{asset.id}}.system.quality" value="{{asset.system.quality}}" type="number"
+                  title="{{ localize 'DUNE.items.quality' }}" min="0" max="4">
+                  <input type="checkbox" name="items.{{asset.id}}.system.temporary" id="asset-{{asset.id}}-cb" {{#if asset.system.temporary}}checked{{/if}}
+                  title="{{#if asset.system.temporary}}{{ localize 'DUNE.temporary' }}{{else}}{{ localize 'DUNE.permanent' }}{{/if}}">
+                  <label class="flex0" for="asset-{{asset.id}}-cb"></label>
+                  <button type="button" data-item-id="{{asset.id}}" data-action="removeTraitAsset" class="del"><span class="fas fa-trash"></span></button>
+                  <button type="button" class="show-note" data-action="toggleNote" data-toggle="#asset-{{asset.id}}"><span class="fas fa-memo-circle-info"></span></button>
+                </li>
+                <li class="flexrow hidden" id="asset-{{asset.id}}">
+                  <div class="flexcol">
+                    <textarea name="items.{{asset.id}}.system.note" class="player-note" rows="1">{{asset.system.note}}</textarea>
+                    <div class="description">{{system.description}}</div>
+                    {{#if system.usage }}
+                    <div class="rule"><b>{{ localize 'DUNE.items.usage' }}:&nbsp;</b>{{system.usage}}</div>
+                    {{/if}}
+                    {{#if system.keywords }}
+                    <div class="rule"><b>{{ localize 'DUNE.items.keywords' }}:&nbsp;</b>{{system.keywords}}</div>
+                    {{/if}}
+                  </div>
+                </li>
+              {{/if}}
+            {{/each}}
+          </div>
+        </div>
+      </div>
+      </div>
+      {{!-- Biography Tab --}}
+      <div class="tab" data-group="primary" data-tab="biography">
+        <div class="background">
+          <h2 class="section-title">{{ localize "DUNE.Background" }}</h2>
+          <div class="flexrow">
+            <label for="House" class="flex1">{{ localize "DUNE.House" }}</label>
+            <input name="system.House" class="flex3" type="text" value="{{actor.system.House}}"/>
+          </div>
+          <div class="flexrow">
+            <label for="Role" class="flex1">{{ localize "DUNE.Role" }}</label>
+            <input name="system.Role" class="flex3" type="text" value="{{actor.system.Role}}"/>
+          </div>
+          <div class="flexrow">
+            <label for="Faction" class="flex1">{{ localize "DUNE.Faction" }}</label>
+            <input name="system.Faction" class="flex3" type="text" value="{{actor.system.Faction}}"/>
+          </div>
+          <div class="flexrow">
+            <label for="Ambition" class="flex1">{{ localize "DUNE.Ambition" }}</label>
+            <input name="system.Ambition" class="flex3" type="text" value="{{actor.system.Ambition}}"/>
+          </div>
+        </div>
+        <div class="biography">
+          <h2 style="flex: 0">{{ localize "DUNE.Biography" }}</h2>
+          <prose-mirror name="system.details.biography.value" toggled
+            value="{{actor.system.details.biography.value}}"
+            data-document-uuid="{{actor.uuid}}"
+            {{#unless editable}}disabled{{/unless}}>{{{enrichedBiography}}}</prose-mirror>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+{{/if}}

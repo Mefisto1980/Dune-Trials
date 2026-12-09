@@ -1,0 +1,20 @@
+<div class="{{cssClass}} dune domain flexcol" autocomplete="off">
+  <section class="sheet-body flexcol">
+    <div class="flexrow">
+      <label for="prim">{{localize 'DUNE.primary'}}</label>
+      <input name="system.primary" type="checkbox" id="prim" {{#if data.system.primary }}checked{{/if}}/>
+    </div>
+    <div class="flexrow">
+      <label for="area" class="flex1">{{localize 'DUNE.domain.area'}}</label>
+      <input name="system.area" class="flex3" id="area" type="text" value="{{data.system.area}}"/>
+    </div>
+    <div class="flexrow">
+      <label for="field" class="flex1">{{localize 'DUNE.domain.field'}}</label>
+      <input name="system.field" class="flex3" id="field" type="text" value="{{data.system.field}}"/>
+    </div>
+    <div class="flexrow">
+      <label for="details" class="flex1">{{localize 'DUNE.domain.details'}}</label>
+      <input name="system.details" class="flex3" id="details" type="text" value="{{data.system.details}}"/>
+    </div>
+  </section>
+</div>

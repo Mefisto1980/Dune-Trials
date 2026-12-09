@@ -1,0 +1,36 @@
+{
+  "name": "Rigorous Control",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "xTfXhRp0cxSZeYRr",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You are an island of calm amidst the chaos of the universe, maintaining control over yourself when you cannot control anything else.",
+    "rule": "Whenever you are attempting an extended task where the requirement is based on one of your skills, at the cost of 1 Momentum you may use your Discipline for that requirement instead of the skill normally used. If the requirement would normally be based on your Discipline, add +1 to the final requirement for that extended task.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!xTfXhRp0cxSZeYRr"
+}

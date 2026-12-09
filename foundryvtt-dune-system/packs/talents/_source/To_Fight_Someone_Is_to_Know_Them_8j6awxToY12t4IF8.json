@@ -1,0 +1,36 @@
+{
+  "name": "To Fight Someone Is to Know Them",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "8j6awxToY12t4IF8",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You are an expert in studying your foes in conflict, learning how they think and gleaning secrets from them based on how they move, attack, and defend.",
+    "rule": "When you select this talent, choose a skill. When you win a conflict using the chosen skill, you gain two bonus Momentum points, which you may use to Obtain Information or to create a trait that represents some knowledge or insight you’ve gained about your opponent.",
+    "faction": "",
+    "skill": "",
+    "forSkill": true,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!8j6awxToY12t4IF8"
+}

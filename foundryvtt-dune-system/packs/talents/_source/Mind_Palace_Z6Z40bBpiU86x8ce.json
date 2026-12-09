@@ -1,0 +1,36 @@
+{
+  "name": "Mind Palace",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "Z6Z40bBpiU86x8ce",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "You have exceptional recall and can reconstruct events and places you have experienced with perfect accuracy, allowing you to revisit them later.",
+    "rule": "You may attempt a Difficulty 0 Understand test to recall a past event or a place you have previously been to.\nMomentum you generate on this test may be spent to recall facts and details about that event or location; this is treated like Obtain Information, but you may ask questions about things you have previously encountered, rather than merely those which are currently present in the scene.",
+    "faction": "Mentat",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!Z6Z40bBpiU86x8ce"
+}

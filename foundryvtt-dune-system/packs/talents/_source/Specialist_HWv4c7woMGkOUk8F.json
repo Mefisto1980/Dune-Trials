@@ -1,0 +1,36 @@
+{
+  "name": "Specialist",
+  "type": "talent",
+  "flags": {},
+  "effects": [],
+  "_id": "HWv4c7woMGkOUk8F",
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "ivsru9grUntcRBn1": 3
+  },
+  "system": {
+    "name": "",
+    "description": "Your duties require you to manage a greater type of a specific kind of asset.",
+    "rule": "You may purchase this talent multiple times. Each time you select this talent, choose a single category of asset from the following list: dueling, warfare, espionage, or intrigue. You increase the number of assets you possess by +2, but those two additional assets must be from the chosen category.",
+    "faction": "",
+    "skill": null,
+    "forSkill": false,
+    "drive": null,
+    "forDrive": false,
+    "note": null
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "sort": 0,
+  "_key": "!items!HWv4c7woMGkOUk8F"
+}

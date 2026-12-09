@@ -1,0 +1,34 @@
+{
+  "_id": "QbmF4AphfvvPNCCM",
+  "name": "Maula Pistol",
+  "type": "asset",
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "12.328",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "UZCr0JURJiaIINUF": 3
+  },
+  "system": {
+    "temporary": false,
+    "quality": 0,
+    "actor": null,
+    "description": "The maula pistol is an assassin’s weapon. These pistols have a spring-loaded trigger and can launch poison darts or other projectiles with considerable accuracy up to 40 meters.\n\nThey originate from change to beginning of the Faufreluches' period and are closely related to stunners. The needle gun is a variant of the maula pistol.",
+    "usage": "The silent nature of the maula pistol makes it an excellent choice for assassinations",
+    "keywords": "Concealable, Ranged Weapon, Quiet",
+    "note": ""
+  },
+  "img": "icons/svg/item-bag.svg",
+  "folder": null,
+  "_key": "!items!QbmF4AphfvvPNCCM"
+}
