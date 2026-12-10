@@ -345,6 +345,8 @@ Hooks.once("init", function () {
 
   CONFIG.Item.typeLabels ??= {};
   CONFIG.Item.typeLabels.complication = "TYPES.Item.complication";
+  CONFIG.Item.documentTypes ??= {};
+  CONFIG.Item.documentTypes.complication ??= {};
 
   foundry.documents.collections.Items.registerSheet("dune-trials", DuneTrialsComplicationSheet, {
     types: ["complication"],
@@ -352,6 +354,38 @@ Hooks.once("init", function () {
     label: "TYPES.Item.complication"
   });
 });
+
+const registerDuneTrialsComplicationType = () => {
+  if (!CONFIG.Item.dataModels?.complication) {
+    class DuneTrialsComplicationDataModel extends foundry.abstract.TypeDataModel {
+      static defineSchema() {
+        const fields = foundry.data.fields;
+        return {
+          severity: new fields.StringField({
+            initial: "moderate",
+            choices: ["minor", "moderate", "major"]
+          }),
+          description: new fields.StringField({ initial: "", blank: true }),
+          resolution: new fields.StringField({ initial: "", blank: true }),
+          triggers: new fields.ArrayField(
+            new fields.StringField({ blank: true }),
+            { initial: [] }
+          )
+        };
+      }
+    }
+    CONFIG.Item.dataModels ??= {};
+    CONFIG.Item.dataModels.complication = DuneTrialsComplicationDataModel;
+  }
+
+  CONFIG.Item.typeLabels ??= {};
+  CONFIG.Item.typeLabels.complication = "TYPES.Item.complication";
+  CONFIG.Item.documentTypes ??= {};
+  CONFIG.Item.documentTypes.complication ??= {};
+};
+
+Hooks.once("setup", registerDuneTrialsComplicationType);
+Hooks.once("ready", registerDuneTrialsComplicationType);
 
 Hooks.on("renderItemDirectory", (app, html) => {
   const root = html instanceof HTMLElement ? html : html[0];
@@ -366,6 +400,7 @@ Hooks.on("renderItemDirectory", (app, html) => {
   button.innerHTML = '<i class="fas fa-plus"></i> ' +
     game.i18n.localize("DUNE.complication.add");
   button.addEventListener("click", async () => {
+    registerDuneTrialsComplicationType();
     const item = await Item.create({
       name: game.i18n.localize("TYPES.Item.complication"),
       type: "complication",
