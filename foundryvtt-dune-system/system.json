@@ -92,6 +92,7 @@
       "path": "lang/zh-tw.json"
     }
   ],
-  "url": "https://gitlab.com/fvtt-modiphius/foundryvtt-dune-system",
-  "manifest": "https://gitlab.com/api/v4/projects/26058898/packages/generic/foundryvtt-dune-system/latest/system.json"
+  "url": "https://github.com/Mefisto1980/Dune-Trials",
+  "manifest": "https://raw.githubusercontent.com/Mefisto1980/Dune-Trials/main/foundryvtt-dune-system/system.json",
+  "download": "https://github.com/Mefisto1980/Dune-Trials/archive/refs/heads/main.zip"
 }
