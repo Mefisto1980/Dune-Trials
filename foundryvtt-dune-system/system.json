@@ -36,6 +36,16 @@
       }
     ]
   },
+  "documentTypes": {
+    "Item": {
+      "talent": {},
+      "domain": {},
+      "enemy": {},
+      "trait": {},
+      "asset": {},
+      "complication": {}
+    }
+  },
   "packs": [
     {
       "name": "talents",

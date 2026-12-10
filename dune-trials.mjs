@@ -252,6 +252,27 @@ Hooks.once("init", function () {
   const { HandlebarsApplicationMixin } = foundry.applications.api;
   const { ItemSheetV2 } = foundry.applications.sheets;
 
+  class DuneTrialsComplicationDataModel extends foundry.abstract.TypeDataModel {
+    static defineSchema() {
+      const fields = foundry.data.fields;
+      return {
+        severity: new fields.StringField({
+          initial: "moderate",
+          choices: ["minor", "moderate", "major"]
+        }),
+        description: new fields.StringField({ initial: "", blank: true }),
+        resolution: new fields.StringField({ initial: "", blank: true }),
+        triggers: new fields.ArrayField(
+          new fields.StringField({ blank: true }),
+          { initial: [] }
+        )
+      };
+    }
+  }
+
+  CONFIG.Item.dataModels ??= {};
+  CONFIG.Item.dataModels.complication = DuneTrialsComplicationDataModel;
+
   class DuneTrialsComplicationSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     static DEFAULT_OPTIONS = {
       ...ItemSheetV2.DEFAULT_OPTIONS,
