@@ -107,6 +107,11 @@ template.json (ZAKTUALIZOWANY)
 
 ### Komplikacje
 
+Aktywny moduł udostępnia typ przedmiotu `dune-trials.complication`.
+Można go utworzyć przyciskiem „Dodaj Komplikację” w zakładce Przedmioty
+i zapisać w odblokowanym kompendium przedmiotów. Po wyłączeniu modułu
+przedmioty tego typu nie będą dostępne do czasu jego ponownego włączenia.
+
 ```
 1. Otwórz kartę NPC
 2. Sekcja "Items" → "Create Item"

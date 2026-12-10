@@ -248,6 +248,8 @@ Hooks.on("chatMessage", function (chatLog, message, speaker) {
   }
 });
 
+const COMPLICATION_TYPE = "dune-trials.complication";
+
 Hooks.once("init", function () {
   const { HandlebarsApplicationMixin } = foundry.applications.api;
   const { ItemSheetV2 } = foundry.applications.sheets;
@@ -270,16 +272,13 @@ Hooks.once("init", function () {
     }
   }
 
-  CONFIG.Item.dataModels ??= {};
-  CONFIG.Item.dataModels.complication = DuneTrialsComplicationDataModel;
-  CONFIG.Item.documentTypes ??= {};
-  CONFIG.Item.documentTypes.complication ??= {};
+  CONFIG.Item.dataModels[COMPLICATION_TYPE] = DuneTrialsComplicationDataModel;
 
   class DuneTrialsComplicationSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     static DEFAULT_OPTIONS = {
-      ...ItemSheetV2.DEFAULT_OPTIONS,
       classes: ["dune", "sheet", "item", "complication"],
-      position: { width: 600, height: 600 }
+      position: { width: 600, height: 600 },
+      form: { submitOnChange: true, closeOnSubmit: false }
     };
 
     static PARTS = {
@@ -335,7 +334,7 @@ Hooks.once("init", function () {
               </span>
             </div>
             <div class="card-body">
-              <div class="complication-description">${data.description || ""}</div>
+              <div class="complication-description">${foundry.utils.escapeHTML(data.description || "")}</div>
             </div>
           </div>`;
         ChatMessage.create({ content: html, speaker: ChatMessage.getSpeaker() });
@@ -343,49 +342,12 @@ Hooks.once("init", function () {
     }
   }
 
-  CONFIG.Item.typeLabels ??= {};
-  CONFIG.Item.typeLabels.complication = "TYPES.Item.complication";
-  CONFIG.Item.documentTypes ??= {};
-  CONFIG.Item.documentTypes.complication ??= {};
-
   foundry.documents.collections.Items.registerSheet("dune-trials", DuneTrialsComplicationSheet, {
-    types: ["complication"],
+    types: [COMPLICATION_TYPE],
     makeDefault: true,
-    label: "TYPES.Item.complication"
+    label: "TYPES.Item.dune-trials.complication"
   });
 });
-
-const registerDuneTrialsComplicationType = () => {
-  if (!CONFIG.Item.dataModels?.complication) {
-    class DuneTrialsComplicationDataModel extends foundry.abstract.TypeDataModel {
-      static defineSchema() {
-        const fields = foundry.data.fields;
-        return {
-          severity: new fields.StringField({
-            initial: "moderate",
-            choices: ["minor", "moderate", "major"]
-          }),
-          description: new fields.StringField({ initial: "", blank: true }),
-          resolution: new fields.StringField({ initial: "", blank: true }),
-          triggers: new fields.ArrayField(
-            new fields.StringField({ blank: true }),
-            { initial: [] }
-          )
-        };
-      }
-    }
-    CONFIG.Item.dataModels ??= {};
-    CONFIG.Item.dataModels.complication = DuneTrialsComplicationDataModel;
-  }
-
-  CONFIG.Item.typeLabels ??= {};
-  CONFIG.Item.typeLabels.complication = "TYPES.Item.complication";
-  CONFIG.Item.documentTypes ??= {};
-  CONFIG.Item.documentTypes.complication ??= {};
-};
-
-Hooks.once("setup", registerDuneTrialsComplicationType);
-Hooks.once("ready", registerDuneTrialsComplicationType);
 
 Hooks.on("renderItemDirectory", (app, html) => {
   const root = html instanceof HTMLElement ? html : html[0];
@@ -400,10 +362,9 @@ Hooks.on("renderItemDirectory", (app, html) => {
   button.innerHTML = '<i class="fas fa-plus"></i> ' +
     game.i18n.localize("DUNE.complication.add");
   button.addEventListener("click", async () => {
-    registerDuneTrialsComplicationType();
     const item = await Item.create({
-      name: game.i18n.localize("TYPES.Item.complication"),
-      type: "complication",
+      name: game.i18n.localize("TYPES.Item.dune-trials.complication"),
+      type: COMPLICATION_TYPE,
       system: {
         severity: "moderate",
         description: "",

@@ -193,7 +193,8 @@
 		  "enemy": "Wróg",
 		  "trait": "Atrybut bohatera",
 		  "asset": "Zasób",
-		  "complication": "Komplikacja"
+		  "complication": "Komplikacja",
+		  "dune-trials": { "complication": "Komplikacja" }
 		}
 	}
 }

@@ -192,7 +192,8 @@
 		  "enemy": "Enemy",
 		  "trait": "Personality Trait",
 		  "asset": "Asset",
-		  "complication": "Complication"
+		  "complication": "Complication",
+		  "dune-trials": { "complication": "Complication" }
 		}
 	}
 }
