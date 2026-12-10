@@ -157,6 +157,10 @@
 		"complication": {
 			"edit": "Edit Complication",
 			"description": "Description",
+			"heading": "Complications",
+			"empty": "No complications.",
+			"dragHint": "Drag a complication here from items or a compendium.",
+			"invalidDrop": "Only complication cards can be added here.",
 			"add": "Add Complication",
 			"list": "Complications List",
 			"none": "No complications for this NPC",

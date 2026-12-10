@@ -317,6 +317,39 @@
 /* NPC Complications List */
 /* ============================================ */
 
+.dune .dune-trials-complications {
+  margin-top: 1rem;
+  padding-bottom: 0.75rem;
+}
+
+.dune .dune-trials-complications h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dune .dune-trials-complications ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.dune .dune-trials-complications li {
+  display: flex;
+  align-items: center;
+}
+
+.dune .dune-trials-complications .dune-trials-complication-open {
+  flex: 1;
+  text-align: left;
+}
+
+.dune .dune-trials-complications .dune-trials-complication-add,
+.dune .dune-trials-complications .dune-trials-complication-remove {
+  flex: none;
+  width: 2rem;
+}
+
 .complications-list {
   max-height: 600px;
   overflow-y: auto;

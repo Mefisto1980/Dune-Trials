@@ -158,6 +158,10 @@
 		"complication": {
 			"edit": "Edytuj Komplikację",
 			"description": "Opis",
+			"heading": "Komplikacje",
+			"empty": "Brak komplikacji.",
+			"dragHint": "Przeciągnij tutaj komplikację z przedmiotów lub kompendium.",
+			"invalidDrop": "Tutaj można dodać tylko kartę komplikacji.",
 			"add": "Dodaj Komplikację",
 			"list": "Lista Komplikacji",
 			"none": "Brak komplikacji dla tego NPC",

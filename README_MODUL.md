@@ -112,6 +112,10 @@ Można go utworzyć przyciskiem „Dodaj Komplikację” w zakładce Przedmioty
 i zapisać w odblokowanym kompendium przedmiotów. Po wyłączeniu modułu
 przedmioty tego typu nie będą dostępne do czasu jego ponownego włączenia.
 
+Na karcie postaci sekcja „Komplikacje” pozwala utworzyć wpis przyciskiem „+”
+albo przeciągnąć istniejącą kartę z przedmiotów lub kompendium. Kliknięcie
+nazwy otwiera kartę, a ikona kosza usuwa ją z postaci po potwierdzeniu.
+
 ```
 1. Otwórz kartę NPC
 2. Sekcja "Items" → "Create Item"

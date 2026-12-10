@@ -377,5 +377,99 @@ Hooks.on("renderItemDirectory", (app, html) => {
   header.append(button);
 });
 
+Hooks.on("renderActorSheetV2", (app, html) => {
+  const actor = app.actor;
+  if (!actor || !["Player Character", "Supporting Character", "Non-Player Character"].includes(actor.type)) return;
+
+  const root = html instanceof HTMLElement ? html : html[0];
+  const main = root?.querySelector(".dune-cc .sheet-body .tab[data-tab='main']");
+  if (!main) return;
+  main.querySelector(".dune-trials-complications")?.remove();
+
+  const editable = app.isEditable && !actor.system.softLock;
+  const section = document.createElement("section");
+  section.className = "dune-trials-complications";
+
+  const heading = document.createElement("h2");
+  heading.textContent = game.i18n.localize("DUNE.complication.heading");
+  section.append(heading);
+
+  if (editable) {
+    const add = document.createElement("button");
+    add.type = "button";
+    add.className = "dune-trials-complication-add";
+    add.textContent = "+";
+    add.title = game.i18n.localize("DUNE.complication.add");
+    add.setAttribute("aria-label", add.title);
+    add.addEventListener("click", async () => {
+      const [item] = await actor.createEmbeddedDocuments("Item", [{
+        name: game.i18n.localize("TYPES.Item.dune-trials.complication"),
+        type: COMPLICATION_TYPE
+      }]);
+      if (item) item.sheet.render(true);
+    });
+    heading.append(add);
+
+    section.addEventListener("dragover", event => event.preventDefault());
+    section.addEventListener("drop", async event => {
+      const data = foundry.applications.ux.TextEditor.implementation.getDragEventData(event);
+      if (data.type !== "Item") return;
+      event.preventDefault();
+      event.stopPropagation();
+      const item = await Item.implementation.fromDropData(data);
+      if (!item || item.type !== COMPLICATION_TYPE) {
+        ui.notifications.warn(game.i18n.localize("DUNE.complication.invalidDrop"));
+        return;
+      }
+      if (item.parent === actor) return;
+      const itemData = item.toObject();
+      delete itemData._id;
+      await actor.createEmbeddedDocuments("Item", [itemData]);
+    });
+  }
+
+  const items = actor.items.filter(item => item.type === COMPLICATION_TYPE);
+  if (!items.length) {
+    const hint = document.createElement("p");
+    hint.className = "hint";
+    hint.textContent = game.i18n.localize(editable ? "DUNE.complication.dragHint" : "DUNE.complication.empty");
+    section.append(hint);
+  } else {
+    const list = document.createElement("ul");
+    for (const item of items) {
+      const row = document.createElement("li");
+      const open = document.createElement("button");
+      open.type = "button";
+      open.className = "dune-trials-complication-open";
+      open.textContent = item.name;
+      open.addEventListener("click", () => item.sheet.render(true));
+      row.append(open);
+
+      if (editable) {
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.className = "dune-trials-complication-remove";
+        remove.title = game.i18n.localize("Delete");
+        remove.setAttribute("aria-label", remove.title);
+        remove.innerHTML = '<i class="fas fa-trash"></i>';
+        remove.addEventListener("click", async () => {
+          const confirmed = await foundry.applications.api.DialogV2.confirm({
+            window: { title: game.i18n.format("DUNE.ui.confirmDelete", { what: game.i18n.localize("TYPES.Item.dune-trials.complication") }) },
+            content: game.i18n.format("DUNE.ui.areYouSureDelete", { what: foundry.utils.escapeHTML(item.name) }),
+            yes: { icon: "fas fa-trash", label: game.i18n.localize("Delete") },
+            no: { icon: "fas fa-times", label: game.i18n.localize("Cancel"), default: true }
+          });
+          if (confirmed) await item.delete();
+        });
+        row.append(remove);
+      }
+      list.append(row);
+    }
+    section.append(list);
+  }
+
+  main.append(section);
+});
+
 console.log("Dune Trials | Module loaded");
 
