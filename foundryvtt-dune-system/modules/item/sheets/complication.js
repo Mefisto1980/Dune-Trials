@@ -52,6 +52,13 @@ export default class ItemSheetDuneComplication extends ItemSheetDune {
       triggers.push('');
       this.item.update({ 'system.triggers': triggers });
     });
+
+    html.find('.trigger-input').change((e) => {
+      const index = $(e.currentTarget).data('index');
+      const triggers = [...(this.item.system.triggers || [])];
+      triggers[index] = e.currentTarget.value;
+      this.item.update({ 'system.triggers': triggers });
+    });
     
     // Obsługa usuwania triggerów
     html.find('.btn-remove-trigger').click((e) => {

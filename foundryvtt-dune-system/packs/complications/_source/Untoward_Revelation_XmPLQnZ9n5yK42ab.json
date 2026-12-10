@@ -1,0 +1,30 @@
+{
+  "_id": "XmPLQnZ9n5yK42ab",
+  "name": "Untoward Revelation",
+  "type": "complication",
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "dune",
+    "systemVersion": "14.0.2",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "system": {
+    "severity": "moderate",
+    "description": "",
+    "resolution": "",
+    "triggers": []
+  },
+  "img": "icons/svg/hazard.svg",
+  "folder": null,
+  "_key": "!items!XmPLQnZ9n5yK42ab"
+}

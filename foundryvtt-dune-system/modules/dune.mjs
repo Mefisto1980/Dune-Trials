@@ -41,7 +41,7 @@ Hooks.once("init", function () {
   Actors.documentClass = Actors.documentClass;
   
   // Register Item classes
-  Items.documentClass = Items.documentClass;
+  Items.documentClass = DuneComplication;
   
   // Register sheet application classes
   Actors.unregisterSheet("core", foundry.appv1.sheets.ActorSheet);

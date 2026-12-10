@@ -52,6 +52,14 @@
       "module": "dune",
       "path": "packs/assets",
       "type": "Item"
+    },
+    {
+      "name": "complications",
+      "label": "Complications",
+      "system": "dune",
+      "module": "dune",
+      "path": "packs/complications",
+      "type": "Item"
     }
   ],
   "socket": true,
