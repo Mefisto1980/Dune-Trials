@@ -31,18 +31,18 @@
     "dune-trials.mjs"
   ],
   "styles": [
-    "styles/complications.css"
+    "foundryvtt-dune-system/styles/complications.css"
   ],
   "languages": [
     {
       "lang": "pl",
       "name": "Polski",
-      "path": "lang/pl.json"
+      "path": "foundryvtt-dune-system/lang/pl.json"
     },
     {
       "lang": "en",
       "name": "English",
-      "path": "lang/en.json"
+      "path": "foundryvtt-dune-system/lang/en.json"
     }
   ],
   "url": "https://github.com/Mefisto1980/Dune-Trials",

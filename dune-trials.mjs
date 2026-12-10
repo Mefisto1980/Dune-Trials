@@ -44,12 +44,11 @@ class DuneSuccessRoll {
         roll: {
           label: game.i18n.localize('DUNE.roll.roll'),
           callback: (html) => {
-            const form = html.find('#success-roll-form')[0];
-            const dicePool = parseInt(form.dicePool.value);
-            const targetNumber = parseInt(form.targetNumber.value);
-            const focusValue = parseInt(form.focusValue.value);
-            const requiredSuccesses = parseInt(form.requiredSuccesses.value);
-            const complicationRange = parseInt(form.complicationRange.value);
+            const dicePool = parseInt(html.find('[name="dicePool"]').val());
+            const targetNumber = parseInt(html.find('[name="targetNumber"]').val());
+            const focusValue = parseInt(html.find('[name="focusValue"]').val());
+            const requiredSuccesses = parseInt(html.find('[name="requiredSuccesses"]').val());
+            const complicationRange = parseInt(html.find('[name="complicationRange"]').val());
             
             DuneSuccessRoll.performSuccessTest(dicePool, targetNumber, focusValue, requiredSuccesses, complicationRange);
           }
