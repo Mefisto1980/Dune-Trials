@@ -172,6 +172,69 @@ Hooks.once("ready", function () {
   console.log("Dune Trials | ✅ System is Dune - module ready!");
 });
 
+// --- "Required successes" field in the system roll dialog (Wykonaj rzut) ---
+let pendingRequired = null;
+let pendingTimer = null;
+
+Hooks.on("renderDialogV2", (app) => {
+  const root = app.element;
+  if (!root?.classList.contains("dune-roll")) return;
+  if (root.querySelector('[name="requiredSuccesses"]')) return;
+
+  const complicationInput = root.querySelector('[name="complicationRange"]');
+  const row = complicationInput?.closest(".flexrow");
+  if (!row) return;
+
+  const newRow = row.cloneNode(true);
+  const input = newRow.querySelector("input");
+  input.name = "requiredSuccesses";
+  input.id = "requiredSuccesses";
+  input.value = "";
+  input.placeholder = "";
+  input.min = "1";
+  input.removeAttribute("max");
+  newRow.querySelector("label").textContent = game.i18n.localize("DUNE.roll.requiredSuccesses");
+  row.after(newRow);
+
+  // Capture phase: runs before the system's roll callback
+  root.querySelector('[data-action="roll"]')?.addEventListener("click", () => {
+    const value = parseInt(input.value);
+    pendingRequired = value > 0 ? value : null;
+    clearTimeout(pendingTimer);
+    pendingTimer = setTimeout(() => { pendingRequired = null; }, 3000);
+  }, true);
+});
+
+Hooks.once("ready", function () {
+  const proto = game.dune?.DuneRoll?.prototype;
+  if (!proto) return;
+
+  const originalPerformTest = proto.performTest;
+  proto.performTest = function (...args) {
+    this._requiredSuccesses = pendingRequired;
+    pendingRequired = null;
+    return originalPerformTest.apply(this, args);
+  };
+
+  const originalSendToChat = proto.sendToChat;
+  proto.sendToChat = function (content, ...rest) {
+    const required = this._requiredSuccesses;
+    this._requiredSuccesses = null;
+    if (required) {
+      const match = content.match(/<h4 class="dice-total">\s*(\d+)\s/);
+      if (match) {
+        const passed = parseInt(match[1]) >= required;
+        const status = game.i18n.localize(passed ? "DUNE.roll.passed" : "DUNE.roll.failed");
+        const requiredText = `${game.i18n.localize("DUNE.roll.requiredSuccesses")}: ${required}`;
+        const extra = `<h4 class="dice-total">${requiredText}</h4>` +
+          `<h3 class="dice-total ${passed ? "success" : "failure"}">${status}</h3>`;
+        content = content.replace(/(<h4 class="dice-total">[^<]*<\/h4>)(\s*<\/div>)/, `$1${extra}$2`);
+      }
+    }
+    return originalSendToChat.call(this, content, ...rest);
+  };
+});
+
 // Add a chat command for quick access
 Hooks.on("chatMessage", function (chatLog, message, speaker) {
   if (message.startsWith("/dune-roll")) {
