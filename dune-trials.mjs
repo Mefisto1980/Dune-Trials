@@ -3,45 +3,42 @@
  * Adds Success Roll UI and Complications system
  */
 
-console.log("Dune Trials | Loading Dune Trials Module");
-
-// Import the Success Roll class from the system
-import { DuneSuccessRoll } from "./foundryvtt-dune-system/modules/dice/success-roll.js";
-import DuneComplication from "./foundryvtt-dune-system/modules/item/complication.js";
+console.log("Dune Trials | Initializing module");
 
 Hooks.once("init", function () {
-  console.log("Dune Trials | Initializing module");
-  
-  // Make DuneSuccessRoll available globally
-  if (!game.dune) game.dune = {};
-  game.dune.DuneSuccessRoll = DuneSuccessRoll;
-  game.dune.DuneComplication = DuneComplication;
+  console.log("Dune Trials | Init hook fired");
 });
 
 Hooks.once("ready", function () {
-  console.log("Dune Trials | Module ready");
+  console.log("Dune Trials | Ready hook fired - module loaded successfully");
   
-  // Add success roll button to sidebar if available
-  if (game.dune && game.dune.DuneSuccessRoll) {
-    console.log("Dune Trials | DuneSuccessRoll available");
+  // Check if system is Dune
+  if (game.system.id === "dune") {
+    console.log("Dune Trials | Dune system detected");
+    
+    // Add button to open success roll dialog
+    if (game.dune && game.dune.DuneSuccessRoll) {
+      console.log("Dune Trials | DuneSuccessRoll available from system");
+    } else {
+      console.warn("Dune Trials | DuneSuccessRoll not found - system may not be loaded");
+    }
+  } else {
+    console.warn(`Dune Trials | This module requires Dune system. Current system: ${game.system.id}`);
   }
 });
 
-// Listen for item creation to handle complications
-Hooks.on("createItem", function (item) {
-  if (item.type === "Complication") {
-    console.log("Dune Trials | Complication created:", item.name);
-  }
-});
-
-// Add chat command for success roll
+// Add a chat command for quick access
 Hooks.on("chatMessage", function (chatLog, message, speaker) {
   if (message.startsWith("/dune-roll")) {
     if (game.dune && game.dune.DuneSuccessRoll) {
       game.dune.DuneSuccessRoll.ui();
+      return false;
+    } else {
+      ui.notifications.error("Dune Success Roll not available. Make sure Dune system is loaded.");
+      return false;
     }
-    return false; // Prevent default message
   }
 });
 
-console.log("Dune Trials | Module loaded successfully");
+console.log("Dune Trials | Module script loaded");
+
