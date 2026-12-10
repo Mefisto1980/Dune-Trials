@@ -1,0 +1,37 @@
+{
+  "id": "dune-trials",
+  "title": "Dune Trials",
+  "description": "Moduł zmienia ruty, dodaje poziom sukcesów w polu checklist. Opis znajduje się w dokumentacji.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Mefisto1980",
+      "discord": "Mefisto1980"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14.367",
+    "maximum": "14"
+  },
+  "scripts": [],
+  "esmodules": [
+    "modules/dune.mjs"
+  ],
+  "styles": [],
+  "languages": [
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "https://github.com/Mefisto1980/Dune-Trials",
+  "manifest": "https://raw.githubusercontent.com/Mefisto1980/Dune-Trials/main/module.json",
+  "download": "https://github.com/Mefisto1980/Dune-Trials/archive/refs/heads/main.zip"
+}
