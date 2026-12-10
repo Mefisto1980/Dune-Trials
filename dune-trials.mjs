@@ -248,5 +248,115 @@ Hooks.on("chatMessage", function (chatLog, message, speaker) {
   }
 });
 
+Hooks.once("init", function () {
+  const { HandlebarsApplicationMixin } = foundry.applications.api;
+  const { ItemSheetV2 } = foundry.applications.sheets;
+
+  class DuneTrialsComplicationSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
+    static DEFAULT_OPTIONS = {
+      ...ItemSheetV2.DEFAULT_OPTIONS,
+      classes: ["dune", "sheet", "item", "complication"],
+      position: { width: 600, height: 600 }
+    };
+
+    static PARTS = {
+      body: { template: "modules/dune-trials/templates/complication.hbs" }
+    };
+
+    async _prepareContext(options) {
+      return {
+        item: this.item,
+        system: this.item.system,
+        editable: this.isEditable,
+        owner: this.item.isOwner
+      };
+    }
+
+    _onRender(context, options) {
+      super._onRender(context, options);
+      const root = this.element;
+      if (!root) return;
+
+      root.querySelector(".btn-add-trigger")?.addEventListener("click", () => {
+        const triggers = [...(this.item.system.triggers || []), ""];
+        this.item.update({ "system.triggers": triggers });
+      });
+
+      root.querySelectorAll(".trigger-input").forEach((input) => {
+        input.addEventListener("change", (event) => {
+          const index = Number(event.currentTarget.dataset.index);
+          const triggers = [...(this.item.system.triggers || [])];
+          triggers[index] = event.currentTarget.value;
+          this.item.update({ "system.triggers": triggers });
+        });
+      });
+
+      root.querySelectorAll(".btn-remove-trigger").forEach((button) => {
+        button.addEventListener("click", (event) => {
+          const index = Number(event.currentTarget.dataset.index);
+          const triggers = [...(this.item.system.triggers || [])];
+          triggers.splice(index, 1);
+          this.item.update({ "system.triggers": triggers });
+        });
+      });
+
+      root.querySelector(".btn-send-to-chat")?.addEventListener("click", () => {
+        const data = this.item.system;
+        const severity = data.severity || "moderate";
+        const html = `
+          <div class="dune complication-card">
+            <div class="card-header">
+              <h3 class="complication-title">${foundry.utils.escapeHTML(this.item.name)}</h3>
+              <span class="severity severity-${severity}">
+                ${game.i18n.localize(`DUNE.complication.severity.${severity}`)}
+              </span>
+            </div>
+            <div class="card-body">
+              <div class="complication-description">${data.description || ""}</div>
+            </div>
+          </div>`;
+        ChatMessage.create({ content: html, speaker: ChatMessage.getSpeaker() });
+      });
+    }
+  }
+
+  CONFIG.Item.typeLabels ??= {};
+  CONFIG.Item.typeLabels.complication = "TYPES.Item.complication";
+
+  foundry.documents.collections.Items.registerSheet("dune-trials", DuneTrialsComplicationSheet, {
+    types: ["complication"],
+    makeDefault: true,
+    label: "TYPES.Item.complication"
+  });
+});
+
+Hooks.on("renderItemDirectory", (app, html) => {
+  const root = html instanceof HTMLElement ? html : html[0];
+  if (!root || root.querySelector(".dune-trials-create-complication")) return;
+
+  const header = root.querySelector(".header-actions") || root.querySelector(".directory-header");
+  if (!header) return;
+
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "dune-trials-create-complication";
+  button.innerHTML = '<i class="fas fa-plus"></i> ' +
+    game.i18n.localize("DUNE.complication.add");
+  button.addEventListener("click", async () => {
+    const item = await Item.create({
+      name: game.i18n.localize("TYPES.Item.complication"),
+      type: "complication",
+      system: {
+        severity: "moderate",
+        description: "",
+        resolution: "",
+        triggers: []
+      }
+    });
+    item?.sheet?.render(true);
+  });
+  header.append(button);
+});
+
 console.log("Dune Trials | Module loaded");
 

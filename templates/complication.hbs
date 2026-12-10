@@ -1,0 +1,48 @@
+<div class="dune item sheet complication">
+  <header class="item-header">
+    <img class="item-image" src="{{item.img}}" data-edit="img" title="{{item.name}}">
+    <div class="item-name">
+      <h1><input name="name" type="text" value="{{item.name}}"></h1>
+    </div>
+  </header>
+
+  <div class="sheet-body">
+    <div class="form-group">
+      <label>{{localize "DUNE.complication.severity.label"}}</label>
+      <select name="system.severity">
+        <option value="minor" {{#if (eq system.severity "minor")}}selected{{/if}}>{{localize "DUNE.complication.severity.minor"}}</option>
+        <option value="moderate" {{#if (eq system.severity "moderate")}}selected{{/if}}>{{localize "DUNE.complication.severity.moderate"}}</option>
+        <option value="major" {{#if (eq system.severity "major")}}selected{{/if}}>{{localize "DUNE.complication.severity.major"}}</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>{{localize "DUNE.Description"}}</label>
+      <textarea name="system.description" rows="5">{{system.description}}</textarea>
+    </div>
+
+    <div class="form-group">
+      <label>{{localize "DUNE.complication.resolution"}}</label>
+      <textarea name="system.resolution" rows="4">{{system.resolution}}</textarea>
+    </div>
+
+    <div class="triggers-container">
+      <h3>{{localize "DUNE.complication.triggers"}}</h3>
+      {{#each system.triggers}}
+        <div class="trigger-item">
+          <input type="text" value="{{this}}" data-index="{{@index}}" class="trigger-input">
+          <button type="button" class="btn-remove-trigger" data-index="{{@index}}">
+            <i class="fas fa-trash"></i>
+          </button>
+        </div>
+      {{/each}}
+      <button type="button" class="btn-add-trigger">
+        <i class="fas fa-plus"></i> {{localize "DUNE.complication.addTrigger"}}
+      </button>
+    </div>
+
+    <button type="button" class="btn-send-to-chat">
+      <i class="fas fa-comment"></i> {{localize "DUNE.roll.sendToChat"}}
+    </button>
+  </div>
+</div>
