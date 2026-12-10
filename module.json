@@ -16,10 +16,9 @@
   },
   "scripts": [],
   "esmodules": [
-    "foundryvtt-dune-system/modules/dune.mjs"
+    "dune-trials.mjs"
   ],
   "styles": [
-    "foundryvtt-dune-system/styles/dune.css",
     "foundryvtt-dune-system/styles/complications.css"
   ],
   "languages": [
