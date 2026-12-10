@@ -36,12 +36,36 @@ Hooks.once("init", function () {
 
   const Actors = foundry.documents.collections.Actors;
   const Items = foundry.documents.collections.Items;
+
+  class DuneComplicationDataModel extends foundry.abstract.TypeDataModel {
+    static defineSchema() {
+      const fields = foundry.data.fields;
+      return {
+        severity: new fields.StringField({
+          initial: "moderate",
+          choices: ["minor", "moderate", "major"]
+        }),
+        description: new fields.StringField({ initial: "", blank: true }),
+        resolution: new fields.StringField({ initial: "", blank: true }),
+        triggers: new fields.ArrayField(
+          new fields.StringField({ blank: true }),
+          { initial: [] }
+        )
+      };
+    }
+  }
+
+  CONFIG.Item.typeLabels ??= {};
+  CONFIG.Item.typeLabels.complication = "TYPES.Item.complication";
+  CONFIG.Item.dataModels ??= {};
+  CONFIG.Item.dataModels.complication = DuneComplicationDataModel;
+  CONFIG.Item.documentTypes ??= {};
+  CONFIG.Item.documentTypes.complication ??= {};
   
   // Register Actor classes
   Actors.documentClass = Actors.documentClass;
   
   // Register Item classes
-  CONFIG.Item.documentClass = DuneComplication;
   
   // Register sheet application classes
   Actors.unregisterSheet("core", foundry.appv1.sheets.ActorSheet);

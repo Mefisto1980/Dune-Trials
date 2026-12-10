@@ -272,6 +272,8 @@ Hooks.once("init", function () {
 
   CONFIG.Item.dataModels ??= {};
   CONFIG.Item.dataModels.complication = DuneTrialsComplicationDataModel;
+  CONFIG.Item.documentTypes ??= {};
+  CONFIG.Item.documentTypes.complication ??= {};
 
   class DuneTrialsComplicationSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     static DEFAULT_OPTIONS = {
