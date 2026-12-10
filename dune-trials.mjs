@@ -3,43 +3,57 @@
  * Adds Success Roll UI and Complications system
  */
 
-console.log("Dune Trials | Initializing module");
+console.log("Dune Trials | Loading module");
+
+// Store reference to DuneSuccessRoll when it becomes available
+let duneSuccessRoll = null;
+
+Hooks.on("setup", function () {
+  console.log("Dune Trials | Setup hook fired");
+  
+  // Try to get DuneSuccessRoll from system
+  if (game.dune && game.dune.DuneSuccessRoll) {
+    duneSuccessRoll = game.dune.DuneSuccessRoll;
+    console.log("Dune Trials | ✅ DuneSuccessRoll captured during setup");
+  }
+});
 
 Hooks.once("init", function () {
   console.log("Dune Trials | Init hook fired");
-  console.log("Dune Trials | System ID:", game.system.id);
   
-  if (game.system.id === "dune") {
-    console.log("Dune Trials | Dune system detected in init");
+  // Try again during init
+  if (game.dune && game.dune.DuneSuccessRoll) {
+    duneSuccessRoll = game.dune.DuneSuccessRoll;
+    console.log("Dune Trials | ✅ DuneSuccessRoll captured during init");
   }
 });
 
 Hooks.once("ready", function () {
   console.log("Dune Trials | Ready hook fired");
-  console.log("Dune Trials | game.dune available:", !!game.dune);
-  console.log("Dune Trials | game.dune.DuneSuccessRoll available:", !!(game.dune && game.dune.DuneSuccessRoll));
   
-  // Check if system is Dune
-  if (game.system.id === "dune") {
-    console.log("Dune Trials | Dune system confirmed");
-    
-    // Add button to open success roll dialog
-    if (game.dune && game.dune.DuneSuccessRoll) {
-      console.log("Dune Trials | ✅ DuneSuccessRoll available from system");
-    } else {
-      console.warn("Dune Trials | ⚠️ DuneSuccessRoll not found - system may not be fully initialized");
-      console.log("Dune Trials | Available on game.dune:", Object.keys(game.dune || {}));
-    }
-  } else {
+  if (game.system.id !== "dune") {
     console.error(`Dune Trials | ❌ This module requires Dune system. Current system: ${game.system.id}`);
+    return;
+  }
+  
+  console.log("Dune Trials | System is Dune");
+  
+  // Final check
+  if (duneSuccessRoll || (game.dune && game.dune.DuneSuccessRoll)) {
+    duneSuccessRoll = duneSuccessRoll || game.dune.DuneSuccessRoll;
+    console.log("Dune Trials | ✅ DuneSuccessRoll is available!");
+  } else {
+    console.error("Dune Trials | ❌ DuneSuccessRoll could not be found");
+    console.log("Dune Trials | Available on game.dune:", Object.keys(game.dune || {}));
   }
 });
 
 // Add a chat command for quick access
 Hooks.on("chatMessage", function (chatLog, message, speaker) {
   if (message.startsWith("/dune-roll")) {
-    if (game.dune && game.dune.DuneSuccessRoll) {
-      game.dune.DuneSuccessRoll.ui();
+    const roller = duneSuccessRoll || (game.dune && game.dune.DuneSuccessRoll);
+    if (roller) {
+      roller.ui();
       return false;
     } else {
       ui.notifications.error("Dune Success Roll not available. Make sure Dune system is loaded.");
@@ -48,5 +62,5 @@ Hooks.on("chatMessage", function (chatLog, message, speaker) {
   }
 });
 
-console.log("Dune Trials | Module script loaded successfully");
+console.log("Dune Trials | Module loaded");
 
