@@ -14,6 +14,18 @@
     "verified": "14.367",
     "maximum": "14"
   },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dune",
+        "type": "system",
+        "manifest": "https://gitlab.com/api/v4/projects/26058898/packages/generic/foundryvtt-dune-system/latest/system.json",
+        "compatibility": {
+          "verified": "14.367"
+        }
+      }
+    ]
+  },
   "scripts": [],
   "esmodules": [
     "dune-trials.mjs"
