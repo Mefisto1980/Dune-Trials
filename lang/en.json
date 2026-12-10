@@ -156,6 +156,7 @@
 		},
 		"complication": {
 			"edit": "Edit Complication",
+			"description": "Description",
 			"add": "Add Complication",
 			"list": "Complications List",
 			"none": "No complications for this NPC",

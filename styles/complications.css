@@ -152,10 +152,33 @@
   background: linear-gradient(to bottom, #f5f5f5, #e0e0e0);
 }
 
+.dune.item.sheet.complication .window-content > .dune.item.sheet.complication {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
 .dune.item.sheet.complication .item-header {
   background: linear-gradient(to right, #8B0000, #DC143C);
   padding: 1.5rem;
   border-radius: 8px 8px 0 0;
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 1rem;
+}
+
+.dune.item.sheet.complication .item-image {
+  width: 64px;
+  height: 64px;
+  flex: none;
+  object-fit: cover;
+}
+
+.dune.item.sheet.complication .item-name {
+  flex: 1;
+  min-width: 0;
 }
 
 .dune.item.sheet.complication .item-name h1 {
@@ -184,6 +207,9 @@
 .dune.item.sheet.complication .sheet-body {
   padding: 1.5rem;
   background: white;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
 }
 
 .dune.item.sheet.complication .form-group {

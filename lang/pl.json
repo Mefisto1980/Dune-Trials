@@ -157,6 +157,7 @@
 		},
 		"complication": {
 			"edit": "Edytuj Komplikację",
+			"description": "Opis",
 			"add": "Dodaj Komplikację",
 			"list": "Lista Komplikacji",
 			"none": "Brak komplikacji dla tego NPC",
