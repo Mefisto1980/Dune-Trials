@@ -1,0 +1,439 @@
+/**
+ * Dune 2d20 System - Styling for Complications and Success Rolls
+ */
+
+/* ============================================ */
+/* Success Roll Styling */
+/* ============================================ */
+
+.dune.roll.attribute.success-test {
+  background: linear-gradient(135deg, rgba(139, 69, 19, 0.1) 0%, rgba(184, 134, 11, 0.1) 100%);
+  border: 2px solid #8B4513;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 0.5rem 0;
+}
+
+.dune.roll.attribute.success-test .dice-total {
+  font-weight: bold;
+  font-size: 1.1em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.dune.roll.attribute.success-test .dice-total.success {
+  color: #4CAF50;
+  text-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
+}
+
+.dune.roll.attribute.success-test .dice-total.failure {
+  color: #f44336;
+  text-shadow: 0 0 10px rgba(244, 67, 54, 0.5);
+}
+
+/* ============================================ */
+/* Complication Card Styling */
+/* ============================================ */
+
+.dune.complication-card {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.3) 0%, rgba(80, 20, 20, 0.2) 100%);
+  border: 3px solid #8B0000;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  margin: 1rem 0;
+}
+
+.dune.complication-card .card-header {
+  background: linear-gradient(to right, #8B0000, #DC143C);
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #000;
+}
+
+.dune.complication-card .complication-title {
+  margin: 0;
+  color: #fff;
+  font-size: 1.5em;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.dune.complication-card .severity {
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.dune.complication-card .severity-minor {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.dune.complication-card .severity-moderate {
+  background-color: #FF9800;
+  color: white;
+}
+
+.dune.complication-card .severity-major {
+  background-color: #f44336;
+  color: white;
+}
+
+.dune.complication-card .card-body {
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+}
+
+.dune.complication-card .complication-description {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  font-size: 1em;
+}
+
+.dune.complication-card .complication-triggers {
+  margin: 1rem 0;
+  padding: 0.75rem;
+  background: rgba(255, 193, 7, 0.1);
+  border-left: 4px solid #FFC107;
+  border-radius: 4px;
+}
+
+.dune.complication-card .complication-triggers strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #FFC107;
+  font-size: 0.95em;
+}
+
+.dune.complication-card .complication-triggers ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.dune.complication-card .complication-triggers li {
+  margin: 0.25rem 0;
+  color: #666;
+}
+
+.dune.complication-card .complication-resolution {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: rgba(76, 175, 80, 0.1);
+  border-left: 4px solid #4CAF50;
+  border-radius: 4px;
+}
+
+.dune.complication-card .complication-resolution strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #4CAF50;
+  font-size: 0.95em;
+}
+
+.dune.complication-card .complication-resolution p {
+  margin: 0;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* ============================================ */
+/* Complication Item Sheet */
+/* ============================================ */
+
+.dune.item.sheet.complication {
+  background: linear-gradient(to bottom, #f5f5f5, #e0e0e0);
+}
+
+.dune.item.sheet.complication .item-header {
+  background: linear-gradient(to right, #8B0000, #DC143C);
+  padding: 1.5rem;
+  border-radius: 8px 8px 0 0;
+}
+
+.dune.item.sheet.complication .item-name h1 {
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin: 0;
+}
+
+.dune.item.sheet.complication .item-tabs {
+  background: #ddd;
+  border-bottom: 2px solid #999;
+}
+
+.dune.item.sheet.complication .item-tab {
+  padding: 0.75rem 1.5rem;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.dune.item.sheet.complication .item-tab.active {
+  background: white;
+  border-bottom-color: #DC143C;
+  font-weight: bold;
+}
+
+.dune.item.sheet.complication .sheet-body {
+  padding: 1.5rem;
+  background: white;
+}
+
+.dune.item.sheet.complication .form-group {
+  margin-bottom: 1.5rem;
+}
+
+.dune.item.sheet.complication .form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.dune.item.sheet.complication .form-group select,
+.dune.item.sheet.complication .form-group textarea,
+.dune.item.sheet.complication .form-group input[type="text"] {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #999;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.95em;
+}
+
+.dune.item.sheet.complication textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.dune.item.sheet.complication .trigger-item {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.05);
+  padding: 0.75rem;
+  border-radius: 4px;
+}
+
+.dune.item.sheet.complication .trigger-input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.dune.item.sheet.complication .btn-remove-trigger {
+  padding: 0.5rem 1rem;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.dune.item.sheet.complication .btn-remove-trigger:hover {
+  background: #d32f2f;
+  box-shadow: 0 2px 8px rgba(244, 67, 54, 0.4);
+}
+
+.dune.item.sheet.complication .btn-add-trigger {
+  margin-top: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.dune.item.sheet.complication .btn-add-trigger:hover {
+  background: #45a049;
+  box-shadow: 0 2px 8px rgba(76, 175, 80, 0.4);
+}
+
+.dune.item.sheet.complication .item-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid #ddd;
+}
+
+.dune.item.sheet.complication .btn-send-to-chat {
+  flex: 1;
+  padding: 0.75rem;
+  background: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.dune.item.sheet.complication .btn-send-to-chat:hover {
+  background: #0b7dda;
+  box-shadow: 0 2px 8px rgba(33, 150, 243, 0.4);
+}
+
+/* ============================================ */
+/* NPC Complications List */
+/* ============================================ */
+
+.complications-list {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.complication-item {
+  border: 1px solid #DC143C;
+  padding: 1rem;
+  margin: 0.75rem 0;
+  border-radius: 4px;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.complication-item .complication-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 0.75rem;
+}
+
+.complication-item .complication-header h4 {
+  margin: 0;
+  color: #8B0000;
+  font-size: 1.1em;
+}
+
+.complication-item .complication-content {
+  margin: 0.75rem 0;
+  color: #666;
+  font-size: 0.95em;
+  line-height: 1.4;
+}
+
+.complication-item .complication-content p {
+  margin: 0;
+}
+
+.complication-item .complication-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.complication-item button {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85em;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.complication-item .btn-send-to-chat {
+  background: #2196F3;
+  color: white;
+}
+
+.complication-item .btn-send-to-chat:hover {
+  background: #0b7dda;
+}
+
+.complication-item .btn-edit {
+  background: #FFC107;
+  color: #333;
+}
+
+.complication-item .btn-edit:hover {
+  background: #FFB300;
+}
+
+.complication-item .btn-delete {
+  background: #f44336;
+  color: white;
+}
+
+.complication-item .btn-delete:hover {
+  background: #d32f2f;
+}
+
+/* ============================================ */
+/* Dialog Styling */
+/* ============================================ */
+
+#add-complication-form,
+#success-roll-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+#add-complication-form .form-group,
+#success-roll-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#add-complication-form label,
+#success-roll-form label {
+  font-weight: bold;
+  color: #333;
+  font-size: 0.95em;
+}
+
+#add-complication-form input,
+#add-complication-form textarea,
+#add-complication-form select,
+#success-roll-form input,
+#success-roll-form textarea,
+#success-roll-form select {
+  padding: 0.75rem;
+  border: 1px solid #999;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.95em;
+}
+
+#add-complication-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* ============================================ */
+/* Responsive */
+/* ============================================ */
+
+@media (max-width: 768px) {
+  .dune.complication-card .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+  
+  .complication-item .complication-actions {
+    flex-wrap: wrap;
+  }
+  
+  .complication-item button {
+    flex: 1;
+    min-width: 70px;
+  }
+}

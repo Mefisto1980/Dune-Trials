@@ -1,0 +1,199 @@
+{
+	"DUNE": {
+		"Name": "Imię",
+		"Type": "Ranga Rodu",
+		"Hatred": "Skala Nienawiści",
+		"Reason": "Powód",
+		"Notes": "Notatki",
+		"Sheet": "Karta postaci",
+		"HouseSheet": "Karta Rodu",
+		"Biography": "Biografia",
+		"HouseDetails": "Historia i szczegóły rodu",
+		"Skill": "Umiejętność",
+		"Focuses": "Biegłości",
+		"Determination": "Determinacja",
+		"XP": "Punkty Rozwoju",
+		"Background": "Opis bohatera",
+		"Drive": "Motywacja",
+		"Statement": "Motto",
+		"House": "Ród",
+		"Role": "Rola w rodzie",
+		"Faction": "Frakcja",
+		"Ambition": "Ambicja",
+		"Traits": "Atrybuty bohatera",
+		"Talents": "Talenty",
+		"Assets": "Zasoby",
+		"no_statement": " ",
+		"lock": "Zablokuj",
+		"unlock": "Odblokuj",
+		"drag_talents": "Możesz przeciągnąć tutaj talenty z Kompendium talentów",
+		"drag_assets":  "Możesz przeciągnąć tutaj zasoby z Kompendium zasobów",
+		"edit_drive": "Kliknij dwukrotnie nazwę Motywacji, aby ją zmienić",
+		"edit_drives_hint": "Umożliw graczom edycję listy Motywacji (tylko w przypadku postaci i powiązanych żetonów)",
+		"battle": "Walka",
+		"communicate": "Komunikacja",
+		"discipline": "Dyscyplina",
+		"move": "Ruch",
+		"understand": "Rozumowanie",
+		"duty": "Obowiązek",
+		"faith": "Wiara",
+		"justice": "Sprawiedliwość",
+		"power": "Władza",
+		"truth": "Prawda",
+		"Homeworld": "Świat macierzysty",
+		"Housetype": "Ranga rodu",
+		"HouseTraits": "Atrybuty rodowe",
+		"domains": "Domeny",
+		"enemies": "Wrogowie",
+		"motto": "Motto",
+		"crest": "Herb rodu",
+		"primary": "Domena główna",
+		"secondary": "Domena drugorzędna",
+		"quality": "Jakość",
+		"notes": "Notatki",
+		"temporary": "Tymczasowy",
+		"permanent": "Stały",
+		"tracker": {
+			"momentum": "Impet",
+			"threat": "Zagrożenie",
+			"title": "Pula punktów"
+		},
+		"chat": {
+			"threat-increase": "{{player}} zwiększył pulę zagrożenia",
+			"momentum-decrease": "{{player}} wykorzystał impet"
+		},
+		"roll": {
+			"description": "TEST",
+			"roller": "Wykonaj rzut",
+			"doroll": "Rzut {type}",
+			"success": "Sukces",
+			"successPlural": "Sukcesy",
+			"complication": "Pojawiła się komplikacja!",
+			"complicationPlural": "Pojawiły się |#| komplikacje!",
+			"complicationrange": "Zakres komplikacju wynosi ",
+			"target": "Próg sukcesu",
+			"complicationFrom": "Komplikacje z",
+			"usingDetermination": "Użyto Punktu Determinacji",
+			"noDeterminationToSpend": "Brak Determinacji do wydania",
+			"focus": "Próg Biegłości"
+		},
+		"counting": {
+			"one": "1",
+			"two": "2",
+			"three": "3",
+			"four": "4",
+			"five": "5"
+		},
+		"apps": {
+			"target": "Wartość docelowa (Umiejętność + Motywacja)",
+			"dicepoolwindow": "Pula kości",
+			"focus": "Poziom Biegłości",
+			"determination": "Użyć Determinacji?",
+			"complicationrange": "Zakres Komplikacji (domyślnie 20)?",
+			"pool": "Pula kości",
+			"rolldice": "Rzut"
+		},
+		"roles": {
+			"title": "Role w rodzie",
+			"Ruler": "Władca",
+			"Consort": "Towarzyszka",
+			"Heir": "Dziedzic",
+			"Advisor": "Doradca",
+			"Chief Physician": "Nadworny Lekarz",
+			"Councillor": "Kanclerz",
+			"Envoy": "Emisariusz",
+			"envoy": "Emisariusz",
+			"Marshall": "Sędzia",
+			"Scholar": "Uczony",
+			"Spymaster": "Mistrz Szpiegów",
+			"Swordmaster": "Mistrz Miecza",
+			"Treasurer": "Skarbnik",
+			"Warmaster": "Mistrz Wojny"
+		},
+		"items": {
+			"faction": "Dostępne tylko dla Frakcji",
+			"skill": "Przypisane do Umiejętności",
+			"drive": "Przypisane do Motywacji",
+			"choose": "Wybierz jedną z opcji",
+			"usage": "Jako Zasób",
+			"keywords": "Słowa klucze",
+			"note": "Notatka gracza",
+			"quality": "Jakość",
+			"none": "Brak"
+		},
+		"domain": {
+			"area": "Obszar działalności",
+			"field": "Kategoria",
+			"details": "Szczegóły"
+		},
+		"skills": {
+			"Battle": "Walka",
+			"Communicate": "Komunikoacja",
+			"Discipline": "Dyscyplina",
+			"Move": "Ruch",
+			"Understand": "Rozumowanie"
+		},
+		"drives": {
+			"Duty": "Obowiązek",
+			"Faith": "Wiara",
+			"Justice": "Sprawiedliwość",
+			"Power": "Władza",
+			"Truth": "Prawda",
+			"Challenge": "Wyzwanie",
+			"Glory": "Chwała",
+			"Indulgence": "Wyrozumiałość",
+			"Hate": "Nienawiść",
+			"Honor": "Honor",
+			"Love": "Miłość"
+		},
+		"errors": {
+			"minMomentumValue": "Poziom Punktów Impetu nie może być mniejszy od 0",
+			"maxMomentumValue": "Nie można mieć więcej niż 6 punktów Impetu",
+			"minThreatValue": "Poziom Punktów Zagrożenia nie może być niższy niż 0"
+		},
+		"ui": {
+			"areYouSureDelete": "Czy na pewno chcesz usunąć {what}?",
+			"confirmDelete": "Usuń {what}"
+		},
+		"complication": {
+			"edit": "Edytuj Komplikację",
+			"add": "Dodaj Komplikację",
+			"list": "Lista Komplikacji",
+			"none": "Brak komplikacji dla tego NPC",
+			"severity": {
+				"label": "Powaga",
+				"minor": "Drobna",
+				"moderate": "Średnia",
+				"major": "Poważna"
+			},
+			"triggers": "Wyzwalacze",
+			"resolution": "Rozwiązanie",
+			"addTrigger": "Dodaj Wyzwalacz"
+		},
+		"roll": {
+			"successRoll": "Rzut z Sukcesami",
+			"requiredSuccesses": "Wymagane Sukcesy",
+			"dicePool": "Pula Kości",
+			"passed": "POWODZENIE",
+			"failed": "PORAŻKA",
+			"sendToChat": "Wyślij na Chat"
+		}
+	},
+	"TYPES": {
+		"Actor": {
+		  "Player Character": "Karta Postaci Gracza",
+		  "Supporting Character": "Karta Postaci drugoplanowej",
+		  "Non-Player Character": "Karta Bohatera niezależnego",
+		  "Asset": "Karta Zasobu",
+		  "House": "Karta Rodu"
+		},
+		"Item": {
+		  "talent": "Talent",
+		  "domain": "Domena",
+		  "enemy": "Wróg",
+		  "trait": "Atrybut bohatera",
+		  "asset": "Zasób",
+		  "complication": "Komplikacja"
+		}
+	}
+}
